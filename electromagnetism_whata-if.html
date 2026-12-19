@@ -1,0 +1,2419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HKDSE &amp; HKCEE Physics: Electromagnetism Question Bank &amp; What-If Exam Trap Drill (2000–2026)</title>
+<style>
+  :root {
+    --primary: #0f172a;
+    --secondary: #334155;
+    --accent: #0284c7;
+    --accent-dark: #0369a1;
+    --accent-light: #e0f2fe;
+    --kw-red: #dc2626;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --border: #cbd5e1;
+    --success: #16a34a;
+    --trap-amber: #b45309;
+    --trap-bg: #fffbeb;
+  }
+  * {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang HK", "Microsoft JhengHei", Helvetica, Arial, sans-serif;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--primary);
+    line-height: 1.65;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    padding: 1.75rem 1.4rem 1.55rem 1.4rem;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.14);
+  }
+  header h1 {
+    margin: 0 0 0.45rem 0;
+    font-size: 1.72rem;
+  }
+  header p {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.96rem;
+  }
+  .header-controls {
+    margin-top: 0.95rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    justify-content: center;
+    align-items: center;
+  }
+  .lang-btn {
+    background: #f59e0b;
+    color: #0f172a;
+    border: 2px solid #fde68a;
+    padding: 0.46rem 1.25rem;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    transition: transform 0.15s, background 0.2s;
+  }
+  .lang-btn:hover {
+    background: #fbbf24;
+    transform: scale(1.03);
+  }
+  .badge-count {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.32);
+    color: #f8fafc;
+    padding: 0.4rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .kw {
+    color: var(--kw-red);
+    font-weight: 800;
+    background: #fef2f2;
+    padding: 0 3px;
+    border-radius: 3px;
+  }
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.35rem;
+  }
+  .nav-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.48rem;
+    margin-bottom: 1.35rem;
+    background: #e2e8f0;
+    padding: 0.5rem;
+    border-radius: 11px;
+  }
+  .tab-btn {
+    flex: 1 1 185px;
+    padding: 0.7rem 0.85rem;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--secondary);
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.88rem;
+  }
+  .tab-btn:hover {
+    background: rgba(255,255,255,0.7);
+  }
+  .tab-btn.active {
+    background: var(--card-bg);
+    color: var(--accent);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.09);
+  }
+  .tab-btn.drill-tab {
+    border: 1.5px dashed #f59e0b;
+    color: #92400e;
+  }
+  .tab-btn.drill-tab.active {
+    background: #fffbeb;
+    color: #b45309;
+    border: 1.5px solid #f59e0b;
+  }
+  .topic-panel {
+    display: none;
+  }
+  .topic-panel.active {
+    display: block;
+  }
+  .top-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 1.35fr;
+    gap: 1.35rem;
+    margin-bottom: 1.45rem;
+  }
+  @media (max-width: 960px) {
+    .top-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.35rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+  }
+  .card h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+    color: #0f172a;
+    border-bottom: 2px solid var(--accent-light);
+    padding-bottom: 0.45rem;
+  }
+  .sim-split {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 1rem;
+    align-items: start;
+  }
+  @media (max-width: 680px) {
+    .sim-split {
+      grid-template-columns: 1fr;
+    }
+  }
+  .svg-stage {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 0.55rem;
+    text-align: center;
+  }
+  .svg-stage svg {
+    width: 100%;
+    height: auto;
+    max-height: 245px;
+    display: block;
+    margin: 0 auto;
+  }
+  .svg-caption {
+    font-size: 0.78rem;
+    color: #475569;
+    font-weight: 600;
+    margin-top: 0.35rem;
+  }
+  .formula-box {
+    background: #f1f5f9;
+    border-left: 4px solid var(--accent);
+    padding: 0.68rem 0.9rem;
+    border-radius: 6px;
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 700;
+    margin: 0.72rem 0;
+    font-size: 0.9rem;
+  }
+  ul.concept-list {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+  }
+  ul.concept-list li {
+    margin-bottom: 0.58rem;
+  }
+  .past-ref {
+    display: inline-block;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+    font-size: 0.75rem;
+    padding: 0.08rem 0.45rem;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-left: 0.3rem;
+  }
+  .trap-badge {
+    display: inline-block;
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    font-size: 0.74rem;
+    padding: 0.08rem 0.45rem;
+    border-radius: 4px;
+    font-weight: 800;
+    margin-left: 0.3rem;
+  }
+  .control-group {
+    margin-bottom: 0.82rem;
+  }
+  .control-group label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.2rem;
+  }
+  .control-group input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  .control-group select {
+    width: 100%;
+    padding: 0.45rem;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    font-size: 0.87rem;
+    background: white;
+  }
+  .sim-output {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 8px;
+    padding: 0.82rem;
+    margin-top: 0.75rem;
+  }
+  .sim-output .metric {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 0.32rem;
+  }
+  .whatif-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 0.82rem 0.92rem;
+    margin-top: 0.82rem;
+    font-size: 0.89rem;
+  }
+  .whatif-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.3rem;
+  }
+  .whatif-title {
+    font-weight: 700;
+    color: #b45309;
+  }
+
+  /* Classified Question Bank & What-If Drill Section */
+  .qbank-section {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.35rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  }
+  .drill-banner {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    border: 1.5px solid #f59e0b;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .drill-banner h3 {
+    margin: 0 0 0.25rem 0;
+    color: #92400e;
+    font-size: 1.12rem;
+  }
+  .drill-banner p {
+    margin: 0;
+    color: #78350f;
+    font-size: 0.88rem;
+  }
+  .filter-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1rem;
+  }
+  .filter-pill {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    padding: 0.32rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .filter-pill:hover {
+    background: #e2e8f0;
+  }
+  .filter-pill.active {
+    background: #0f172a;
+    color: #ffffff;
+    border-color: #0f172a;
+  }
+  .qbank-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .qbank-header h2 {
+    margin: 0;
+    font-size: 1.18rem;
+    color: #0f172a;
+  }
+  .qbank-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .btn-sm {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 0.42rem 0.85rem;
+    border-radius: 6px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn-sm:hover {
+    background: var(--accent-dark);
+  }
+  .btn-sm.sec {
+    background: #475569;
+  }
+  .btn-sm.sec:hover {
+    background: #334155;
+  }
+
+  /* Two-Column Card Layout: Question + Answer on Left, Clear SVG Diagram on Right */
+  .q-item {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 1rem;
+    background: #fcfcfd;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .q-item:hover {
+    border-color: #60a5fa;
+    box-shadow: 0 3px 10px rgba(2, 132, 199, 0.08);
+  }
+  .q-card-split {
+    display: grid;
+    grid-template-columns: 1.45fr 0.85fr;
+    gap: 1.15rem;
+    align-items: center;
+  }
+  @media (max-width: 820px) {
+    .q-card-split {
+      grid-template-columns: 1fr;
+    }
+  }
+  .q-main-col {
+    display: flex;
+    flex-direction: column;
+  }
+  .q-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.7rem;
+  }
+  .q-text {
+    font-weight: 600;
+    font-size: 0.97rem;
+    color: #0f172a;
+    margin: 0;
+    flex: 1;
+  }
+  .q-num {
+    display: inline-block;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 0.12rem 0.5rem;
+    border-radius: 5px;
+    margin-right: 0.4rem;
+  }
+  .q-num.trap-num {
+    background: #b45309;
+  }
+  .q-btn-group {
+    display: flex;
+    gap: 0.4rem;
+    flex-shrink: 0;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .mini-lang-btn {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1.5px solid #f59e0b;
+    padding: 0.34rem 0.62rem;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.1s;
+    white-space: nowrap;
+  }
+  .mini-lang-btn:hover {
+    background: #fde68a;
+    transform: translateY(-1px);
+  }
+  .toggle-ans-btn {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.81rem;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .toggle-ans-btn:hover {
+    background: #bae6fd;
+  }
+  .a-box {
+    display: none;
+    margin-top: 0.82rem;
+    padding: 0.85rem 1rem;
+    background: #ffffff;
+    border-left: 4px solid var(--kw-red);
+    border-top: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 0.93rem;
+  }
+  .a-box.open {
+    display: block;
+  }
+  .sim-hint {
+    margin-top: 0.5rem;
+    font-size: 0.83rem;
+    color: #0369a1;
+    font-weight: 600;
+  }
+  .q-svg-col {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    padding: 0.45rem;
+    text-align: center;
+  }
+  .q-svg-col svg {
+    width: 100%;
+    max-width: 270px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .q-svg-cap {
+    font-size: 0.74rem;
+    color: #475569;
+    font-weight: 700;
+    margin-top: 0.25rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #64748b;
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="hdr_title">HKDSE &amp; HKCEE Physics: Electromagnetism What-If Bank &amp; Interactive Lab</h1>
+  <p id="hdr_sub">48 Exam Trap Questions (2000–2026) with Side-by-Side SVG Diagrams &bull; Marking Focus Keywords in <span style="color:#fca5a5;font-weight:800;">Red &amp; Bold</span></p>
+  <div class="header-controls">
+    <button type="button" class="lang-btn" id="lang_toggle_btn">Chi / Eng (切換至繁體中文)</button>
+    <span class="badge-count" id="hdr_badge">48 What-If Questions + 48 SVG Diagrams + 5 Interactive Simulators (2000–2026)</span>
+  </div>
+</header>
+
+<div class="container">
+  <div class="nav-tabs">
+    <button type="button" class="tab-btn active" id="tab_btn_1" data-tab="t1">1. Magnetic Fields &amp; Solenoids (6 Qs)</button>
+    <button type="button" class="tab-btn" id="tab_btn_2" data-tab="t2">2. Magnetic Force F = BIl &amp; Motors (6 Qs)</button>
+    <button type="button" class="tab-btn" id="tab_btn_3" data-tab="t3">3. Moving Charges F = BQv &amp; Hall (6 Qs)</button>
+    <button type="button" class="tab-btn" id="tab_btn_4" data-tab="t4">4. EM Induction, Faraday &amp; Lenz (6 Qs)</button>
+    <button type="button" class="tab-btn" id="tab_btn_5" data-tab="t5">5. A.C. Generators &amp; Transformers (6 Qs)</button>
+    <button type="button" class="tab-btn drill-tab" id="tab_btn_6" data-tab="t6">&#9889; What-If Concept Check Drill (2000–2026 Exam Traps &bull; 18 Qs)</button>
+  </div>
+
+  <!-- ==================== TOPIC 1: MAGNETIC FIELDS & SOLENOIDS ==================== -->
+  <div id="t1" class="topic-panel active">
+    <div class="top-grid">
+      <div class="card" id="t1_concept_card"></div>
+      <div class="card">
+        <h2 id="t1_sim_title">Interactive Tool 1: Straight Wire (B = &mu;<sub>0</sub>I/2&pi;r), Solenoid &amp; Parallel Wires Lab</h2>
+        <div class="sim-split">
+          <div>
+            <div class="control-group">
+              <label id="t1_lbl_geo">Conductor Geometry / Configuration:</label>
+              <select id="t1_geo">
+                <option value="wire">Long Straight Wire (B = &mu;<sub>0</sub>I / 2&pi;r)</option>
+                <option value="solenoid">Long Solenoid (B = &mu;<sub>0</sub>nI = &mu;<sub>0</sub>NI / L)</option>
+                <option value="parallel_same">Two Parallel Wires (Same Current Direction &rArr; Attract)</option>
+                <option value="parallel_opp">Two Parallel Wires (Opposite Current Direction &rArr; Repel)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label><span id="t1_lbl_i">Current I (A):</span> <span id="t1_i_val">5.0 A</span></label>
+              <input type="range" id="t1_i" min="1" max="15" step="1" value="5">
+            </div>
+            <div class="control-group">
+              <label><span id="t1_lbl_r">Distance r (cm) / Turns per m (n &times;100 m<sup>&minus;1</sup>):</span> <span id="t1_r_val">5 cm</span></label>
+              <input type="range" id="t1_r" min="1" max="10" step="1" value="5">
+            </div>
+            <div class="control-group">
+              <label id="t1_lbl_core">Solenoid Core Material:</label>
+              <select id="t1_core">
+                <option value="air">Air Core (&mu;<sub>r</sub> = 1)</option>
+                <option value="iron">Soft Iron Core (&mu;<sub>r</sub> &approx; 500 &mdash; Strong Amplification)</option>
+              </select>
+            </div>
+            <div class="sim-output" id="t1_out"></div>
+          </div>
+          <div class="svg-stage">
+            <svg id="t1_svg" viewBox="0 0 280 235"></svg>
+            <div class="svg-caption" id="t1_svg_cap">Live SVG: Right-Hand Grip Rule &amp; Magnetic Field</div>
+          </div>
+        </div>
+        <div class="whatif-box" id="t1_whatif"></div>
+      </div>
+    </div>
+    <div class="qbank-section" id="t1_qbank"></div>
+  </div>
+
+  <!-- ==================== TOPIC 2: MAGNETIC FORCE F = BIl & D.C. MOTORS ==================== -->
+  <div id="t2" class="topic-panel">
+    <div class="top-grid">
+      <div class="card" id="t2_concept_card"></div>
+      <div class="card">
+        <h2 id="t2_sim_title">Interactive Tool 2: Magnetic Force F = BIl sin&theta; &amp; D.C. Motor Torque Lab</h2>
+        <div class="sim-split">
+          <div>
+            <div class="control-group">
+              <label><span id="t2_lbl_b">Magnetic Flux Density B (T):</span> <span id="t2_b_val">0.40 T</span></label>
+              <input type="range" id="t2_b" min="0.1" max="1.0" step="0.1" value="0.4">
+            </div>
+            <div class="control-group">
+              <label><span id="t2_lbl_i">Coil Current I (A):</span> <span id="t2_i_val">3.0 A</span></label>
+              <input type="range" id="t2_i" min="0.5" max="8.0" step="0.5" value="3.0">
+            </div>
+            <div class="control-group">
+              <label><span id="t2_lbl_ang">Angle &theta; Between Wire/Coil Plane &amp; B-Field (&deg;):</span> <span id="t2_ang_val">0&deg; (Coil Parallel to B)</span></label>
+              <input type="range" id="t2_ang" min="0" max="90" step="15" value="0">
+            </div>
+            <div class="control-group">
+              <label id="t2_lbl_comm">Commutator Type in D.C. Motor:</label>
+              <select id="t2_comm">
+                <option value="split">Split-Ring Commutator (Reverses I Every Half-Turn)</option>
+                <option value="slip">Slip Rings (No Current Reversal &rArr; Oscillates Only)</option>
+              </select>
+            </div>
+            <div class="sim-output" id="t2_out"></div>
+          </div>
+          <div class="svg-stage">
+            <svg id="t2_svg" viewBox="0 0 280 235"></svg>
+            <div class="svg-caption" id="t2_svg_cap">Live SVG: Fleming&#39;s Left-Hand Rule &amp; Turning Moment</div>
+          </div>
+        </div>
+        <div class="whatif-box" id="t2_whatif"></div>
+      </div>
+    </div>
+    <div class="qbank-section" id="t2_qbank"></div>
+  </div>
+
+  <!-- ==================== TOPIC 3: MOVING CHARGES F = BQv & HALL EFFECT ==================== -->
+  <div id="t3" class="topic-panel">
+    <div class="top-grid">
+      <div class="card" id="t3_concept_card"></div>
+      <div class="card">
+        <h2 id="t3_sim_title">Interactive Tool 3: Charged Particle Circular Path (r = mv/BQ) &amp; Hall Probe Lab</h2>
+        <div class="sim-split">
+          <div>
+            <div class="control-group">
+              <label id="t3_lbl_part">Particle / Charge Carrier Type:</label>
+              <select id="t3_part">
+                <option value="proton">Proton (+e, mass 1u)</option>
+                <option value="alpha">Alpha Particle (+2e, mass 4u)</option>
+                <option value="electron">Electron (&minus;e, mass 1/1836 u)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label><span id="t3_lbl_v">Entry Speed v (&times;10<sup>6</sup> m s<sup>&minus;1</sup>):</span> <span id="t3_v_val">4.0 &times;10<sup>6</sup> m/s</span></label>
+              <input type="range" id="t3_v" min="1" max="10" step="1" value="4">
+            </div>
+            <div class="control-group">
+              <label><span id="t3_lbl_b">Magnetic Field B Into Page (&otimes;) (T):</span> <span id="t3_b_val">0.50 T</span></label>
+              <input type="range" id="t3_b" min="0.1" max="1.0" step="0.1" value="0.5">
+            </div>
+            <div class="control-group">
+              <label id="t3_lbl_e">Crossed Electric Field E (Velocity Selector):</label>
+              <select id="t3_e">
+                <option value="off">E = 0 (Pure Circular Deflection r = mv / BQ)</option>
+                <option value="bal">E = Bv Balanced (F<sub>E</sub> = F<sub>B</sub> &rArr; Undeflected Straight Line!)</option>
+              </select>
+            </div>
+            <div class="sim-output" id="t3_out"></div>
+          </div>
+          <div class="svg-stage">
+            <svg id="t3_svg" viewBox="0 0 280 235"></svg>
+            <div class="svg-caption" id="t3_svg_cap">Live SVG: Circular Orbit Radius r = mv/BQ &amp; Velocity Selector</div>
+          </div>
+        </div>
+        <div class="whatif-box" id="t3_whatif"></div>
+      </div>
+    </div>
+    <div class="qbank-section" id="t3_qbank"></div>
+  </div>
+
+  <!-- ==================== TOPIC 4: EM INDUCTION, FARADAY & LENZ ==================== -->
+  <div id="t4" class="topic-panel">
+    <div class="top-grid">
+      <div class="card" id="t4_concept_card"></div>
+      <div class="card">
+        <h2 id="t4_sim_title">Interactive Tool 4: Faraday&#39;s Law (&epsilon; = &minus;N d&Phi;/dt), Lenz&#39;s Law &amp; Moving Rod Lab</h2>
+        <div class="sim-split">
+          <div>
+            <div class="control-group">
+              <label id="t4_lbl_case">Induction Setup / Magnet Motion:</label>
+              <select id="t4_case">
+                <option value="n_in">N-Pole Pushed INTO Solenoid (Top &rArr; Induced N-Pole Repels!)</option>
+                <option value="n_out">N-Pole Pulled OUT of Solenoid (Top &rArr; Induced S-Pole Attracts!)</option>
+                <option value="stationary">Magnet Held Stationary Inside Solenoid (d&Phi;/dt = 0 &rArr; &epsilon; = 0)</option>
+                <option value="rod">Sliding Metal Rod Cutting B-Field (&epsilon; = Blv)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label><span id="t4_lbl_spd">Magnet / Rod Speed v (m s<sup>&minus;1</sup>):</span> <span id="t4_spd_val">2.0 m/s</span></label>
+              <input type="range" id="t4_spd" min="0.5" max="5.0" step="0.5" value="2.0">
+            </div>
+            <div class="control-group">
+              <label><span id="t4_lbl_n">Number of Coil Turns N:</span> <span id="t4_n_val">200 turns</span></label>
+              <input type="range" id="t4_n" min="50" max="500" step="50" value="200">
+            </div>
+            <div class="control-group">
+              <label id="t4_lbl_loop">Circuit Continuity:</label>
+              <select id="t4_loop">
+                <option value="closed">Closed Circuit (Induced E.M.F. &epsilon; AND Induced Current I)</option>
+                <option value="open">Open Circuit / Slit Ring (Induced E.M.F. &epsilon; Exists, I = 0!)</option>
+              </select>
+            </div>
+            <div class="sim-output" id="t4_out"></div>
+          </div>
+          <div class="svg-stage">
+            <svg id="t4_svg" viewBox="0 0 280 235"></svg>
+            <div class="svg-caption" id="t4_svg_cap">Live SVG: Lenz&#39;s Law Opposition &amp; Induced E.M.F.</div>
+          </div>
+        </div>
+        <div class="whatif-box" id="t4_whatif"></div>
+      </div>
+    </div>
+    <div class="qbank-section" id="t4_qbank"></div>
+  </div>
+
+  <!-- ==================== TOPIC 5: A.C. GENERATORS & TRANSFORMERS ==================== -->
+  <div id="t5" class="topic-panel">
+    <div class="top-grid">
+      <div class="card" id="t5_concept_card"></div>
+      <div class="card">
+        <h2 id="t5_sim_title">Interactive Tool 5: A.C. Generator (&epsilon;<sub>0</sub> = NBA&omega;), Transformer &amp; Power Grid Lab</h2>
+        <div class="sim-split">
+          <div>
+            <div class="control-group">
+              <label><span id="t5_lbl_f">Generator Rotation Frequency f (Hz):</span> <span id="t5_f_val">50 Hz</span></label>
+              <input type="range" id="t5_f" min="25" max="100" step="25" value="50">
+            </div>
+            <div class="control-group">
+              <label><span id="t5_lbl_ratio">Step-Up Transformer Turns Ratio N<sub>s</sub> / N<sub>p</sub>:</span> <span id="t5_ratio_val">20&times;</span></label>
+              <input type="range" id="t5_ratio" min="1" max="40" step="1" value="20">
+            </div>
+            <div class="control-group">
+              <label><span id="t5_lbl_p">Power Plant Output P (MW) at V<sub>gen</sub> = 10 kV:</span> <span id="t5_p_val">100 MW</span></label>
+              <input type="range" id="t5_p" min="20" max="200" step="20" value="100">
+            </div>
+            <div class="control-group">
+              <label id="t5_lbl_core">Transformer Core Design:</label>
+              <select id="t5_core">
+                <option value="lam">Laminated Soft Iron Core (Minimizes Eddy Currents &amp; Hysteresis)</option>
+                <option value="solid">Solid Unlaminated Iron Block (Severe Eddy Current Heating!)</option>
+              </select>
+            </div>
+            <div class="sim-output" id="t5_out"></div>
+          </div>
+          <div class="svg-stage">
+            <svg id="t5_svg" viewBox="0 0 280 235"></svg>
+            <div class="svg-caption" id="t5_svg_cap">Live SVG: High-Voltage Grid P<sub>loss</sub> = I<sup>2</sup>R &prop; 1/V<sup>2</sup></div>
+          </div>
+        </div>
+        <div class="whatif-box" id="t5_whatif"></div>
+      </div>
+    </div>
+    <div class="qbank-section" id="t5_qbank"></div>
+  </div>
+
+  <!-- ==================== TOPIC 6: WHAT-IF CONCEPT CHECK DRILL (2000-2026 EXAM TRAPS) ==================== -->
+  <div id="t6" class="topic-panel">
+    <div class="qbank-section" id="t6_qbank"></div>
+  </div>
+</div>
+
+<footer id="footer_txt">
+  HKCEE &amp; HKDSE Physics (Electromagnetism) Complete Revision &amp; What-If Exam Trap Drill (2000–2026) &bull; Public exam marking focus keywords are highlighted in <span class="kw">red and bold</span>.
+</footer>
+
+<script>
+(function() {
+  let lang = 'en';
+  const itemLang = {};
+  const simBoxLang = { t1: 'en', t2: 'en', t3: 'en', t4: 'en', t5: 'en' };
+  let drillCategory = 'all';
+
+  // ==================== REUSABLE SVG DIAGRAM HELPERS (viewBox="0 0 260 175") ====================
+  function svgWrap(inner) {
+    return '<svg viewBox="0 0 260 175" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="0" y="0" width="260" height="175" rx="8" fill="#f8fafc"/>' +
+      inner +
+      '</svg>';
+  }
+
+  const svgs = {
+    wire2I2r: svgWrap(
+      '<circle cx="130" cy="88" r="28" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="4,3"/>' +
+      '<circle cx="130" cy="88" r="56" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>' +
+      '<circle cx="130" cy="88" r="11" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>' +
+      '<circle cx="130" cy="88" r="3.5" fill="#dc2626"/>' +
+      '<text x="108" y="72" font-size="9.5" fill="#dc2626" font-weight="bold">2I Out (&odot;)</text>' +
+      '<line x1="130" y1="88" x2="186" y2="88" stroke="#0f172a" stroke-width="1.8"/>' +
+      '<circle cx="158" cy="88" r="3" fill="#0284c7"/><text x="150" y="102" font-size="9" fill="#0284c7" font-weight="bold">r: B</text>' +
+      '<circle cx="186" cy="88" r="3.5" fill="#dc2626"/><text x="174" y="102" font-size="9" fill="#dc2626" font-weight="bold">2r: B</text>' +
+      '<text x="42" y="162" font-size="9.5" fill="#0369a1" font-weight="bold">B = &mu;&#8320;(2I) / [2&pi;(2r)] = B (Unchanged)</text>'
+    ),
+    parallelWires: svgWrap(
+      '<line x1="55" y1="22" x2="55" y2="148" stroke="#0284c7" stroke-width="3.5"/>' +
+      '<line x1="115" y1="22" x2="115" y2="148" stroke="#0284c7" stroke-width="3.5"/>' +
+      '<text x="35" y="16" font-size="9" fill="#0369a1" font-weight="bold">I&#8321;=10A&uarr;</text>' +
+      '<text x="102" y="16" font-size="9" fill="#0369a1" font-weight="bold">I&#8322;=2A&uarr;</text>' +
+      '<line x1="58" y1="85" x2="82" y2="85" stroke="#dc2626" stroke-width="2.5"/><polygon points="82,85 75,81 75,89" fill="#dc2626"/>' +
+      '<line x1="112" y1="85" x2="88" y2="85" stroke="#dc2626" stroke-width="2.5"/><polygon points="88,85 95,81 95,89" fill="#dc2626"/>' +
+      '<text x="48" y="163" font-size="9" fill="#dc2626" font-weight="bold">Same: Attract (F&#8321;=F&#8322;)</text>' +
+      '<line x1="168" y1="22" x2="168" y2="148" stroke="#475569" stroke-width="3.5"/>' +
+      '<line x1="215" y1="22" x2="215" y2="148" stroke="#475569" stroke-width="3.5"/>' +
+      '<text x="158" y="16" font-size="9" fill="#334155" font-weight="bold">I&#8321;&uarr;</text>' +
+      '<text x="208" y="16" font-size="9" fill="#334155" font-weight="bold">I&#8322;&darr;</text>' +
+      '<line x1="165" y1="85" x2="142" y2="85" stroke="#dc2626" stroke-width="2.5"/><polygon points="142,85 149,81 149,89" fill="#dc2626"/>' +
+      '<line x1="218" y1="85" x2="242" y2="85" stroke="#dc2626" stroke-width="2.5"/><polygon points="242,85 235,81 235,89" fill="#dc2626"/>' +
+      '<text x="156" y="163" font-size="9" fill="#dc2626" font-weight="bold">Opposite: Repel</text>'
+    ),
+    stretchedSolenoid: svgWrap(
+      '<rect x="20" y="25" width="90" height="36" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="32" y="47" font-size="9.5" fill="#0369a1" font-weight="bold">Length L, N turns</text>' +
+      '<text x="130" y="47" font-size="10" fill="#0f172a" font-weight="bold">&rArr; B = &mu;&#8320;(N/L)I</text>' +
+      '<rect x="20" y="92" width="180" height="36" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>' +
+      '<text x="48" y="114" font-size="9.5" fill="#dc2626" font-weight="bold">Stretched to 2L (Same N, I)</text>' +
+      '<text x="35" y="155" font-size="10" fill="#dc2626" font-weight="bold">n = N/(2L) halves &rArr; B&#8345;&#8337;&#8348; = &frac12;B</text>'
+    ),
+    softIronCore: svgWrap(
+      '<rect x="28" y="45" width="85" height="55" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="45" y="76" font-size="9.5" fill="#0369a1" font-weight="bold">Air Core (&mu;&#7523;=1)</text>' +
+      '<text x="42" y="116" font-size="9" fill="#475569" font-weight="bold">Weak B-field</text>' +
+      '<rect x="142" y="45" width="95" height="55" rx="5" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/>' +
+      '<line x1="130" y1="60" x2="248" y2="60" stroke="#dc2626" stroke-width="2"/><polygon points="248,60 241,56 241,64" fill="#dc2626"/>' +
+      '<line x1="130" y1="73" x2="248" y2="73" stroke="#dc2626" stroke-width="2"/><polygon points="248,73 241,69 241,77" fill="#dc2626"/>' +
+      '<line x1="130" y1="86" x2="248" y2="86" stroke="#dc2626" stroke-width="2"/><polygon points="248,86 241,82 241,90" fill="#dc2626"/>' +
+      '<text x="152" y="37" font-size="9.5" fill="#dc2626" font-weight="bold">Soft Iron (&mu;&#7523;&gg;1)</text>' +
+      '<text x="135" y="116" font-size="9" fill="#dc2626" font-weight="bold">100s&times; B &amp; Demagnetizes Fast</text>'
+    ),
+    flatCoil: svgWrap(
+      '<circle cx="95" cy="85" r="46" fill="none" stroke="#0284c7" stroke-width="4"/>' +
+      '<circle cx="95" cy="85" r="3" fill="#dc2626"/>' +
+      '<line x1="95" y1="85" x2="141" y2="85" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="3,2"/>' +
+      '<text x="112" y="80" font-size="9.5" fill="#0f172a" font-weight="bold">R</text>' +
+      '<polygon points="95,39 102,34 102,44" fill="#dc2626"/>' +
+      '<text x="64" y="26" font-size="9.5" fill="#dc2626" font-weight="bold">Anticlockwise &rArr; N</text>' +
+      '<text x="152" y="65" font-size="10" fill="#0369a1" font-weight="bold">Center B:</text>' +
+      '<text x="152" y="83" font-size="10.5" fill="#dc2626" font-weight="bold">B = &mu;&#8320;NI / (2R)</text>' +
+      '<text x="152" y="102" font-size="8.5" fill="#475569" font-weight="bold">(No &pi; in denominator!)</text>'
+    ),
+    compassBelowWire: svgWrap(
+      '<line x1="30" y1="75" x2="230" y2="75" stroke="#0284c7" stroke-width="4"/>' +
+      '<polygon points="210,75 198,69 198,81" fill="#0284c7"/>' +
+      '<text x="72" y="63" font-size="9.5" fill="#0369a1" font-weight="bold">Current I: South &rarr; North</text>' +
+      '<circle cx="130" cy="118" r="20" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>' +
+      '<line x1="115" y1="118" x2="145" y2="118" stroke="#dc2626" stroke-width="3"/>' +
+      '<polygon points="115,118 123,113 123,123" fill="#dc2626"/>' +
+      '<text x="98" y="152" font-size="9.5" fill="#dc2626" font-weight="bold">Compass BELOW: Deflects WEST</text>' +
+      '<text x="85" y="34" font-size="9" fill="#475569" font-weight="bold">(Compass ABOVE deflects EAST)</text>'
+    ),
+    parallelWireZeroF: svgWrap(
+      '<rect x="18" y="45" width="26" height="80" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="26" y="89" font-size="11" fill="#dc2626" font-weight="bold">N</text>' +
+      '<rect x="216" y="45" width="26" height="80" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="224" y="89" font-size="11" fill="#2563eb" font-weight="bold">S</text>' +
+      '<line x1="48" y1="62" x2="212" y2="62" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>' +
+      '<line x1="48" y1="108" x2="212" y2="108" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>' +
+      '<line x1="65" y1="85" x2="195" y2="85" stroke="#0f172a" stroke-width="4.5"/>' +
+      '<polygon points="165,85 154,79 154,91" fill="#f59e0b"/>' +
+      '<text x="85" y="76" font-size="9.5" fill="#0f172a" font-weight="bold">Wire Parallel to B (&theta;=0&deg;)</text>' +
+      '<text x="64" y="148" font-size="10.5" fill="#dc2626" font-weight="bold">F = BIl sin0&deg; = 0 (ZERO Force!)</text>'
+    ),
+    motorTorque: svgWrap(
+      '<rect x="16" y="48" width="24" height="72" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="23" y="88" font-size="11" fill="#dc2626" font-weight="bold">N</text>' +
+      '<rect x="220" y="48" width="24" height="72" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="227" y="88" font-size="11" fill="#2563eb" font-weight="bold">S</text>' +
+      '<line x1="44" y1="84" x2="216" y2="84" stroke="#94a3b8" stroke-dasharray="4,3"/>' +
+      '<line x1="78" y1="84" x2="182" y2="84" stroke="#0f172a" stroke-width="4.5"/>' +
+      '<circle cx="130" cy="84" r="4.5" fill="#f59e0b"/>' +
+      '<line x1="78" y1="84" x2="78" y2="42" stroke="#dc2626" stroke-width="2.8"/><polygon points="78,42 73,50 83,50" fill="#dc2626"/>' +
+      '<line x1="182" y1="84" x2="182" y2="126" stroke="#dc2626" stroke-width="2.8"/><polygon points="182,126 177,118 187,118" fill="#dc2626"/>' +
+      '<text x="58" y="34" font-size="9.5" fill="#dc2626" font-weight="bold">Horizontal (&theta;=0&deg;): Max &tau; = NBIA</text>' +
+      '<text x="48" y="156" font-size="9" fill="#0369a1" font-weight="bold">Vertical (&theta;=90&deg;): &tau;=0 (Inertia carries past)</text>'
+    ),
+    slipRingsTrap: svgWrap(
+      '<circle cx="70" cy="65" r="18" fill="none" stroke="#0284c7" stroke-width="3.5"/>' +
+      '<circle cx="70" cy="108" r="18" fill="none" stroke="#0284c7" stroke-width="3.5"/>' +
+      '<text x="26" y="148" font-size="9.5" fill="#0369a1" font-weight="bold">Full Slip Rings + D.C.</text>' +
+      '<line x1="180" y1="32" x2="180" y2="128" stroke="#0f172a" stroke-width="3.5"/>' +
+      '<path d="M 155,48 Q 180,35 205,48" fill="none" stroke="#dc2626" stroke-width="2.2"/>' +
+      '<polygon points="155,48 162,43 161,51" fill="#dc2626"/>' +
+      '<polygon points="205,48 198,43 199,51" fill="#dc2626"/>' +
+      '<text x="132" y="148" font-size="9.5" fill="#dc2626" font-weight="bold">Oscillates About Vertical!</text>'
+    ),
+    loudspeaker: svgWrap(
+      '<rect x="28" y="35" width="38" height="100" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>' +
+      '<text x="36" y="88" font-size="10" fill="#0f172a" font-weight="bold">Radial B</text>' +
+      '<rect x="66" y="65" width="22" height="40" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>' +
+      '<polygon points="88,65 155,28 155,142 88,105" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<path d="M 172,58 Q 186,85 172,112" fill="none" stroke="#dc2626" stroke-width="2.5"/>' +
+      '<path d="M 188,48 Q 206,85 188,122" fill="none" stroke="#dc2626" stroke-width="2.5"/>' +
+      '<text x="165" y="34" font-size="9.5" fill="#dc2626" font-weight="bold">f_sound = f_a.c.</text>' +
+      '<text x="95" y="160" font-size="9" fill="#0369a1" font-weight="bold">2f a.c. &rArr; 2f Pitch</text>'
+    ),
+    currentBalance: svgWrap(
+      '<line x1="35" y1="88" x2="225" y2="88" stroke="#0f172a" stroke-width="3.5"/>' +
+      '<polygon points="130,88 122,105 138,105" fill="#475569"/>' +
+      '<rect x="172" y="75" width="16" height="13" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>' +
+      '<text x="162" y="68" font-size="9" fill="#92400e" font-weight="bold">Rider mg</text>' +
+      '<line x1="65" y1="88" x2="65" y2="128" stroke="#dc2626" stroke-width="2.8"/><polygon points="65,128 60,120 70,120" fill="#dc2626"/>' +
+      '<text x="38" y="142" font-size="9" fill="#dc2626" font-weight="bold">F = BIl Down</text>' +
+      '<text x="32" y="34" font-size="9.5" fill="#0369a1" font-weight="bold">Reverse BOTH B &amp; I &rArr; F Unchanged!</text>'
+    ),
+    radialMotor: svgWrap(
+      '<path d="M 48,40 A 55,55 0 0,0 48,130 L 32,130 L 32,40 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>' +
+      '<path d="M 212,40 A 55,55 0 0,1 212,130 L 228,130 L 228,40 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>' +
+      '<circle cx="130" cy="85" r="26" fill="#94a3b8" stroke="#334155" stroke-width="2"/>' +
+      '<line x1="56" y1="62" x2="105" y2="75" stroke="#dc2626" stroke-width="1.5"/>' +
+      '<line x1="56" y1="108" x2="105" y2="95" stroke="#dc2626" stroke-width="1.5"/>' +
+      '<line x1="204" y1="62" x2="155" y2="75" stroke="#dc2626" stroke-width="1.5"/>' +
+      '<line x1="204" y1="108" x2="155" y2="95" stroke="#dc2626" stroke-width="1.5"/>' +
+      '<text x="58" y="25" font-size="9.5" fill="#dc2626" font-weight="bold">Radial Field: Steady Max Torque</text>'
+    ),
+    chargeZeroWork: svgWrap(
+      '<circle cx="130" cy="86" r="46" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5,3"/>' +
+      '<circle cx="176" cy="86" r="5.5" fill="#dc2626"/>' +
+      '<line x1="176" y1="86" x2="176" y2="42" stroke="#16a34a" stroke-width="2.5"/><polygon points="176,42 171,50 181,50" fill="#16a34a"/>' +
+      '<line x1="176" y1="86" x2="136" y2="86" stroke="#dc2626" stroke-width="2.5"/><polygon points="136,86 144,81 144,91" fill="#dc2626"/>' +
+      '<text x="182" y="54" font-size="9.5" fill="#16a34a" font-weight="bold">v</text>' +
+      '<text x="142" y="78" font-size="9.5" fill="#dc2626" font-weight="bold">F &perp; v</text>' +
+      '<text x="48" y="156" font-size="9.5" fill="#0369a1" font-weight="bold">W = Fs cos90&deg; = 0 &rArr; Speed &amp; KE Constant</text>'
+    ),
+    protonVsAlpha: svgWrap(
+      '<path d="M 35,142 L 75,142 A 34,34 0 0,0 109,108" fill="none" stroke="#0284c7" stroke-width="2.8"/>' +
+      '<path d="M 35,142 L 75,142 A 68,68 0 0,0 143,74" fill="none" stroke="#dc2626" stroke-width="2.8"/>' +
+      '<text x="115" y="112" font-size="9.5" fill="#0284c7" font-weight="bold">Proton (r_p)</text>' +
+      '<text x="145" y="76" font-size="9.5" fill="#dc2626" font-weight="bold">Alpha: r_&alpha; = 2r_p</text>' +
+      '<text x="42" y="26" font-size="9.5" fill="#0f172a" font-weight="bold">r = mv/(BQ): &alpha;(4m,+2e) &rArr; 2&times; Radius</text>'
+    ),
+    velocitySelector: svgWrap(
+      '<line x1="55" y1="36" x2="205" y2="36" stroke="#dc2626" stroke-width="4"/><text x="210" y="40" font-size="10" fill="#dc2626" font-weight="bold">+V</text>' +
+      '<line x1="55" y1="138" x2="205" y2="138" stroke="#2563eb" stroke-width="4"/><text x="210" y="142" font-size="10" fill="#2563eb" font-weight="bold">0V</text>' +
+      '<line x1="30" y1="87" x2="230" y2="87" stroke="#16a34a" stroke-width="3"/><polygon points="230,87 221,82 221,92" fill="#16a34a"/>' +
+      '<line x1="130" y1="87" x2="130" y2="54" stroke="#dc2626" stroke-width="2.2"/><polygon points="130,54 126,61 134,61" fill="#dc2626"/>' +
+      '<line x1="130" y1="87" x2="130" y2="120" stroke="#0284c7" stroke-width="2.2"/><polygon points="130,120 126,113 134,113" fill="#0284c7"/>' +
+      '<text x="136" y="64" font-size="9" fill="#dc2626" font-weight="bold">F_B = BQv</text>' +
+      '<text x="136" y="116" font-size="9" fill="#0284c7" font-weight="bold">F_E = QE</text>' +
+      '<text x="64" y="162" font-size="9.5" fill="#16a34a" font-weight="bold">v = E / B (Independent of Q, m)</text>'
+    ),
+    hallProbe: svgWrap(
+      '<polygon points="55,75 185,55 205,95 75,115" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>' +
+      '<line x1="130" y1="22" x2="130" y2="145" stroke="#dc2626" stroke-width="2.2"/><polygon points="130,145 125,137 135,137" fill="#dc2626"/>' +
+      '<text x="138" y="34" font-size="9.5" fill="#dc2626" font-weight="bold">B &perp; Slice</text>' +
+      '<text x="68" y="92" font-size="9" fill="#0f172a" font-weight="bold">Thin Semiconductor (t)</text>' +
+      '<text x="58" y="160" font-size="9.5" fill="#0369a1" font-weight="bold">V_H = BI / (nQt) &mdash; Small n, t</text>'
+    ),
+    electronDownward: svgWrap(
+      '<text x="85" y="25" font-size="9.5" fill="#475569" font-weight="bold">&otimes; B Into Page</text>' +
+      '<path d="M 35,62 L 105,62 A 58,58 0 0,1 163,120" fill="none" stroke="#dc2626" stroke-width="3"/>' +
+      '<circle cx="35" cy="62" r="5" fill="#0284c7"/>' +
+      '<text x="30" y="50" font-size="9.5" fill="#0369a1" font-weight="bold">e&minus; v &rarr;</text>' +
+      '<text x="115" y="142" font-size="9.5" fill="#dc2626" font-weight="bold">Curves DOWNWARD</text>' +
+      '<text x="52" y="162" font-size="8.8" fill="#475569" font-weight="bold">(Conventional current I points LEFT)</text>'
+    ),
+    helicalPath: svgWrap(
+      '<line x1="25" y1="88" x2="235" y2="88" stroke="#94a3b8" stroke-dasharray="4,3" stroke-width="1.5"/>' +
+      '<path d="M 35,88 C 55,35 75,35 90,88 C 105,141 125,141 140,88 C 155,35 175,35 190,88 C 205,141 220,141 232,88" fill="none" stroke="#dc2626" stroke-width="2.6"/>' +
+      '<text x="48" y="26" font-size="9.5" fill="#0369a1" font-weight="bold">Oblique Entry (0&deg; &lt; &theta; &lt; 90&deg;)</text>' +
+      '<text x="64" y="160" font-size="9.5" fill="#dc2626" font-weight="bold">Helical Path (v_&perp; circle + v_&parallel; drift)</text>'
+    ),
+    slitRingVsClosed: svgWrap(
+      '<ellipse cx="68" cy="108" rx="38" ry="14" fill="none" stroke="#0284c7" stroke-width="3.5"/>' +
+      '<rect x="56" y="42" width="24" height="38" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="63" y="75" font-size="10" fill="#dc2626" font-weight="bold">N</text>' +
+      '<text x="26" y="142" font-size="9" fill="#0369a1" font-weight="bold">Closed: &epsilon;&ne;0, I&ne;0</text>' +
+      '<text x="36" y="156" font-size="9" fill="#dc2626" font-weight="bold">a &lt; g (Braked)</text>' +
+      '<path d="M 154,108 A 38,14 0 1,1 186,121" fill="none" stroke="#475569" stroke-width="3.5"/>' +
+      '<rect x="180" y="42" width="24" height="38" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="187" y="75" font-size="10" fill="#dc2626" font-weight="bold">N</text>' +
+      '<text x="145" y="142" font-size="9" fill="#0369a1" font-weight="bold">Slit: &epsilon;&ne;0, I = 0!</text>' +
+      '<text x="155" y="156" font-size="9" fill="#16a34a" font-weight="bold">a = g (Free Fall)</text>'
+    ),
+    faradaySpeed: svgWrap(
+      '<path d="M 28,125 Q 72,125 85,55 Q 98,125 142,125" fill="none" stroke="#dc2626" stroke-width="2.8"/>' +
+      '<path d="M 28,125 Q 105,125 130,88 Q 155,125 232,125" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="4,3"/>' +
+      '<text x="68" y="44" font-size="9.5" fill="#dc2626" font-weight="bold">Fast Push (2v): Peak 2&epsilon;</text>' +
+      '<text x="135" y="82" font-size="9" fill="#0284c7" font-weight="bold">Slow Push (v): Peak &epsilon;</text>' +
+      '<text x="52" y="154" font-size="9" fill="#0f172a" font-weight="bold">Same Area (Total Charge Q = N&Delta;&Phi;/R)</text>'
+    ),
+    lenzPole: svgWrap(
+      '<rect x="42" y="25" width="32" height="44" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="53" y="62" font-size="11" fill="#dc2626" font-weight="bold">N</text>' +
+      '<line x1="84" y1="32" x2="84" y2="64" stroke="#dc2626" stroke-width="2.5"/><polygon points="84,64 79,56 89,56" fill="#dc2626"/>' +
+      '<rect x="30" y="85" width="56" height="45" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="34" y="103" font-size="9" fill="#dc2626" font-weight="bold">Top = N (Repel)</text>' +
+      '<rect x="165" y="25" width="32" height="44" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="176" y="62" font-size="11" fill="#dc2626" font-weight="bold">N</text>' +
+      '<line x1="208" y1="64" x2="208" y2="32" stroke="#16a34a" stroke-width="2.5"/><polygon points="208,32 203,40 213,40" fill="#16a34a"/>' +
+      '<rect x="152" y="85" width="62" height="45" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="155" y="103" font-size="9" fill="#16a34a" font-weight="bold">Top = S (Attract)</text>'
+    ),
+    slidingRod: svgWrap(
+      '<line x1="40" y1="45" x2="220" y2="45" stroke="#334155" stroke-width="3"/>' +
+      '<line x1="40" y1="125" x2="220" y2="125" stroke="#334155" stroke-width="3"/>' +
+      '<rect x="34" y="70" width="12" height="30" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="20" y="89" font-size="9.5" fill="#92400e" font-weight="bold">R</text>' +
+      '<line x1="145" y1="40" x2="145" y2="130" stroke="#0284c7" stroke-width="5"/>' +
+      '<line x1="145" y1="85" x2="195" y2="85" stroke="#16a34a" stroke-width="2.5"/><polygon points="195,85 187,80 187,90" fill="#16a34a"/>' +
+      '<line x1="145" y1="85" x2="100" y2="85" stroke="#dc2626" stroke-width="2.5"/><polygon points="100,85 108,80 108,90" fill="#dc2626"/>' +
+      '<text x="155" y="77" font-size="9" fill="#16a34a" font-weight="bold">F_pull, v &rarr;</text>' +
+      '<text x="92" y="77" font-size="9" fill="#dc2626" font-weight="bold">F_B = B&sup2;l&sup2;v/R</text>' +
+      '<text x="68" y="156" font-size="9.5" fill="#0369a1" font-weight="bold">&epsilon; = Blv &nbsp;|&nbsp; F_pull v = I&sup2;R</text>'
+    ),
+    eddySlottedPlate: svgWrap(
+      '<rect x="32" y="38" width="68" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>' +
+      '<ellipse cx="66" cy="79" rx="20" ry="26" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>' +
+      '<text x="26" y="140" font-size="9" fill="#dc2626" font-weight="bold">Solid: Strong Eddy</text>' +
+      '<text x="34" y="154" font-size="9" fill="#dc2626" font-weight="bold">Stops Quickly</text>' +
+      '<rect x="148" y="38" width="68" height="82" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>' +
+      '<line x1="164" y1="62" x2="164" y2="120" stroke="#f8fafc" stroke-width="4"/>' +
+      '<line x1="182" y1="62" x2="182" y2="120" stroke="#f8fafc" stroke-width="4"/>' +
+      '<line x1="200" y1="62" x2="200" y2="120" stroke="#f8fafc" stroke-width="4"/>' +
+      '<text x="142" y="140" font-size="9" fill="#16a34a" font-weight="bold">Slotted: Weak Eddy</text>' +
+      '<text x="146" y="154" font-size="9" fill="#16a34a" font-weight="bold">Swings Freely</text>'
+    ),
+    loopInsideUniformB: svgWrap(
+      '<rect x="24" y="25" width="212" height="120" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>' +
+      '<text x="72" y="42" font-size="9.5" fill="#1e40af" font-weight="bold">&otimes; Wide Uniform B-Field</text>' +
+      '<rect x="78" y="60" width="76" height="58" fill="#ffffff" stroke="#0284c7" stroke-width="3"/>' +
+      '<line x1="154" y1="89" x2="195" y2="89" stroke="#16a34a" stroke-width="2.5"/><polygon points="195,89 187,84 187,94" fill="#16a34a"/>' +
+      '<text x="165" y="81" font-size="9.5" fill="#16a34a" font-weight="bold">v &rarr;</text>' +
+      '<text x="52" y="162" font-size="9.5" fill="#dc2626" font-weight="bold">&Phi; = BA Constant (&Delta;&Phi;/&Delta;t = 0) &rArr; &epsilon; = 0</text>'
+    ),
+    acGenDoubleFreq: svgWrap(
+      '<line x1="30" y1="88" x2="235" y2="88" stroke="#475569" stroke-width="1.5"/>' +
+      '<line x1="30" y1="25" x2="30" y2="150" stroke="#475569" stroke-width="1.5"/>' +
+      '<path d="M 30,88 Q 80,45 130,88 Q 180,131 230,88" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,3"/>' +
+      '<path d="M 30,88 Q 55,15 80,88 Q 105,161 130,88 Q 155,15 180,88 Q 205,161 230,88" fill="none" stroke="#dc2626" stroke-width="2.5"/>' +
+      '<text x="95" y="24" font-size="9.5" fill="#dc2626" font-weight="bold">2f &rArr; Peak 2&epsilon;&#8320; &amp; Half T</text>'
+    ),
+    acGenFluxVsEmf: svgWrap(
+      '<rect x="28" y="45" width="76" height="52" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>' +
+      '<text x="34" y="74" font-size="9" fill="#0369a1" font-weight="bold">Vertical Coil</text>' +
+      '<text x="32" y="116" font-size="9" fill="#0369a1" font-weight="bold">&Phi; Max, &epsilon; = 0</text>' +
+      '<line x1="145" y1="72" x2="232" y2="72" stroke="#dc2626" stroke-width="4.5"/>' +
+      '<text x="148" y="56" font-size="9" fill="#dc2626" font-weight="bold">Horizontal Coil</text>' +
+      '<text x="145" y="116" font-size="9" fill="#dc2626" font-weight="bold">&Phi; = 0, &epsilon; MAX!</text>'
+    ),
+    transformerDcTrap: svgWrap(
+      '<rect x="85" y="38" width="90" height="84" rx="6" fill="none" stroke="#475569" stroke-width="10"/>' +
+      '<rect x="22" y="62" width="44" height="34" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>' +
+      '<text x="27" y="83" font-size="9.5" fill="#92400e" font-weight="bold">12V DC</text>' +
+      '<circle cx="212" cy="79" r="18" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>' +
+      '<text x="201" y="83" font-size="10" fill="#dc2626" font-weight="bold">0 V</text>' +
+      '<text x="44" y="152" font-size="9.5" fill="#dc2626" font-weight="bold">Steady D.C. &rArr; d&Phi;/dt = 0 &rArr; V_s = 0 V!</text>'
+    ),
+    gridStepUp: svgWrap(
+      '<rect x="18" y="62" width="46" height="36" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="24" y="84" font-size="9" fill="#0369a1" font-weight="bold">20&times; V</text>' +
+      '<line x1="64" y1="80" x2="236" y2="80" stroke="#dc2626" stroke-width="3.5"/>' +
+      '<text x="92" y="68" font-size="9.5" fill="#dc2626" font-weight="bold">I = P/V &rarr; 1/20 I</text>' +
+      '<text x="56" y="114" font-size="10" fill="#16a34a" font-weight="bold">P_loss = I&sup2;R &prop; 1/V&sup2; &rarr; 1/400!</text>'
+    ),
+    laminatedCore: svgWrap(
+      '<rect x="35" y="42" width="65" height="72" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/>' +
+      '<text x="32" y="132" font-size="9" fill="#dc2626" font-weight="bold">Solid: High Eddy</text>' +
+      '<rect x="148" y="42" width="12" height="72" fill="#cbd5e1" stroke="#0284c7" stroke-width="1.5"/>' +
+      '<rect x="163" y="42" width="12" height="72" fill="#cbd5e1" stroke="#0284c7" stroke-width="1.5"/>' +
+      '<rect x="178" y="42" width="12" height="72" fill="#cbd5e1" stroke="#0284c7" stroke-width="1.5"/>' +
+      '<rect x="193" y="42" width="12" height="72" fill="#cbd5e1" stroke="#0284c7" stroke-width="1.5"/>' +
+      '<text x="136" y="132" font-size="9" fill="#16a34a" font-weight="bold">Laminated: Low Loss</text>'
+    ),
+    rmsVsPeak: svgWrap(
+      '<line x1="28" y1="88" x2="235" y2="88" stroke="#475569" stroke-width="1.5"/>' +
+      '<path d="M 28,88 Q 80,18 132,88 Q 184,158 235,88" fill="none" stroke="#0284c7" stroke-width="2.6"/>' +
+      '<line x1="28" y1="45" x2="235" y2="45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>' +
+      '<text x="142" y="39" font-size="9.5" fill="#dc2626" font-weight="bold">V&#8320; = 220&radic;2 &approx; 311 V</text>' +
+      '<line x1="28" y1="58" x2="235" y2="58" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>' +
+      '<text x="142" y="72" font-size="9.5" fill="#16a34a" font-weight="bold">V_rms = 220 V</text>'
+    ),
+    // Extra 2000-2026 HKCEE & HKDSE Trap SVGs
+    earthFieldSuperposition: svgWrap(
+      '<line x1="130" y1="150" x2="130" y2="30" stroke="#16a34a" stroke-width="2.5"/><polygon points="130,30 125,38 135,38" fill="#16a34a"/>' +
+      '<text x="138" y="42" font-size="9.5" fill="#16a34a" font-weight="bold">B_Earth (North)</text>' +
+      '<line x1="130" y1="150" x2="205" y2="150" stroke="#0284c7" stroke-width="2.5"/><polygon points="205,150 197,145 197,155" fill="#0284c7"/>' +
+      '<text x="165" y="165" font-size="9.5" fill="#0284c7" font-weight="bold">B_coil (East)</text>' +
+      '<line x1="130" y1="150" x2="205" y2="30" stroke="#dc2626" stroke-width="3"/><polygon points="205,30 196,35 204,40" fill="#dc2626"/>' +
+      '<text x="172" y="88" font-size="9.5" fill="#dc2626" font-weight="bold">tan&theta; = B_coil / B_E</text>'
+    ),
+    ironRingShielding: svgWrap(
+      '<rect x="20" y="55" width="22" height="65" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="27" y="92" font-size="11" fill="#dc2626" font-weight="bold">N</text>' +
+      '<rect x="218" y="55" width="22" height="65" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="225" y="92" font-size="11" fill="#2563eb" font-weight="bold">S</text>' +
+      '<circle cx="130" cy="87" r="44" fill="none" stroke="#475569" stroke-width="11"/>' +
+      '<path d="M 45,75 Q 85,42 130,42 Q 175,42 215,75" fill="none" stroke="#0284c7" stroke-width="2"/>' +
+      '<path d="M 45,99 Q 85,132 130,132 Q 175,132 215,99" fill="none" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="102" y="91" font-size="9.5" fill="#dc2626" font-weight="bold">B = 0 Inside!</text>'
+    ),
+    copperVsPlasticTube: svgWrap(
+      '<rect x="52" y="25" width="32" height="120" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>' +
+      '<rect x="60" y="75" width="16" height="24" fill="#dc2626"/>' +
+      '<text x="35" y="160" font-size="9" fill="#475569" font-weight="bold">Plastic: a = g (Fast)</text>' +
+      '<rect x="165" y="25" width="32" height="120" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>' +
+      '<rect x="173" y="65" width="16" height="24" fill="#dc2626"/>' +
+      '<text x="132" y="160" font-size="9" fill="#dc2626" font-weight="bold">Copper: Terminal v (F_B=mg)</text>'
+    ),
+    stepDownConsumerTrap: svgWrap(
+      '<rect x="22" y="55" width="52" height="52" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+      '<text x="29" y="85" font-size="9.5" fill="#0369a1" font-weight="bold">400 kV</text>' +
+      '<line x1="74" y1="81" x2="155" y2="81" stroke="#dc2626" stroke-width="3"/>' +
+      '<text x="86" y="71" font-size="9" fill="#dc2626" font-weight="bold">Low I Grid</text>' +
+      '<rect x="155" y="55" width="82" height="52" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>' +
+      '<text x="162" y="78" font-size="9" fill="#15803d" font-weight="bold">Step-Down</text>' +
+      '<text x="164" y="94" font-size="9" fill="#15803d" font-weight="bold">&rArr; 220 V Safe</text>'
+    ),
+    galvanometerDamping: svgWrap(
+      '<path d="M 35,88 A 50,50 0 0,0 35,148" fill="none" stroke="#dc2626" stroke-width="4"/>' +
+      '<path d="M 225,88 A 50,50 0 0,1 225,148" fill="none" stroke="#2563eb" stroke-width="4"/>' +
+      '<rect x="98" y="88" width="64" height="54" rx="4" fill="#fed7aa" stroke="#c2410c" stroke-width="2.5"/>' +
+      '<line x1="130" y1="88" x2="130" y2="35" stroke="#0f172a" stroke-width="3"/>' +
+      '<text x="64" y="25" font-size="9.5" fill="#dc2626" font-weight="bold">Aluminium Former: Eddy Damping</text>'
+    ),
+    halvedTransformerTurns: svgWrap(
+      '<rect x="85" y="38" width="90" height="80" rx="6" fill="none" stroke="#475569" stroke-width="9"/>' +
+      '<text x="20" y="75" font-size="9.5" fill="#0369a1" font-weight="bold">&frac12; N_p</text>' +
+      '<text x="192" y="75" font-size="9.5" fill="#0369a1" font-weight="bold">&frac12; N_s</text>' +
+      '<text x="42" y="142" font-size="9.5" fill="#16a34a" font-weight="bold">V_s / V_p = (&frac12;N_s)/(&frac12;N_p) Unchanged!</text>' +
+      '<text x="36" y="158" font-size="9" fill="#dc2626" font-weight="bold">(Trap: Primary current I_p rises if &frac12;N_p!)</text>'
+    )
+  };
+
+  // ==================== TOPIC 1–5 QUESTION BANKS (30 Qs, EACH WITH SVG) ====================
+  const qBank = {
+    t1: [
+      {
+        ref: 'DSE 2012, 2017, 2023',
+        svg: svgs.wire2I2r,
+        cap_en: 'Fig 1.1: Straight Wire B = μ₀I / (2πr)',
+        cap_zh: '圖 1.1：長直導線磁場 B = μ₀I / (2πr)',
+        q_en: 'What if the <span class="kw">current I</span> in a long straight wire is <span class="kw">doubled (2I)</span> and the perpendicular distance <span class="kw">r</span> from the wire is also <span class="kw">doubled (2r)</span>? How does the <span class="kw">magnetic flux density B</span> change?',
+        a_en: '<span class="kw">B remains UNCHANGED!</span> By <span class="kw">B = &mu;<sub>0</sub>I / (2&pi;r)</span>, B is directly proportional to <span class="kw">I</span> and inversely proportional to <span class="kw">r</span>. Doubling both I and r gives B<sub>new</sub> = &mu;<sub>0</sub>(2I) / [2&pi;(2r)] = <span class="kw">B</span>.',
+        sim_en: 'Try Tool 1 above: Double both Current I and Distance r in Long Straight Wire mode and see B stay constant!',
+        q_zh: '假設一條長直導線中的<span class="kw">電流 I 加倍 (2I)</span>，同時量度點與導線的垂直距離 <span class="kw">r 亦加倍 (2r)</span>，該點的<span class="kw">磁通量密度 B</span> 會如何變化？',
+        a_zh: '<span class="kw">B 保持不變！</span>根據 <span class="kw">B = &mu;<sub>0</sub>I / (2&pi;r)</span>，B 與 <span class="kw">I</span> 成正比並與 <span class="kw">r</span> 成反比。I 與 r 同時加倍時，B<sub>新</sub> = &mu;<sub>0</sub>(2I) / [2&pi;(2r)] = <span class="kw">B</span>。',
+        sim_zh: '試用上方工具 1：在「長直導線」模式下同時將電流 I 與距離 r 加倍，觀察 B 維持不變！'
+      },
+      {
+        ref: 'DSE 2013, 2018, 2024',
+        svg: svgs.parallelWires,
+        cap_en: 'Fig 1.2: Parallel Currents Attract vs Repel',
+        cap_zh: '圖 1.2：平行電流同向相吸、反向相斥',
+        q_en: 'What if <span class="kw">two long parallel wires</span> carry currents in the <span class="kw">SAME direction</span> versus in <span class="kw">OPPOSITE directions</span>? Do they attract or repel, and what if <span class="kw">I<sub>1</sub> = 10 A</span> while <span class="kw">I<sub>2</sub> = 2 A</span>—which wire experiences a larger magnetic force?',
+        a_en: '&bull; <span class="kw">Same direction &rArr; ATTRACT</span>; <span class="kw">Opposite directions &rArr; REPEL</span> (verified by Right-Hand Grip Rule + Fleming&#39;s Left-Hand Rule).<br>&bull; Even though I<sub>1</sub> &ne; I<sub>2</sub>, both wires experience <span class="kw">EQUAL and OPPOSITE magnetic forces (F<sub>12</sub> = F<sub>21</sub> = &mu;<sub>0</sub>I<sub>1</sub>I<sub>2</sub>l / 2&pi;d)</span> by <span class="kw">Newton&#39;s Third Law</span>!',
+        sim_en: 'Try Tool 1 above: Switch between Same Current Direction (Attract) and Opposite Direction (Repel)!',
+        q_zh: '假設<span class="kw">兩條平行長直導線</span>分別通有<span class="kw">同向電流</span>與<span class="kw">反向電流</span>，它們會相吸還是相斥？若 <span class="kw">I<sub>1</sub> = 10 A</span> 而 <span class="kw">I<sub>2</sub> = 2 A</span>，哪條導線所受磁力較大？',
+        a_zh: '&bull; <span class="kw">同向電流 &rArr; 互相吸引</span>；<span class="kw">反向電流 &rArr; 互相排斥</span>（可用右手握拳定則及弗萊明左手定則驗證）。<br>&bull; 即使 I<sub>1</sub> &ne; I<sub>2</sub>，根據<span class="kw">牛頓第三運動定律</span>，兩導線所受的磁力<span class="kw">大小完全相等、方向相反 (F<sub>12</sub> = F<sub>21</sub> = &mu;<sub>0</sub>I<sub>1</sub>I<sub>2</sub>l / 2&pi;d)</span>！',
+        sim_zh: '試用上方工具 1：切換「同向電流（相吸）」與「反向電流（相斥）」觀察磁力方向！'
+      },
+      {
+        ref: 'DSE 2014, 2019, 2025',
+        svg: svgs.stretchedSolenoid,
+        cap_en: 'Fig 1.3: Stretching Solenoid to 2L Halves n',
+        cap_zh: '圖 1.3：螺線管拉長至 2L 令 n 減半',
+        q_en: 'What if a <span class="kw">solenoid of fixed wire length</span> is <span class="kw">stretched to twice its length (2L)</span> while keeping the <span class="kw">number of turns N</span> and <span class="kw">current I</span> unchanged? How does the magnetic field B inside change?',
+        a_en: 'By <span class="kw">B = &mu;<sub>0</sub>nI = &mu;<sub>0</sub>(N / L)I</span>, stretching the solenoid to <span class="kw">2L</span> with the same N <span class="kw">halves the number of turns per unit length n = N / L</span>. Therefore, internal magnetic flux density <span class="kw">B drops to HALF (&frac12;B)</span>.',
+        sim_en: 'B = μ₀nI depends on turns per unit length n = N/L, not total turns N alone.',
+        q_zh: '假設保持線圈<span class="kw">總匝數 N</span> 與<span class="kw">電流 I</span> 不變，將一個螺線管<span class="kw">拉長至原長度的兩倍 (2L)</span>，螺線管內部的磁通量密度 B 會如何變化？',
+        a_zh: '根據 <span class="kw">B = &mu;<sub>0</sub>nI = &mu;<sub>0</sub>(N / L)I</span>，總匝數 N 不變而長度增至 <span class="kw">2L</span>，會令<span class="kw">每單位長度匝數 n = N / L 減半</span>，因此內部磁通量密度 <span class="kw">B 減至一半 (&frac12;B)</span>。',
+        sim_zh: 'B = μ₀nI 取決於單位長度匝數 n = N/L，而非單靠總匝數 N。'
+      },
+      {
+        ref: 'DSE 2015, 2020, 2026',
+        svg: svgs.softIronCore,
+        cap_en: 'Fig 1.4: Soft Iron Core Amplification',
+        cap_zh: '圖 1.4：軟鐵芯大幅增強磁通量密度',
+        q_en: 'Why does inserting a <span class="kw">soft iron core</span> inside a current-carrying solenoid increase its magnetic field by <span class="kw">hundreds of times</span>, and why use <span class="kw">soft iron</span> instead of <span class="kw">steel</span> in an electromagnet?',
+        a_en: '&bull; Soft iron has a <span class="kw">very high relative permeability (&mu;<sub>r</sub>)</span>; its magnetic domains align with the solenoid field and strongly reinforce B.<br>&bull; <span class="kw">Soft iron is magnetically soft</span>: it <span class="kw">magnetizes easily</span> when current is on and <span class="kw">loses almost all magnetism immediately</span> when current is switched off (<span class="kw">steel</span> retains permanent magnetism).',
+        sim_en: 'Try Tool 1 above: Switch Solenoid Core Material from Air to Soft Iron Core!',
+        q_zh: '為何在通電螺線管內插入<span class="kw">軟鐵芯</span>能使磁場增強<span class="kw">數百倍</span>？又為何電磁鐵必須使用<span class="kw">軟鐵</span>而非<span class="kw">鋼</span>？',
+        a_zh: '&bull; 軟鐵具有<span class="kw">極高的相對磁導率 (&mu;<sub>r</sub>)</span>，其內部磁疇會順應螺線管磁場排列並大幅增強總磁場 B。<br>&bull; <span class="kw">軟鐵屬於軟磁性材料</span>：通電時<span class="kw">極易磁化</span>，斷電後<span class="kw">幾乎立即完全退磁</span>（而<span class="kw">鋼</span>會保留剩磁成為永久磁鐵）。',
+        sim_zh: '試用上方工具 1：將螺線管鐵芯由「空氣」切換至「軟鐵芯」，觀察 B 急劇倍增！'
+      },
+      {
+        ref: 'DSE 2016, 2022',
+        svg: svgs.flatCoil,
+        cap_en: 'Fig 1.5: Flat Circular Coil Center Field',
+        cap_zh: '圖 1.5：扁平圓形線圈圓心處磁場',
+        q_en: 'What if a <span class="kw">flat circular coil of radius R and N turns</span> carries current I? What is the magnetic field at its center, and how do you determine which face is the <span class="kw">North pole</span>?',
+        a_en: 'At the center of a flat circular coil, <span class="kw">B = &mu;<sub>0</sub>NI / (2R)</span> (note: <span class="kw">2R</span> in denominator, NOT <span class="kw">2&pi;R</span>!). Looking face-on: <span class="kw">anticlockwise current = North (N) pole</span>; <span class="kw">clockwise current = South (S) pole</span>.',
+        sim_en: 'Straight wire: B = μ₀I / (2πr). Flat circular coil center: B = μ₀NI / (2R).',
+        q_zh: '假設一個<span class="kw">半徑為 R、匝數為 N 的扁平圓形線圈</span>通有電流 I，其圓心處的磁通量密度公式是什麼？如何判斷哪一面為 <span class="kw">N 極</span>？',
+        a_zh: '扁平圓形線圈圓心處的磁場為 <span class="kw">B = &mu;<sub>0</sub>NI / (2R)</span>（注意分母是 <span class="kw">2R</span>，而非 <span class="kw">2&pi;R</span>！）。正視線圈時：<span class="kw">逆時針電流 = 北極 (N 極)</span>；<span class="kw">順時針電流 = 南極 (S 極)</span>。',
+        sim_zh: '長直導線：B = μ₀I / (2πr)；扁平圓形線圈圓心：B = μ₀NI / (2R)。'
+      },
+      {
+        ref: 'DSE 2018, 2024',
+        svg: svgs.compassBelowWire,
+        cap_en: 'Fig 1.6: Compass Placed Below S→N Wire',
+        cap_zh: '圖 1.6：指南針置於由南向北導線正下方',
+        q_en: 'What if a <span class="kw">plotting compass</span> is placed <span class="kw">directly BELOW</span> a horizontal wire carrying current from <span class="kw">South to North</span>? Which way does the compass N-pole deflect?',
+        a_en: 'By the <span class="kw">Right-Hand Grip Rule</span> (right thumb pointing <span class="kw">North</span>), fingers curl <span class="kw">East above</span> the wire and <span class="kw">WEST below</span> the wire. Hence a compass placed <span class="kw">below</span> the wire deflects toward the <span class="kw">WEST</span> (Oersted&#39;s experiment)!',
+        sim_en: 'Right thumb = Current (North) ⇒ Field above = East, Field below = West.',
+        q_zh: '假設在一條通有<span class="kw">由南向北電流</span>的水平導線<span class="kw">正下方</span>放置一個指南針，指南針的 N 極會向哪個方向偏轉？',
+        a_zh: '根據<span class="kw">右手握拳定則</span>（右手拇指指向<span class="kw">北方</span>），四指在導線<span class="kw">上方指向東</span>，在導線<span class="kw">下方指向西</span>。因此導線<span class="kw">正下方</span>的指南針 N 極會向<span class="kw">西方</span>偏轉（奧斯特實驗）！',
+        sim_zh: '右手拇指 = 電流（向北）⇒ 導線上方磁場向東，導線下方磁場向西。'
+      }
+    ],
+    t2: [
+      {
+        ref: 'DSE 2012, 2016, 2022, 2025',
+        svg: svgs.parallelWireZeroF,
+        cap_en: 'Fig 2.1: Wire Parallel to B-Field (θ = 0°)',
+        cap_zh: '圖 2.1：導線與磁場平行放置 (θ = 0°)',
+        q_en: 'What if a straight current-carrying wire lies <span class="kw">PARALLEL to the magnetic field lines (&theta; = 0&deg; or 180&deg;)</span>? What is the magnetic force acting on it?',
+        a_en: '<span class="kw">ZERO magnetic force (F = 0)!</span> By <span class="kw">F = BIl sin&theta;</span>, when <span class="kw">&theta; = 0&deg; or 180&deg;</span>, <span class="kw">sin&theta; = 0</span>, so a magnetic field exerts <span class="kw">no force on a current parallel or anti-parallel to B</span>.',
+        sim_en: 'Magnetic force F = BIl sinθ is maximum at θ = 90° and zero at θ = 0°.',
+        q_zh: '假設一條通電直導線與<span class="kw">磁場線平行放置（夾角 &theta; = 0&deg; 或 180&deg;）</span>，它所受的磁力是多少？',
+        a_zh: '<span class="kw">磁力為零 (F = 0)！</span>根據 <span class="kw">F = BIl sin&theta;</span>，當 <span class="kw">&theta; = 0&deg; 或 180&deg;</span> 時，<span class="kw">sin&theta; = 0</span>，因此磁場對與其平行或反向的電流<span class="kw">不施任何磁力</span>。',
+        sim_zh: '磁力 F = BIl sinθ 在 θ = 90° 時最大，在 θ = 0° 時為零。'
+      },
+      {
+        ref: 'DSE 2013, 2018, 2024',
+        svg: svgs.motorTorque,
+        cap_en: 'Fig 2.2: Max Torque at Horizontal (θ = 0°)',
+        cap_zh: '圖 2.2：水平位置 (θ = 0°) 力矩最大',
+        q_en: 'In a <span class="kw">simple d.c. motor</span>, at which coil position is the <span class="kw">turning moment (torque &tau; = NBIA cos&theta;) MAXIMUM</span>, and why does the coil keep rotating past the <span class="kw">vertical position</span> where torque is zero?',
+        a_en: '&bull; Turning moment is <span class="kw">MAXIMUM when the coil plane is HORIZONTAL (parallel to B, &theta; = 0&deg;)</span> because the perpendicular distance between the two opposite vertical forces is maximum (<span class="kw">d = width w</span>).<br>&bull; When the coil is <span class="kw">VERTICAL (&theta; = 90&deg;)</span>, the two forces are collinear so <span class="kw">torque = 0</span>, but the coil&#39;s <span class="kw">rotational inertia (momentum)</span> carries it past the vertical while the <span class="kw">split-ring commutator reverses the current</span>.',
+        sim_en: 'Try Tool 2 above: Slide Angle θ between 0° (Horizontal, max torque) and 90° (Vertical, zero torque)!',
+        q_zh: '在<span class="kw">簡單直流電動機</span>中，線圈處於哪個位置時<span class="kw">力矩 (&tau; = NBIA cos&theta;) 最大</span>？又為何線圈在<span class="kw">豎直位置</span>（力矩為零）仍能繼續轉動？',
+        a_zh: '&bull; 當線圈平面處於<span class="kw">水平位置（與磁場 B 平行，&theta; = 0&deg;）</span>時，兩條相反磁力之間的垂直距離最大（等於線圈闊度），故<span class="kw">力矩達最大值</span>。<br>&bull; 當線圈轉至<span class="kw">豎直位置（&theta; = 90&deg;）</span>時，兩力共線令<span class="kw">力矩為零</span>，但線圈憑藉<span class="kw">轉動慣性（動量）</span>衝過豎直位置，同時<span class="kw">換向器（分半環）將電流反向</span>以維持同向轉動。',
+        sim_zh: '試用上方工具 2：調節角度 θ 由 0°（水平最大力矩）至 90°（豎直零力矩）！'
+      },
+      {
+        ref: 'DSE 2014, 2020, 2025',
+        svg: svgs.slipRingsTrap,
+        cap_en: 'Fig 2.3: Full Slip Rings on D.C. Supply Trap',
+        cap_zh: '圖 2.3：直流電動機誤用集電環導致來回擺動',
+        q_en: 'What if the <span class="kw">split-ring commutator</span> in a d.c. motor is replaced by <span class="kw">two complete slip rings</span> (still connected to a d.c. battery)? What happens to the coil&#39;s motion?',
+        a_en: 'Without current reversal every half-turn, the <span class="kw">direction of torque reverses every 180&deg;</span> after passing the vertical position! Thus the coil <span class="kw">cannot rotate continuously</span>—it merely <span class="kw">oscillates back and forth about the vertical equilibrium position</span> until damped to rest.',
+        sim_en: 'Try Tool 2 above: Switch Commutator Type from "Split-Ring" to "Slip Rings"!',
+        q_zh: '假設將直流電動機的<span class="kw">換向器（分半環）</span>更換為<span class="kw">兩個完整的集電環（滑環）</span>並仍接上直流電池，線圈的運動會變成怎樣？',
+        a_zh: '由於線圈每轉半圈電流不再反向，線圈越過豎直位置後<span class="kw">力矩方向每隔 180&deg; 便會反轉</span>！因此線圈<span class="kw">無法連續單向旋轉</span>，只會在<span class="kw">豎直平衡位置附近來回擺動</span>並最終停下。',
+        sim_zh: '試用上方工具 2：將換向器類型由「分半環換向器」切換至「集電環」！'
+      },
+      {
+        ref: 'DSE 2015, 2021, 2026',
+        svg: svgs.loudspeaker,
+        cap_en: 'Fig 2.4: Moving-Coil Loudspeaker Vibration',
+        cap_zh: '圖 2.4：動圈式揚聲器音圈振動頻率',
+        q_en: 'How does a <span class="kw">moving-coil loudspeaker</span> convert an <span class="kw">alternating audio current</span> into sound waves, and what happens if the <span class="kw">frequency</span> of the a.c. signal is doubled?',
+        a_en: 'The speech coil sits in a <span class="kw">radial magnetic field</span> (perpendicular to B at all positions). An <span class="kw">alternating current experiences an alternating magnetic force F = BIl</span>, making the attached paper cone <span class="kw">vibrate back and forth at the exact same frequency as the a.c. signal</span>, pushing air to produce sound waves. Doubling the a.c. frequency <span class="kw">doubles the sound pitch (frequency)</span>.',
+        sim_en: 'Radial field ensures F = BIl is always proportional to instantaneous current I.',
+        q_zh: '<span class="kw">動圈式揚聲器</span>如何將<span class="kw">交變音頻電流</span>轉化為聲波？若交變訊號的<span class="kw">頻率加倍</span>，發出的聲音有何變化？',
+        a_zh: '音圈置於<span class="kw">徑向磁場</span>中（任何位置導線均與磁場垂直）。通入<span class="kw">交變電流</span>時，音圈受到<span class="kw">方向交替變化的磁力 F = BIl</span>，帶動紙盆以<span class="kw">與交變電流完全相同的頻率前後振動</span>並推動空氣產生聲波。交變電流頻率加倍時，<span class="kw">聲音音調（頻率）亦加倍</span>。',
+        sim_zh: '徑向磁場確保磁力 F = BIl 任何時刻均與瞬時電流 I 成正比。'
+      },
+      {
+        ref: 'DSE 2017, 2023',
+        svg: svgs.currentBalance,
+        cap_en: 'Fig 2.5: Current Balance Double Reversal',
+        cap_zh: '圖 2.5：電流天平同時反轉磁場與電流',
+        q_en: 'In a <span class="kw">current balance</span> experiment where a horizontal wire segment of length l is balanced by a rider of mass m, what happens if you <span class="kw">reverse BOTH the magnetic field direction AND the current direction</span> simultaneously?',
+        a_en: 'The magnetic force direction remains <span class="kw">UNCHANGED</span>! Reversing B reverses F once, and reversing I reverses F a second time (<span class="kw">two reversals cancel out</span>, as shown by Fleming&#39;s Left-Hand Rule).',
+        sim_en: 'Reversing both B and I keeps the magnetic force direction unchanged.',
+        q_zh: '在<span class="kw">電流天平</span>實驗中，一段長度為 l 的水平導線受磁力平衡；若同時將<span class="kw">磁場方向與電流方向反轉</span>，導線所受磁力方向會如何變化？',
+        a_zh: '磁力方向<span class="kw">保持不變</span>！反轉磁場使磁力反向一次，反轉電流使磁力再次反向（<span class="kw">兩次反向互相抵消</span>，符合弗萊明左手定則）。',
+        sim_zh: '同時反轉 B 與 I，磁力方向不變。'
+      },
+      {
+        ref: 'DSE 2019, 2024',
+        svg: svgs.radialMotor,
+        cap_en: 'Fig 2.6: Curved Poles + Soft Iron Core',
+        cap_zh: '圖 2.6：弧形磁極與軟鐵圓柱形成徑向磁場',
+        q_en: 'Why do practical d.c. motors use <span class="kw">curved pole pieces with a soft iron cylinder</span> inside the coil (creating a <span class="kw">radial magnetic field</span>) and <span class="kw">multiple coils</span>?',
+        a_en: 'A <span class="kw">radial magnetic field</span> keeps the coil plane <span class="kw">parallel to the magnetic field lines (&theta; = 0&deg;) across a wide rotation angle</span>, maintaining a <span class="kw">large, nearly constant turning moment</span> and smoother rotation.',
+        sim_en: 'Radial field keeps cosθ ≈ 1 throughout rotation for steady high torque.',
+        q_zh: '為何實用直流電動機採用<span class="kw">弧形磁極與軟鐵圓柱</span>（形成<span class="kw">徑向磁場</span>）及多組線圈？',
+        a_zh: '<span class="kw">徑向磁場</span>能使線圈在轉動的大部分角度內均保持<span class="kw">與磁場線平行 (&theta; = 0&deg;)</span>，從而維持<span class="kw">較大且近乎恆定的力矩</span>，令轉動更平穩有力。',
+        sim_zh: '徑向磁場令轉動過程中 cosθ ≈ 1，維持穩定大力矩。'
+      }
+    ],
+    t3: [
+      {
+        ref: 'DSE 2012, 2017, 2023',
+        svg: svgs.chargeZeroWork,
+        cap_en: 'Fig 3.1: Centripetal Magnetic Force F ⊥ v',
+        cap_zh: '圖 3.1：磁力 F ⊥ v 充當向心力且不作功',
+        q_en: 'A <span class="kw">proton</span> enters a uniform magnetic field B perpendicular to its velocity v and moves in a circle of radius r. Does the magnetic force change the proton&#39;s <span class="kw">kinetic energy</span> or <span class="kw">speed</span>?',
+        a_en: '<span class="kw">NO—both speed and kinetic energy remain CONSTANT!</span> Because the magnetic force <span class="kw">F = BQv is always perpendicular to velocity v</span>, it does <span class="kw">ZERO work (W = F s cos90&deg; = 0)</span> on the charge, acting purely as a <span class="kw">centripetal force (BQv = mv<sup>2</sup> / r)</span> that changes direction only.',
+        sim_en: 'Magnetic force F ⊥ v ⇒ Zero work done ⇒ Speed and KE stay constant!',
+        q_zh: '一個<span class="kw">質子</span>垂直進入均勻磁場 B 並作半徑為 r 的圓周運動，磁力會改變質子的<span class="kw">動能</span>或<span class="kw">速率</span>嗎？',
+        a_zh: '<span class="kw">不會——速率與動能均保持不變！</span>由於磁力 <span class="kw">F = BQv 永遠與速度 v 垂直</span>，磁力對電荷<span class="kw">不作任何功 (W = F s cos90&deg; = 0)</span>，僅充當<span class="kw">向心力 (BQv = mv<sup>2</sup> / r)</span> 改變運動方向。',
+        sim_zh: '磁力 F ⊥ v ⇒ 磁力作功為零 ⇒ 速率與動能不變！'
+      },
+      {
+        ref: 'DSE 2013, 2018, 2024',
+        svg: svgs.protonVsAlpha,
+        cap_en: 'Fig 3.2: Alpha vs Proton Orbit Radius',
+        cap_zh: '圖 3.2：α 粒子與質子圓周軌道半徑比較',
+        q_en: 'What if a <span class="kw">proton (+e, mass m)</span> and an <span class="kw">alpha particle (+2e, mass 4m)</span> enter the <span class="kw">SAME uniform magnetic field B</span> with the <span class="kw">SAME velocity v</span>? Compare their <span class="kw">circular path radii r<sub>&alpha;</sub> : r<sub>p</sub></span> and <span class="kw">orbital periods T<sub>&alpha;</sub> : T<sub>p</sub></span>!',
+        a_en: '&bull; Radius <span class="kw">r = mv / (BQ) &prop; m / Q</span>: for alpha, m/Q = 4m / (2e) = <span class="kw">2(m/e)</span> &rArr; <span class="kw">r<sub>&alpha;</sub> = 2 r<sub>p</sub> (twice the radius)</span>!<br>&bull; Period <span class="kw">T = 2&pi;r / v = 2&pi;m / (BQ) &prop; m / Q</span> &rArr; <span class="kw">T<sub>&alpha;</sub> = 2 T<sub>p</sub></span> (note: <span class="kw">period T is independent of speed v</span>!).',
+        sim_en: 'Try Tool 3 above: Switch between Proton (+e, 1u) and Alpha Particle (+2e, 4u) at the same speed!',
+        q_zh: '假設一個<span class="kw">質子 (+e, 質量 m)</span> 與一個<span class="kw">&alpha; 粒子 (+2e, 質量 4m)</span> 以<span class="kw">相同速度 v</span> 垂直進入<span class="kw">同一均勻磁場 B</span>，比較兩者的<span class="kw">圓周軌道半徑比 r<sub>&alpha;</sub> : r<sub>p</sub></span> 與<span class="kw">週期比 T<sub>&alpha;</sub> : T<sub>p</sub></span>！',
+        a_zh: '&bull; 軌道半徑 <span class="kw">r = mv / (BQ) &prop; m / Q</span>：&alpha; 粒子的 m/Q = 4m / (2e) = <span class="kw">2(m/e)</span> &rArr; <span class="kw">r<sub>&alpha;</sub> = 2 r<sub>p</sub>（半徑為兩倍）</span>！<br>&bull; 週期 <span class="kw">T = 2&pi;r / v = 2&pi;m / (BQ) &prop; m / Q</span> &rArr; <span class="kw">T<sub>&alpha;</sub> = 2 T<sub>p</sub></span>（注意：<span class="kw">週期 T 與速率 v 無關</span>！）。',
+        sim_zh: '試用上方工具 3：在相同速率下切換「質子 (+e, 1u)」與「α 粒子 (+2e, 4u)」，觀察半徑加倍！'
+      },
+      {
+        ref: 'DSE 2014, 2020, 2025',
+        svg: svgs.velocitySelector,
+        cap_en: 'Fig 3.3: Crossed E & B Velocity Selector',
+        cap_zh: '圖 3.3：正交電場與磁場速度選擇器',
+        q_en: 'In a <span class="kw">velocity selector</span> with crossed perpendicular electric field E and magnetic field B, which charged particles pass straight through <span class="kw">undeflected</span>, and does the selected speed depend on <span class="kw">charge Q or mass m</span>?',
+        a_en: 'Particles pass straight through when electric and magnetic forces balance: <span class="kw">QE = BQv &rArr; v = E / B</span>! Notice that <span class="kw">Q and m cancel out completely</span>—so <span class="kw">all charged particles (positive or negative, light or heavy) with speed v = E / B</span> travel undeflected!',
+        sim_en: 'Try Tool 3 above: Select "E = Bv Balanced (Velocity Selector)" for any particle!',
+        q_zh: '在正交電場 E 與磁場 B 組成的<span class="kw">速度選擇器</span>中，哪種帶電粒子能<span class="kw">不偏轉地直線通過</span>？所選速度是否取決於<span class="kw">電荷 Q 或質量 m</span>？',
+        a_zh: '當電力與磁力平衡時粒子直線通過：<span class="kw">QE = BQv &rArr; v = E / B</span>！注意 <span class="kw">Q 與 m 完全消去</span>——任何<span class="kw">速率等於 v = E / B 的帶電粒子（不論正負電荷或質量大小）</span>均不偏轉地直線穿過！',
+        sim_zh: '試用上方工具 3：對任何粒子選擇「E = Bv 平衡（速度選擇器）」，觀察直線穿過！'
+      },
+      {
+        ref: 'DSE 2015, 2021, 2026',
+        svg: svgs.hallProbe,
+        cap_en: 'Fig 3.4: Thin Semiconductor Hall Probe',
+        cap_zh: '圖 3.4：薄半導體霍爾探頭晶片',
+        q_en: 'Why must a <span class="kw">Hall probe</span> use a <span class="kw">thin semiconductor slice</span> rather than a thick copper strip to measure magnetic flux density B?',
+        a_en: 'Hall voltage is <span class="kw">V<sub>H</sub> = BI / (nQt)</span>, where <span class="kw">n</span> is charge carrier number density and <span class="kw">t</span> is strip thickness. A <span class="kw">semiconductor</span> has a <span class="kw">much smaller carrier density n</span> than copper, and a <span class="kw">very small thickness t</span> makes <span class="kw">V<sub>H</sub> &prop; 1 / (nt) large enough to measure accurately</span>!',
+        sim_en: 'Hall voltage V_H = BI / (nQt) is maximized by small carrier density n and thin slice t.',
+        q_zh: '為何<span class="kw">霍爾探頭 (Hall probe)</span> 必須採用<span class="kw">薄半導體晶片</span>而非厚銅片來量度磁通量密度 B？',
+        a_zh: '霍爾電壓為 <span class="kw">V<sub>H</sub> = BI / (nQt)</span>，其中 <span class="kw">n</span> 為載流子數密度、<span class="kw">t</span> 為晶片厚度。<span class="kw">半導體的載流子密度 n 遠低於銅</span>，配合<span class="kw">極薄的厚度 t</span>，可使 <span class="kw">V<sub>H</sub> &prop; 1 / (nt) 夠大以便精確量度</span>！',
+        sim_zh: '霍爾電壓 V_H = BI / (nQt) 藉著極低載流子密度 n 與極薄厚度 t 得以放大。'
+      },
+      {
+        ref: 'DSE 2016, 2022',
+        svg: svgs.electronDownward,
+        cap_en: 'Fig 3.5: Negative Electron Deflection Trap',
+        cap_zh: '圖 3.5：負電荷電子向左等效電流偏轉',
+        q_en: 'An <span class="kw">electron</span> moves horizontally to the <span class="kw">RIGHT</span> and enters a magnetic field pointing <span class="kw">INTO the page (&otimes;)</span>. Which way does the electron curve—upward or downward?',
+        a_en: '<span class="kw">DOWNWARD!</span> Because an electron is <span class="kw">negatively charged</span>, conventional current points to the <span class="kw">LEFT</span> (opposite to electron velocity). By <span class="kw">Fleming&#39;s Left-Hand Rule</span> (Field into page, Current left), the magnetic force points <span class="kw">DOWNWARD</span>.',
+        sim_en: 'Try Tool 3 above: Select "Electron (−e)" and observe its downward deflection!',
+        q_zh: '一個<span class="kw">電子</span>水平向<span class="kw">右</span>運動並進入<span class="kw">垂直紙面向裏 (&otimes;)</span> 的磁場，電子會向上還是向下偏轉？',
+        a_zh: '<span class="kw">向下偏轉！</span>由於電子帶<span class="kw">負電荷</span>，等效傳統電流方向向<span class="kw">左</span>（與電子運動方向相反）。根據<span class="kw">弗萊明左手定則</span>（磁場向裏、電流向左），磁力方向<span class="kw">向下</span>。',
+        sim_zh: '試用上方工具 3：選擇「電子 (−e)」，觀察其向下偏轉的圓弧軌跡！'
+      },
+      {
+        ref: 'DSE 2019, 2025',
+        svg: svgs.helicalPath,
+        cap_en: 'Fig 3.6: Helical Trajectory on Oblique Entry',
+        cap_zh: '圖 3.6：帶電粒子斜向進入磁場的螺旋軌跡',
+        q_en: 'What if a charged particle enters a uniform magnetic field at an <span class="kw">acute angle &theta; (0&deg; &lt; &theta; &lt; 90&deg;)</span> rather than 90&deg;? What shape is its trajectory?',
+        a_en: 'A <span class="kw">HELIX (spiral path)!</span> Velocity splits into <span class="kw">v<sub>&perp;</sub> = v sin&theta;</span> (causing circular motion of radius r = mv<sub>&perp;</sub>/BQ) and <span class="kw">v<sub>&parallel;</sub> = v cos&theta;</span> (unaffected by B, causing constant drift along field lines).',
+        sim_en: 'Oblique entry into uniform B ⇒ Helical path (constant pitch v_∥ T).',
+        q_zh: '假設帶電粒子以<span class="kw">銳角 &theta; (0&deg; &lt; &theta; &lt; 90&deg;)</span>（而非 90&deg;）斜向進入均勻磁場，其運動軌跡是什麼形狀？',
+        a_zh: '<span class="kw">螺旋線軌跡 (helix)！</span>速度分解為垂直分量 <span class="kw">v<sub>&perp;</sub> = v sin&theta;</span>（產生半徑 r = mv<sub>&perp;</sub>/BQ 的圓周運動）及平行分量 <span class="kw">v<sub>&parallel;</sub> = v cos&theta;</span>（不受磁力影響，沿磁場線作勻速直線漂移）。',
+        sim_zh: '斜向進入均勻磁場 ⇒ 螺旋線軌跡（螺距 v_∥ T 恆定）。'
+      }
+    ],
+    t4: [
+      {
+        ref: 'DSE 2012, 2016, 2022, 2025',
+        svg: svgs.slitRingVsClosed,
+        cap_en: 'Fig 4.1: Closed Ring vs Slit (Open) Ring',
+        cap_zh: '圖 4.1：閉合銅環與狹縫斷開銅環對比',
+        q_en: 'A bar magnet is dropped vertically through a <span class="kw">closed copper ring</span> versus a <span class="kw">copper ring with a narrow radial slit (open circuit)</span>. Compare the <span class="kw">induced e.m.f.</span>, <span class="kw">induced current</span>, and <span class="kw">acceleration</span> of the magnet in both rings!',
+        a_en: '&bull; <span class="kw">Closed ring:</span> Both <span class="kw">induced e.m.f. &epsilon; AND induced current I</span> are produced. By <span class="kw">Lenz&#39;s Law</span>, the induced current creates an <span class="kw">upward magnetic braking force</span> opposing the fall, so <span class="kw">acceleration a &lt; g</span>.<br>&bull; <span class="kw">Slit (open) ring:</span> <span class="kw">Induced e.m.f. &epsilon; STILL EXISTS</span> across the gap (since magnetic flux still changes!), <span class="kw">BUT induced current I = 0</span>, so there is <span class="kw">NO magnetic opposing force</span> and the magnet falls freely with <span class="kw">a = g</span>!',
+        sim_en: 'Try Tool 4 above: Toggle Circuit Continuity between Closed Circuit and Open Circuit / Slit Ring!',
+        q_zh: '將一塊條形磁鐵分別垂直穿過<span class="kw">閉合銅環</span>與<span class="kw">有狹縫的斷開銅環（斷路）</span>，比較兩種情況下的<span class="kw">感生電動勢</span>、<span class="kw">感生電流</span>及磁鐵<span class="kw">加速度</span>！',
+        a_zh: '&bull; <span class="kw">閉合銅環：</span>同時產生<span class="kw">感生電動勢 &epsilon; 與感生電流 I</span>。根據<span class="kw">楞次定律</span>，感生電流產生<span class="kw">向上的磁制動力</span>阻礙下落，故<span class="kw">加速度 a &lt; g</span>。<br>&bull; <span class="kw">有狹縫銅環：</span>狹縫兩端<span class="kw">仍然存在感生電動勢 &epsilon;</span>（因磁通量仍在變化！），<span class="kw">但感生電流 I = 0</span>，故<span class="kw">沒有磁阻力</span>，磁鐵以 <span class="kw">a = g 自由下落</span>！',
+        sim_zh: '試用上方工具 4：切換「閉合電路」與「斷路／狹縫環」，對比感生電動勢與感生電流！'
+      },
+      {
+        ref: 'DSE 2013, 2018, 2024',
+        svg: svgs.faradaySpeed,
+        cap_en: 'Fig 4.2: Fast vs Slow Magnet Insertion',
+        cap_zh: '圖 4.2：快速與慢速推入磁鐵之 ε–t 曲線',
+        q_en: 'In <span class="kw">Faraday&#39;s Law &epsilon; = &minus;N(&Delta;&Phi; / &Delta;t)</span>, what is the physical meaning of the <span class="kw">minus sign</span>, and why does pushing a magnet <span class="kw">faster</span> into a coil produce a <span class="kw">larger peak induced e.m.f.</span> even though total flux change &Delta;&Phi; is identical?',
+        a_en: '&bull; The <span class="kw">minus sign represents Lenz&#39;s Law</span>: the induced e.m.f./current always <span class="kw">opposes the change in magnetic flux</span> producing it (conservation of energy).<br>&bull; Pushing the magnet faster decreases the time interval <span class="kw">&Delta;t</span>, increasing the <span class="kw">rate of change of magnetic flux linkage N(&Delta;&Phi; / &Delta;t)</span>, so <span class="kw">peak &epsilon; increases</span> (while total induced charge Q = N&Delta;&Phi;/R stays the same!).',
+        sim_en: 'Try Tool 4 above: Increase Magnet Speed v and observe ε increase proportionally!',
+        q_zh: '在<span class="kw">法拉第電磁感應定律 &epsilon; = &minus;N(&Delta;&Phi; / &Delta;t)</span> 中，<span class="kw">負號</span>的物理意義是什麼？為何將磁鐵<span class="kw">更快</span>推入線圈會產生<span class="kw">更大的峰值感生電動勢</span>（儘管總磁通量變化 &Delta;&Phi; 相同）？',
+        a_zh: '&bull; <span class="kw">負號代表楞次定律</span>：感生電動勢／電流永遠<span class="kw">抗拒引起它的磁通量變化</span>（能量守恆定律的體現）。<br>&bull; 加快推入速度縮短了時間 <span class="kw">&Delta;t</span>，提高了<span class="kw">磁通鏈變化率 N(&Delta;&Phi; / &Delta;t)</span>，故<span class="kw">峰值 &epsilon; 增大</span>（但總感生電荷量 Q = N&Delta;&Phi;/R 保持不變！）。',
+        sim_zh: '試用上方工具 4：調高磁鐵速度 v，觀察感生電動勢 ε 成正比上升！'
+      },
+      {
+        ref: 'DSE 2014, 2019, 2025',
+        svg: svgs.lenzPole,
+        cap_en: 'Fig 4.3: Lenz’s Law Induced Poles',
+        cap_zh: '圖 4.3：楞次定律判斷線圈感生磁極',
+        q_en: 'When the <span class="kw">North pole</span> of a magnet is pushed <span class="kw">INTO</span> the top of a vertical solenoid, what magnetic pole is induced at the <span class="kw">top end</span> of the solenoid, and what happens when the N-pole is pulled <span class="kw">OUT</span>?',
+        a_en: '&bull; Pushing N-pole <span class="kw">IN</span>: Top end induces a <span class="kw">NORTH (N) pole</span> (anticlockwise current viewed from above) to <span class="kw">REPEL</span> the approaching magnet.<br>&bull; Pulling N-pole <span class="kw">OUT</span>: Top end induces a <span class="kw">SOUTH (S) pole</span> (clockwise current viewed from above) to <span class="kw">ATTRACT</span> the receding magnet.',
+        sim_en: 'Try Tool 4 above: Toggle between "N-Pole Pushed INTO" and "N-Pole Pulled OUT"!',
+        q_zh: '當磁鐵的 <span class="kw">N 極</span>從上方推<span class="kw">入</span>豎直螺線管時，螺線管<span class="kw">頂端</span>會感生出什麼磁極？當 N 極從上方抽<span class="kw">出</span>時又會感生出什麼磁極？',
+        a_zh: '&bull; N 極推<span class="kw">入</span>時：頂端感生出 <span class="kw">N 極</span>（從上俯視為逆時針電流）以<span class="kw">排斥</span>靠近的磁鐵。<br>&bull; N 極抽<span class="kw">出</span>時：頂端感生出 <span class="kw">S 極</span>（從上俯視為順時針電流）以<span class="kw">吸引</span>遠離的磁鐵。',
+        sim_zh: '試用上方工具 4：切換「N 極推入」與「N 極抽出」，觀察感生磁極反轉！'
+      },
+      {
+        ref: 'DSE 2015, 2021, 2026',
+        svg: svgs.slidingRod,
+        cap_en: 'Fig 4.4: Sliding Rod Equilibrium Force',
+        cap_zh: '圖 4.4：滑動金屬棒勻速拉力與功率守恆',
+        q_en: 'A straight metal rod of length l slides at constant speed v along smooth parallel rails in a perpendicular magnetic field B, connected to a resistor R. What <span class="kw">external pulling force F<sub>pull</sub></span> is needed to maintain constant speed v?',
+        a_en: 'Induced e.m.f. is <span class="kw">&epsilon; = Blv</span>, so induced current is <span class="kw">I = Blv / R</span>. By Lenz&#39;s Law, a magnetic braking force <span class="kw">F<sub>B</sub> = BIl = B<sup>2</sup>l<sup>2</sup>v / R</span> opposes the motion. To keep constant v, <span class="kw">F<sub>pull</sub> = B<sup>2</sup>l<sup>2</sup>v / R</span>, and mechanical power <span class="kw">F<sub>pull</sub>v = I<sup>2</sup>R</span> (100% converted to Joule heat!).',
+        sim_en: 'Try Tool 4 above: Select "Sliding Metal Rod Cutting B-Field (ε = Blv)"!',
+        q_zh: '一根長度為 l 的直金屬棒在垂直磁場 B 中沿光滑平行導軌以勻速 v 滑動，導軌接有電阻 R。維持勻速 v 所需的<span class="kw">外拉力 F<sub>拉</sub></span> 是多少？',
+        a_zh: '感生電動勢為 <span class="kw">&epsilon; = Blv</span>，感生電流為 <span class="kw">I = Blv / R</span>。根據楞次定律，磁制動力 <span class="kw">F<sub>磁</sub> = BIl = B<sup>2</sup>l<sup>2</sup>v / R</span> 阻礙運動，故維持勻速需施外力 <span class="kw">F<sub>拉</sub> = B<sup>2</sup>l<sup>2</sup>v / R</span>，且機械功率 <span class="kw">F<sub>拉</sub>v = I<sup>2</sup>R</span>（完全轉化為焦耳熱！）。',
+        sim_zh: '試用上方工具 4：選擇「滑動金屬棒切割磁場 (ε = Blv)」計算感生電動勢與制動力！'
+      },
+      {
+        ref: 'DSE 2017, 2023',
+        svg: svgs.eddySlottedPlate,
+        cap_en: 'Fig 4.5: Solid vs Slotted Pendulum Plate',
+        cap_zh: '圖 4.5：實心鋁板與開狹縫鋁板電磁阻尼對比',
+        q_en: 'Why does a <span class="kw">solid aluminium plate</span> swinging as a pendulum between strong magnet poles come to rest <span class="kw">almost immediately</span>, whereas a <span class="kw">slotted (comb-like) aluminium plate</span> swings freely for a long time?',
+        a_en: 'In the <span class="kw">solid plate</span>, changing magnetic flux induces large swirling <span class="kw">eddy currents</span> whose magnetic fields strongly <span class="kw">oppose the motion (electromagnetic damping)</span> and dissipate kinetic energy as heat. Cutting <span class="kw">slots</span> breaks the conducting loops, <span class="kw">greatly reducing eddy currents and damping</span>.',
+        sim_en: 'Slots break closed conducting paths ⇒ Eddy currents and magnetic damping drop sharply.',
+        q_zh: '為何一塊<span class="kw">實心鋁板</span>在強磁極間擺動時會<span class="kw">幾乎立即停下</span>，而一塊<span class="kw">開有狹縫（梳狀）的鋁板</span>卻能持續擺動很長時間？',
+        a_zh: '在<span class="kw">實心鋁板</span>中，變化的磁通量會感生出強大的渦旋狀<span class="kw">渦電流 (eddy currents)</span>，其磁場強烈<span class="kw">阻礙擺動（電磁阻尼）</span>並將動能轉化為熱能；開出<span class="kw">狹縫</span>切斷了閉合導電迴路，<span class="kw">大幅削弱渦電流與磁阻尼</span>。',
+        sim_zh: '狹縫切斷閉合導電路徑 ⇒ 渦電流與電磁阻尼大幅減弱。'
+      },
+      {
+        ref: 'DSE 2019, 2024',
+        svg: svgs.loopInsideUniformB,
+        cap_en: 'Fig 4.6: Loop Moving Wholly Inside Uniform B',
+        cap_zh: '圖 4.6：線圈完全在均勻磁場內平移 (ε = 0)',
+        q_en: 'What if a <span class="kw">square wire loop</span> moves completely <span class="kw">INSIDE a wide uniform magnetic field</span> at constant velocity (without crossing any boundary)? Is any e.m.f. induced?',
+        a_en: '<span class="kw">ZERO induced e.m.f. (&epsilon; = 0)!</span> While the entire loop stays inside a uniform field, the <span class="kw">total magnetic flux &Phi; = BA through the loop remains CONSTANT (&Delta;&Phi; / &Delta;t = 0)</span> (or the opposing e.m.f.s on the leading and trailing edges cancel out).',
+        sim_en: 'Moving wholly inside uniform B ⇒ Constant flux Φ ⇒ Zero induced e.m.f.',
+        q_zh: '假設一個<span class="kw">正方形線圈</span>完全處於<span class="kw">寬廣均勻磁場內部</span>作勻速平移（未跨越磁場邊界），線圈內會產生感生電動勢嗎？',
+        a_zh: '<span class="kw">感生電動勢為零 (&epsilon; = 0)！</span>當整個線圈完全留在均勻磁場內移動時，穿過線圈的<span class="kw">總磁通量 &Phi; = BA 保持不變 (&Delta;&Phi; / &Delta;t = 0)</span>（前後兩邊產生的感生電動勢大小相等、方向相反並互相抵消）。',
+        sim_zh: '完全在均勻磁場內平移 ⇒ 磁通量 Φ 恆定 ⇒ 感生電動勢為零。'
+      }
+    ],
+    t5: [
+      {
+        ref: 'DSE 2012, 2017, 2023',
+        svg: svgs.acGenDoubleFreq,
+        cap_en: 'Fig 5.1: Doubling f Doubles Peak ε₀ & Halves T',
+        cap_zh: '圖 5.1：發電機頻率加倍令峰值加倍且週期減半',
+        q_en: 'What if the <span class="kw">rotation speed (frequency f)</span> of an <span class="kw">a.c. generator</span> is <span class="kw">doubled (2f)</span>? What TWO things change on the output voltage–time graph?',
+        a_en: '1. <span class="kw">Peak e.m.f. &epsilon;<sub>0</sub> = NBA&omega; = 2&pi;fNBA DOUBLES (2&epsilon;<sub>0</sub>)</span> (both amplitude AND frequency double!).<br>2. <span class="kw">Period T = 1 / f HALVES (&frac12;T)</span> (twice as many waves per second).<br>A classic DSE MCQ trap is doubling frequency while keeping peak height unchanged—<span class="kw">WRONG!</span>',
+        sim_en: 'Try Tool 5 above: Double Generator Frequency f from 50 Hz to 100 Hz and watch ε₀ double!',
+        q_zh: '假設將<span class="kw">交流發電機的轉速（頻率 f）加倍 (2f)</span>，輸出電壓—時間線圖會有哪<span class="kw">兩項</span>改變？',
+        a_zh: '1. <span class="kw">峰值電動勢 &epsilon;<sub>0</sub> = NBA&omega; = 2&pi;fNBA 加倍 (2&epsilon;<sub>0</sub>)</span>（振幅與頻率同時加倍！）。<br>2. <span class="kw">週期 T = 1 / f 減半 (&frac12;T)</span>（每秒波形數目加倍）。<br>公開試常見錯誤選項是只把波形變密而峰值高度不變——<span class="kw">這是錯的！</span>',
+        sim_zh: '試用上方工具 5：將發電機頻率 f 由 50 Hz 調至 100 Hz，觀察峰值 ε₀ 同步加倍！'
+      },
+      {
+        ref: 'DSE 2013, 2018, 2024',
+        svg: svgs.acGenFluxVsEmf,
+        cap_en: 'Fig 5.2: Phase Difference Between Φ and ε',
+        cap_zh: '圖 5.2：磁通量 Φ 與感生電動勢 ε 的相位差',
+        q_en: 'At what coil orientation in an <span class="kw">a.c. generator</span> is the <span class="kw">induced e.m.f. MAXIMUM</span>, and what is the <span class="kw">magnetic flux &Phi;</span> through the coil at that exact instant?',
+        a_en: '&bull; Induced e.m.f. is <span class="kw">MAXIMUM when the coil plane is HORIZONTAL (parallel to B)</span>, because the coil sides cut magnetic field lines perpendicularly at maximum speed (<span class="kw">rate of change d&Phi;/dt is maximum</span>).<br>&bull; At that exact instant, the <span class="kw">magnetic flux &Phi; passing through the coil is ZERO</span>! (When &Phi; is maximum in the vertical position, d&Phi;/dt = 0 so &epsilon; = 0.)',
+        sim_en: 'ε is maximum when Φ = 0 (coil parallel to B); ε = 0 when Φ is maximum (coil perpendicular to B).',
+        q_zh: '在<span class="kw">交流發電機</span>中，線圈處於哪個位置時<span class="kw">感生電動勢最大</span>？在該瞬間穿過線圈的<span class="kw">磁通量 &Phi;</span> 是多少？',
+        a_zh: '&bull; 當線圈平面處於<span class="kw">水平位置（與磁場 B 平行）</span>時，線圈兩邊垂直切割磁感線的速率最快（<span class="kw">磁通量變化率 d&Phi;/dt 最大</span>），故<span class="kw">感生電動勢達最大值</span>。<br>&bull; 在該瞬間穿過線圈的<span class="kw">磁通量 &Phi; 恰好為零</span>！（當線圈豎直、&Phi; 最大時，d&Phi;/dt = 0 故 &epsilon; = 0。）',
+        sim_zh: 'Φ = 0（線圈平行於 B）時 ε 最大；Φ 最大（線圈垂直於 B）時 ε = 0。'
+      },
+      {
+        ref: 'DSE 2014, 2020, 2025',
+        svg: svgs.transformerDcTrap,
+        cap_en: 'Fig 5.3: D.C. Input to Transformer Gives 0 V',
+        cap_zh: '圖 5.3：變壓器接直流電源副線圈輸出 0 V',
+        q_en: 'What if a <span class="kw">12 V d.c. battery</span> is connected to the primary coil of a <span class="kw">1 : 10 step-up transformer</span>? What is the steady secondary voltage?',
+        a_en: '<span class="kw">ZERO (0 V)!</span> A transformer operates by <span class="kw">mutual electromagnetic induction</span>, which requires a <span class="kw">continuously changing magnetic flux (d&Phi;/dt &ne; 0)</span> produced by an <span class="kw">alternating current (a.c.)</span>. Steady d.c. produces constant flux (after switch-on), so <span class="kw">no e.m.f. is induced in the secondary coil</span> (and the low-resistance primary coil may overheat!).',
+        sim_en: 'Transformers require a.c. (changing flux); steady d.c. gives 0 V secondary output.',
+        q_zh: '假設將一個 <span class="kw">12 V 直流電池</span>接上 <span class="kw">1 : 10 升壓變壓器</span>的原線圈，副線圈的穩態輸出電壓是多少？',
+        a_zh: '<span class="kw">零 (0 V)！</span>變壓器依靠<span class="kw">互感應</span>運作，必須由<span class="kw">交流電 (a.c.)</span> 產生<span class="kw">持續變化的磁通量 (d&Phi;/dt &ne; 0)</span>。穩態直流電產生恆定磁通量，故<span class="kw">副線圈不會產生任何感生電動勢</span>（且低電阻原線圈更可能過熱燒毀！）。',
+        sim_zh: '變壓器必須使用交流電（變化磁通量）；穩態直流電副線圈輸出為 0 V。'
+      },
+      {
+        ref: 'DSE 2015, 2021, 2026',
+        svg: svgs.gridStepUp,
+        cap_en: 'Fig 5.4: 20× Voltage Cuts Grid Loss by 400×',
+        cap_zh: '圖 5.4：電壓升 20 倍令輸電損耗降至 1/400',
+        q_en: 'In high-voltage power transmission, why does stepping up the transmission voltage by <span class="kw">20&times;</span> reduce transmission cable <span class="kw">Joule power loss P<sub>loss</sub></span> by <span class="kw">400&times; (to 1/400)</span> for the same transmitted power P?',
+        a_en: 'For fixed transmitted power <span class="kw">P = VI</span>, stepping up voltage <span class="kw">V by 20&times;</span> reduces transmission current <span class="kw">I = P / V by 20&times; (to 1/20)</span>. Since cable heating loss is <span class="kw">P<sub>loss</sub> = I<sup>2</sup>R<sub>cable</sub> = (P / V)<sup>2</sup> R<sub>cable</sub> &prop; 1 / V<sup>2</sup></span>, power loss drops by <span class="kw">20<sup>2</sup> = 400&times;</span>!',
+        sim_en: 'Try Tool 5 above: Adjust Step-Up Turns Ratio Ns/Np and watch Grid Power Loss drop as 1/V²!',
+        q_zh: '在高壓輸電中，輸送相同總功率 P 時，為何將輸電電壓升高 <span class="kw">20 倍</span>能使輸電電纜的<span class="kw">焦耳熱損耗 P<sub>損</sub></span> 減少 <span class="kw">400 倍（降至 1/400）</span>？',
+        a_zh: '輸送功率 <span class="kw">P = VI</span> 固定時，將電壓 <span class="kw">V 升高 20 倍</span>會使輸電電流 <span class="kw">I = P / V 減小 20 倍（降至 1/20）</span>。由於電纜發熱損耗為 <span class="kw">P<sub>損</sub> = I<sup>2</sup>R<sub>纜</sub> = (P / V)<sup>2</sup> R<sub>纜</sub> &prop; 1 / V<sup>2</sup></span>，故功率損耗減至 <span class="kw">1 / 20<sup>2</sup> = 1 / 400</span>！',
+        sim_zh: '試用上方工具 5：調節升壓匝數比 Ns/Np，觀察輸電損耗按 1/V² 急劇下降！'
+      },
+      {
+        ref: 'DSE 2016, 2022',
+        svg: svgs.laminatedCore,
+        cap_en: 'Fig 5.5: Solid vs Laminated Soft Iron Core',
+        cap_zh: '圖 5.5：實心鐵芯與疊片式軟鐵芯渦電流對比',
+        q_en: 'State the <span class="kw">four main causes of energy loss</span> in a practical transformer and how each is minimized in transformer design!',
+        a_en: '1. <span class="kw">Eddy currents in the core:</span> Minimized by using a <span class="kw">laminated soft iron core</span> (thin sheets insulated from each other to increase resistance to eddy loops).<br>2. <span class="kw">Hysteresis loss (repeated magnetization/demagnetization):</span> Minimized by using <span class="kw">soft iron</span>.<br>3. <span class="kw">Copper loss (I<sup>2</sup>R heating in windings):</span> Minimized by using <span class="kw">thick, low-resistance copper wires</span>.<br>4. <span class="kw">Flux leakage:</span> Minimized by <span class="kw">winding primary and secondary coils closely on the same closed core</span>.',
+        sim_en: 'Try Tool 5 above: Compare "Laminated Soft Iron Core" vs "Solid Unlaminated Iron Block"!',
+        q_zh: '寫出實用變壓器中<span class="kw">四項主要能量損耗原因</span>及各自在設計上的減損方法！',
+        a_zh: '1. <span class="kw">鐵芯渦電流損耗：</span>採用<span class="kw">疊片式軟鐵芯</span>（彼此絕緣的薄鐵片增大渦電流路徑電阻）。<br>2. <span class="kw">磁滯損耗（反覆磁化與退磁）：</span>採用易磁化易退磁的<span class="kw">軟鐵</span>製造鐵芯。<br>3. <span class="kw">銅損（線圈 I<sup>2</sup>R 發熱）：</span>採用<span class="kw">粗而低電阻的銅線</span>繞製線圈。<br>4. <span class="kw">漏磁損耗：</span>將原線圈與副線圈<span class="kw">緊密繞在同一閉合鐵芯上</span>。',
+        sim_zh: '試用上方工具 5：對比「疊片式軟鐵芯」與「實心未疊片鐵塊」的效率差異！'
+      },
+      {
+        ref: 'DSE 2019, 2024',
+        svg: svgs.rmsVsPeak,
+        cap_en: 'Fig 5.6: R.M.S. (220 V) vs Peak (311 V)',
+        cap_zh: '圖 5.6：方均根電壓 (220 V) 與峰值 (311 V)',
+        q_en: 'What is the <span class="kw">root-mean-square (r.m.s.) voltage V<sub>rms</sub></span> of a sinusoidal a.c. supply with peak voltage V<sub>0</sub>, and why is <span class="kw">220 V</span> in Hong Kong mains called the <span class="kw">r.m.s. value</span>?',
+        a_en: 'For a sinusoidal a.c., <span class="kw">V<sub>rms</sub> = V<sub>0</sub> / &radic;2</span> (so Hong Kong mains peak voltage is <span class="kw">V<sub>0</sub> = 220&radic;2 &approx; 311 V</span>!). The <span class="kw">r.m.s. value</span> is defined as the <span class="kw">steady d.c. voltage that dissipates the exact same average power P = V<sub>rms</sub><sup>2</sup> / R</span> in a given resistor as the a.c. supply.',
+        sim_en: 'Sinusoidal a.c.: V_rms = V₀ / √2 ⇒ P_avg = V_rms × I_rms = V₀I₀ / 2.',
+        q_zh: '峰值電壓為 V<sub>0</sub> 的正弦交流電，其<span class="kw">方均根電壓 V<sub>rms</sub></span> 是多少？為何香港市電 <span class="kw">220 V</span> 稱為<span class="kw">方均根值</span>？',
+        a_zh: '正弦交流電的方均根電壓為 <span class="kw">V<sub>rms</sub> = V<sub>0</sub> / &radic;2</span>（故香港市電峰值電壓高達 <span class="kw">V<sub>0</sub> = 220&radic;2 &approx; 311 V</span>！）。<span class="kw">方均根值</span>定義為：在相同電阻上產生<span class="kw">與該交流電完全相同平均功率 P = V<sub>rms</sub><sup>2</sup> / R 的穩定直流電壓</span>。',
+        sim_zh: '正弦交流電：V_rms = V₀ / √2 ⇒ 平均功率 P_平均 = V_rms × I_rms = V₀I₀ / 2。'
+      }
+    ],
+
+    // ==================== DEDICATED 2000–2026 EXAM TRAP WHAT-IF DRILL (18 HIGH-YIELD TRAPS) ====================
+    t6: [
+      {
+        cat: 'fields',
+        ref: 'HKCEE 2001, 2007 &bull; DSE 2018',
+        trap_en: 'TRAP #1: Earth’s Magnetic Field Vector Addition',
+        trap_zh: '陷阱 #1：地磁場向量疊加偏轉角',
+        svg: svgs.earthFieldSuperposition,
+        cap_en: 'Trap 1: tanθ = B_coil / B_Earth',
+        cap_zh: '陷阱 1：tanθ = B_線圈 / B_地磁',
+        q_en: 'What if a vertical flat circular coil has its plane aligned <span class="kw">North–South</span>, and a compass at its center deflects by <span class="kw">45&deg;</span> when current is <span class="kw">I</span>? If current is <span class="kw">doubled to 2I</span>, does the deflection angle double to <span class="kw">90&deg;</span>?',
+        a_en: '<span class="kw">NO! It deflects to 63.4&deg; (NOT 90&deg;)!</span> The coil produces a horizontal field <span class="kw">B<sub>coil</sub> &prop; I</span> pointing East–West, perpendicular to Earth&#39;s horizontal field <span class="kw">B<sub>E</sub></span> (North). By vector addition, <span class="kw">tan&theta; = B<sub>coil</sub> / B<sub>E</sub></span>. At &theta; = 45&deg;, B<sub>coil</sub> = B<sub>E</sub>. Doubling I gives <span class="kw">tan&theta;&#39; = 2B<sub>E</sub> / B<sub>E</sub> = 2 &rArr; &theta;&#39; = tan<sup>&minus;1</sup>(2) &approx; 63.4&deg;</span> (90&deg; requires infinite current!).',
+        sim_en: 'Classic 2001–2026 Trap: tanθ (not θ!) is proportional to current I.',
+        q_zh: '假設一個豎直扁平圓形線圈平面沿<span class="kw">南北方向</span>放置，通有電流 <span class="kw">I</span> 時圓心處指南針偏轉 <span class="kw">45&deg;</span>。若電流<span class="kw">加倍至 2I</span>，偏轉角會加倍至 <span class="kw">90&deg;</span> 嗎？',
+        a_zh: '<span class="kw">不會！偏轉角變為 63.4&deg;（絕非 90&deg;）！</span>線圈產生東西方向的水平磁場 <span class="kw">B<sub>線圈</sub> &prop; I</span>，與向北的地磁水平分量 <span class="kw">B<sub>地</sub></span> 垂直。由向量疊加得 <span class="kw">tan&theta; = B<sub>線圈</sub> / B<sub>地</sub></span>。當 &theta; = 45&deg; 時 B<sub>線圈</sub> = B<sub>地</sub>；電流加倍後 <span class="kw">tan&theta;&#39; = 2B<sub>地</sub> / B<sub>地</sub> = 2 &rArr; &theta;&#39; = tan<sup>&minus;1</sup>(2) &approx; 63.4&deg;</span>（要達 90&deg; 需無窮大電流！）。',
+        sim_zh: '2000–2026 經典陷阱：與電流 I 成正比的是 tanθ，而非角度 θ 本身！'
+      },
+      {
+        cat: 'fields',
+        ref: 'HKCEE 2003, 2009 &bull; DSE 2021',
+        trap_en: 'TRAP #2: Soft Iron Ring Magnetic Shielding',
+        trap_zh: '陷阱 #2：軟鐵環磁屏蔽效應',
+        svg: svgs.ironRingShielding,
+        cap_en: 'Trap 2: Magnetic Shielding Inside Soft Iron Ring',
+        cap_zh: '陷阱 2：軟鐵環內部磁通量密度為零',
+        q_en: 'What if a sensitive watch or compass is placed <span class="kw">inside a thick hollow soft iron ring</span> between two strong N and S magnet poles? What is the magnetic field inside the hollow cavity?',
+        a_en: '<span class="kw">Nearly ZERO (Magnetic Shielding)!</span> Because <span class="kw">soft iron has very high magnetic permeability (&mu;<sub>r</sub>)</span>, magnetic field lines are strongly <span class="kw">concentrated and guided through the iron walls</span> around the cavity rather than crossing the air space inside.',
+        sim_en: 'Soft iron channels magnetic flux lines around the hollow interior.',
+        q_zh: '假設將一隻精密手錶或指南針放入置於強 N、S 磁極之間的<span class="kw">厚空心軟鐵環內部</span>，空腔內的磁場如何？',
+        a_zh: '<span class="kw">近乎為零（磁屏蔽效應）！</span>由於<span class="kw">軟鐵具有極高磁導率 (&mu;<sub>r</sub>)</span>，磁場線會高度<span class="kw">集中並沿軟鐵環壁繞過空腔</span>，不會穿過內部空氣空間。',
+        sim_zh: '軟鐵將磁場線導引繞過空心區域，實現磁屏蔽。'
+      },
+      {
+        cat: 'fields',
+        ref: 'HKCEE 2004, 2010 &bull; DSE 2024',
+        trap_en: 'TRAP #3: Compass Above vs Below S→N Wire',
+        trap_zh: '陷阱 #3：指南針在導線上方與下方偏轉相反',
+        svg: svgs.compassBelowWire,
+        cap_en: 'Trap 3: Above Wire = East; Below Wire = West',
+        cap_zh: '陷阱 3：導線上方偏東；導線下方偏西',
+        q_en: 'What if a compass is placed <span class="kw">ABOVE</span> a horizontal wire carrying current from South to North, and then moved to <span class="kw">BELOW</span> the same wire? How do the deflection directions compare?',
+        a_en: 'They are <span class="kw">OPPOSITE</span>! By the <span class="kw">Right-Hand Grip Rule</span> (right thumb pointing North), magnetic field lines point <span class="kw">EAST above</span> the wire and <span class="kw">WEST below</span> the wire. Many students forget whether the compass is above or below!',
+        sim_en: 'Always check whether the exam diagram says "compass placed ABOVE" or "BELOW"!',
+        q_zh: '假設指南針先放在通有<span class="kw">由南向北電流</span>的水平導線<span class="kw">上方</span>，然後移至同一導線<span class="kw">正下方</span>，兩者的偏轉方向有何不同？',
+        a_zh: '兩者<span class="kw">方向完全相反</span>！根據<span class="kw">右手握拳定則</span>（右手拇指指向北方），磁場線在導線<span class="kw">上方指向東</span>，在導線<span class="kw">下方指向西</span>。考生常忽略指南針置於上方還是下方！',
+        sim_zh: '做題時務必看清題圖標示指南針在導線「上方」還是「下方」！'
+      },
+      {
+        cat: 'forces',
+        ref: 'HKCEE 2000, 2006 &bull; DSE 2022',
+        trap_en: 'TRAP #4: D.C. Motor Dead-Spot at Vertical Position',
+        trap_zh: '陷阱 #4：直流電動機豎直啟動「死點」陷阱',
+        svg: svgs.motorTorque,
+        cap_en: 'Trap 4: Starting From Rest at Vertical = 0 Torque',
+        cap_zh: '陷阱 4：線圈從豎直位置靜止啟動時力矩為零',
+        q_en: 'What if a simple single-coil d.c. motor is <span class="kw">switched on while stationary in the VERTICAL position (&theta; = 90&deg;)</span> where the carbon brushes sit right on the <span class="kw">insulating gaps</span> of the split-ring commutator?',
+        a_en: '<span class="kw">It will NOT start rotating!</span> At the vertical dead-spot, (1) the brushes are on the <span class="kw">insulating gap so current I = 0</span>, and (2) even if current flowed, the forces would be <span class="kw">collinear with zero lever arm (&tau; = 0)</span> and zero angular momentum to carry it past.',
+        sim_en: 'Real motors use 3+ coils at 120° so at least one coil always has high torque.',
+        q_zh: '假設一台簡單單線圈直流電動機在<span class="kw">靜止於豎直位置 (&theta; = 90&deg;)</span>（碳刷正對分半環<span class="kw">絕緣縫隙</span>）時接通電源，它會自行啟動嗎？',
+        a_zh: '<span class="kw">不會自行啟動！</span>在豎直「死點」位置：(1) 碳刷正處於<span class="kw">絕緣縫隙令電流 I = 0</span>；(2) 即使有電流，兩邊磁力亦<span class="kw">共線且力臂為零 (&tau; = 0)</span>，又沒有轉動慣性衝過該位置。',
+        sim_zh: '實用電動機採用多組互成角度的線圈，徹底消除啟動死點。'
+      },
+      {
+        cat: 'forces',
+        ref: 'HKCEE 2002, 2008 &bull; DSE 2023',
+        trap_en: 'TRAP #5: Current Balance Length Inside Magnetic Field',
+        trap_zh: '陷阱 #5：電流天平有效磁場長度 l 陷阱',
+        svg: svgs.currentBalance,
+        cap_en: 'Trap 5: Use Magnet Width l, Not Total Wire Length!',
+        cap_zh: '陷阱 5：代入磁極寬度 l，而非整段導線總長！',
+        q_en: 'In a <span class="kw">current balance</span>, a U-shaped wire frame has width <span class="kw">10 cm</span>, but it sits between magnet poles of width only <span class="kw">4 cm</span>. Which length <span class="kw">l</span> do you substitute into <span class="kw">F = BIl</span>?',
+        a_en: '<span class="kw">l = 4 cm (0.04 m) ONLY!</span> Only the portion of the current-carrying conductor <span class="kw">actually immersed inside the magnetic field B</span> experiences a magnetic force. The segments outside B experience zero force.',
+        sim_en: 'l in F = BIl is strictly the length of wire inside the magnetic field region.',
+        q_zh: '在<span class="kw">電流天平</span>實驗中，U 形線框寬度為 <span class="kw">10 cm</span>，但磁極寬度僅為 <span class="kw">4 cm</span>。計算磁力 <span class="kw">F = BIl</span> 時應代入哪個長度 <span class="kw">l</span>？',
+        a_zh: '<span class="kw">僅代入 l = 4 cm (0.04 m)！</span>只有<span class="kw">真正處於磁場 B 內</span>的那段通電導線才會受到磁力，磁場範圍以外的導線部分所受磁力為零。',
+        sim_zh: 'F = BIl 中的 l 嚴格指處於磁場區域內的導線有效長度。'
+      },
+      {
+        cat: 'forces',
+        ref: 'HKCEE 2005, 2011 &bull; DSE 2025',
+        trap_en: 'TRAP #6: Slip Rings Connected to D.C. Battery',
+        trap_zh: '陷阱 #6：分半環誤換為完整集電環',
+        svg: svgs.slipRingsTrap,
+        cap_en: 'Trap 6: No Current Reversal ⇒ Oscillation',
+        cap_zh: '陷阱 6：電流不反轉 ⇒ 僅來回擺動',
+        q_en: 'What if a student builds a d.c. motor using <span class="kw">two complete slip rings</span> instead of a <span class="kw">split-ring commutator</span>? Does the coil spin faster, slower, or oscillate?',
+        a_en: 'It <span class="kw">OSCILLATES back and forth about the vertical position</span> and stops! Without a split-ring commutator to <span class="kw">reverse the coil current every half-revolution</span>, the torque reverses sign after passing vertical, braking the coil back.',
+        sim_en: 'Split-ring commutator = D.C. motor; Slip rings = A.C. generator.',
+        q_zh: '假設學生製作直流電動機時誤用了<span class="kw">兩個完整集電環</span>而非<span class="kw">分半環換向器</span>，線圈會轉得更快、更慢，還是來回擺動？',
+        a_zh: '線圈會在<span class="kw">豎直位置附近來回擺動</span>並最終停下！由於缺少分半環換向器<span class="kw">每半圈將線圈電流反向</span>，線圈越過豎直位置後力矩方向反轉並將其拉回。',
+        sim_zh: '分半環換向器 = 直流電動機；完整集電環 = 交流發電機。'
+      },
+      {
+        cat: 'charges',
+        ref: 'HKCEE 2001, 2007 &bull; DSE 2019',
+        trap_en: 'TRAP #7: Parabolic (E-Field) vs Circular (B-Field) Path',
+        trap_zh: '陷阱 #7：電場拋物線軌跡 vs 磁場圓弧軌跡',
+        svg: svgs.chargeZeroWork,
+        cap_en: 'Trap 7: E-Field = Parabola (KE ↑); B-Field = Circle (KE Const)',
+        cap_zh: '陷阱 7：電場偏轉為拋物線（動能增加）；磁場為圓弧（動能不變）',
+        q_en: 'An electron beam enters perpendicular to (Case A) a <span class="kw">uniform electric field E</span>, and (Case B) a <span class="kw">uniform magnetic field B</span>. Compare the <span class="kw">path shape</span> and <span class="kw">kinetic energy</span> in both cases!',
+        a_en: '&bull; <span class="kw">Electric field E:</span> Force <span class="kw">F<sub>E</sub> = eE is constant in direction</span> &rArr; <span class="kw">PARABOLIC path</span>, and <span class="kw">kinetic energy INCREASES</span> (electric force does positive work).<br>&bull; <span class="kw">Magnetic field B:</span> Force <span class="kw">F<sub>B</sub> = Bev is always perpendicular to v</span> &rArr; <span class="kw">CIRCULAR path</span>, and <span class="kw">kinetic energy stays CONSTANT</span> (zero work done).',
+        sim_en: 'Frequent HKCEE/HKDSE comparison question: Parabola + KE increases vs Circle + KE constant.',
+        q_zh: '電子束分別垂直進入（情況 A）<span class="kw">均勻電場 E</span> 與（情況 B）<span class="kw">均勻磁場 B</span>，比較兩種情況下的<span class="kw">運動軌跡形狀</span>與<span class="kw">動能變化</span>！',
+        a_zh: '&bull; <span class="kw">均勻電場 E：</span>電力 <span class="kw">F<sub>E</sub> = eE 方向恆定</span> &rArr; <span class="kw">拋物線軌跡</span>，且<span class="kw">動能增加</span>（電力對電子作正功）。<br>&bull; <span class="kw">均勻磁場 B：</span>磁力 <span class="kw">F<sub>B</sub> = Bev 永遠垂直於速度 v</span> &rArr; <span class="kw">圓弧軌跡</span>，且<span class="kw">動能保持不變</span>（磁力不作功）。',
+        sim_zh: '公開試經典對比題：電場拋物線＋動能增加 vs 磁場圓弧＋動能不變。'
+      },
+      {
+        cat: 'charges',
+        ref: 'HKCEE 2004, 2009 &bull; DSE 2023',
+        trap_en: 'TRAP #8: Hall Probe Orientation (Parallel vs Perpendicular)',
+        trap_zh: '陷阱 #8：霍爾探頭晶片平面方向陷阱',
+        svg: svgs.hallProbe,
+        cap_en: 'Trap 8: B Must Be Perpendicular to Semiconductor Face',
+        cap_zh: '陷阱 8：磁場 B 必須垂直穿過霍爾晶片平面',
+        q_en: 'What if a student holds a <span class="kw">Hall probe</span> so that the <span class="kw">flat face of the semiconductor slice is PARALLEL</span> to the magnetic field lines inside a solenoid? What Hall voltage V<sub>H</sub> is read?',
+        a_en: '<span class="kw">ZERO (V<sub>H</sub> = 0)!</span> For the Lorentz force to push charge carriers across the width of the slice, <span class="kw">B must pass PERPENDICULARLY through the flat face</span> of the Hall slice (<span class="kw">V<sub>H</sub> &prop; B cos&theta;</span>, where &theta; = 90&deg; gives cos90&deg; = 0).',
+        sim_en: 'Rotate the Hall probe until maximum reading V_H is obtained (B ⊥ slice face).',
+        q_zh: '假設學生將<span class="kw">霍爾探頭的扁平半導體晶片平面與螺線管磁場線平行放置</span>，量度到的霍爾電壓 V<sub>H</sub> 是多少？',
+        a_zh: '<span class="kw">零 (V<sub>H</sub> = 0)！</span>要使洛倫茲力將載流子推向晶片兩側形成霍爾電壓，<span class="kw">磁場 B 必須垂直穿過晶片平面</span>（<span class="kw">V<sub>H</sub> &prop; B cos&theta;</span>，當夾角為 90&deg; 時 cos90&deg; = 0）。',
+        sim_zh: '使用霍爾探頭時需轉動晶片直至讀數達最大值（即 B 垂直於晶片平面）。'
+      },
+      {
+        cat: 'charges',
+        ref: 'HKCEE 2006, 2011 &bull; DSE 2024',
+        trap_en: 'TRAP #9: Orbital Period T Is Independent of Speed v',
+        trap_zh: '陷阱 #9：圓周運動週期 T 與粒子速率 v 無關',
+        svg: svgs.protonVsAlpha,
+        cap_en: 'Trap 9: T = 2πm / (BQ) — Same T for 2v!',
+        cap_zh: '陷阱 9：T = 2πm / (BQ) —— 速率加倍週期仍不變！',
+        q_en: 'What if a proton enters a uniform magnetic field at <span class="kw">twice the speed (2v)</span>? Its orbit radius doubles to <span class="kw">2r</span>—what happens to the <span class="kw">time T taken to complete one full circle</span>?',
+        a_en: '<span class="kw">Orbital period T remains UNCHANGED!</span> Because circumference doubles (<span class="kw">2&pi;(2r)</span>) while speed also doubles (<span class="kw">2v</span>), <span class="kw">T = 2&pi;r / v = 2&pi;m / (BQ)</span> is completely <span class="kw">independent of speed v and radius r</span> (the principle behind the cyclotron!).',
+        sim_en: 'Doubling v doubles r, leaving orbital period T = 2πm/(BQ) completely unchanged.',
+        q_zh: '假設質子以<span class="kw">兩倍速率 (2v)</span> 垂直進入同一均勻磁場，其軌道半徑加倍至 <span class="kw">2r</span>——那麼完成<span class="kw">一整圈所需的週期 T</span> 會如何變化？',
+        a_zh: '<span class="kw">軌道週期 T 保持不變！</span>由於圓周長加倍 (<span class="kw">2&pi;(2r)</span>) 而速率亦同時加倍 (<span class="kw">2v</span>)，故 <span class="kw">T = 2&pi;r / v = 2&pi;m / (BQ)</span> 完全<span class="kw">與速率 v 及半徑 r 無關</span>（這正是迴旋加速器的核心原理！）。',
+        sim_zh: '速率 v 加倍令半徑 r 加倍，兩者抵消使週期 T = 2πm/(BQ) 保持不變。'
+      },
+      {
+        cat: 'induction',
+        ref: 'HKCEE 2002, 2008 &bull; DSE 2021',
+        trap_en: 'TRAP #10: Magnet Dropped Through Long Copper vs Plastic Tube',
+        trap_zh: '陷阱 #10：磁鐵穿過長銅管達終端速度 vs 塑膠管自由落體',
+        svg: svgs.copperVsPlasticTube,
+        cap_en: 'Trap 10: Long Copper Pipe ⇒ Terminal Velocity (F_B = mg)',
+        cap_zh: '陷阱 10：長銅管內感生渦流制動 ⇒ 達終端速度 (F_磁 = mg)',
+        q_en: 'A small strong neodymium magnet is dropped down a <span class="kw">long vertical copper pipe</span> versus an identical <span class="kw">plastic pipe</span>. Why does the magnet take <span class="kw">much longer</span> to fall through the copper pipe, and what is its <span class="kw">net acceleration</span> once it reaches <span class="kw">terminal velocity</span>?',
+        a_en: '&bull; As the magnet falls through the <span class="kw">conducting copper pipe</span>, changing magnetic flux induces <span class="kw">eddy currents</span> in the pipe walls. By <span class="kw">Lenz&#39;s Law</span>, these currents exert an <span class="kw">upward magnetic braking force F<sub>B</sub></span>.<br>&bull; As speed increases, F<sub>B</sub> increases until <span class="kw">F<sub>B</sub> = mg</span>, reaching a <span class="kw">constant terminal velocity with ZERO net acceleration (a = 0)</span>! In the insulating plastic pipe, I = 0 so it falls with <span class="kw">a = g</span>.',
+        sim_en: 'At terminal velocity inside the copper pipe: Upward magnetic braking force = Weight mg.',
+        q_zh: '將一顆強力小磁鐵分別從頂端釋放穿過<span class="kw">長豎直銅管</span>與相同的<span class="kw">塑膠管</span>，為何磁鐵穿過銅管需時<span class="kw">長得多</span>？達到<span class="kw">終端速度</span>時磁鐵的<span class="kw">淨加速度</span>是多少？',
+        a_zh: '&bull; 磁鐵在<span class="kw">導電銅管</span>內下落時，變化的磁通量在管壁感生出<span class="kw">渦電流</span>；根據<span class="kw">楞次定律</span>，渦電流對磁鐵產生<span class="kw">向上的磁制動力 F<sub>磁</sub></span>。<br>&bull; 隨下落速率增加，F<sub>磁</sub> 增大直至 <span class="kw">F<sub>磁</sub> = mg</span>，磁鐵達到<span class="kw">恆定終端速度且淨加速度為零 (a = 0)</span>！絕緣塑膠管內無感生電流，磁鐵以 <span class="kw">a = g 自由下落</span>。',
+        sim_zh: '銅管內達終端速度時：向上磁制動力 = 磁鐵重力 mg，淨力為零。'
+      },
+      {
+        cat: 'induction',
+        ref: 'HKCEE 2003, 2009 &bull; DSE 2022',
+        trap_en: 'TRAP #11: Slit Ring Induced E.M.F. vs Induced Current',
+        trap_zh: '陷阱 #11：狹縫斷開銅環「有電動勢、無電流」經典陷阱',
+        svg: svgs.slitRingVsClosed,
+        cap_en: 'Trap 11: Slit Ring Has ε ≠ 0, I = 0, a = g!',
+        cap_zh: '陷阱 11：狹縫環感生電動勢 ε ≠ 0，但電流 I = 0！',
+        q_en: 'MCQ Trap: When a magnet approaches a <span class="kw">copper ring with a narrow radial cut (slit)</span>, which statement is TRUE: (A) Neither e.m.f. nor current is induced; (B) <span class="kw">E.m.f. is induced across the cut, but induced current is zero</span>?',
+        a_en: '<span class="kw">(B) is TRUE!</span> By Faraday&#39;s Law, <span class="kw">&epsilon; = &minus;d&Phi;/dt depends ONLY on the rate of change of magnetic flux</span>—so an <span class="kw">induced e.m.f. (potential difference) definitely exists across the slit</span>! However, because the circuit is open, <span class="kw">induced current I = 0</span> and no magnetic repulsion occurs.',
+        sim_en: 'Never confuse "induced e.m.f. = 0" with "induced current = 0" in an open loop!',
+        q_zh: '選擇題高頻陷阱：當磁鐵靠近一個<span class="kw">有狹縫的斷開銅環</span>時，下列哪項正確：(A) 既無感生電動勢亦無感生電流；(B) <span class="kw">狹縫兩端存在感生電動勢，但感生電流為零</span>？',
+        a_zh: '<span class="kw">(B) 正確！</span>根據法拉第定律，<span class="kw">&epsilon; = &minus;d&Phi;/dt 僅取決於磁通量變化率</span>——因此<span class="kw">狹縫兩端確實存在感生電動勢（電勢差）</span>！但因電路斷開，<span class="kw">感生電流 I = 0</span>，故不產生磁排斥力。',
+        sim_zh: '切勿在斷路題目中把「感生電流為零」誤當成「感生電動勢為零」！'
+      },
+      {
+        cat: 'induction',
+        ref: 'HKCEE 2005, 2010 &bull; DSE 2024',
+        trap_en: 'TRAP #12: Total Induced Charge Q = NΔΦ / R Is Speed-Independent',
+        trap_zh: '陷阱 #12：總感生電荷量 Q = NΔΦ / R 與推入快慢無關',
+        svg: svgs.faradaySpeed,
+        cap_en: 'Trap 12: Area Under I–t Graph = Total Charge Q',
+        cap_zh: '陷阱 12：I–t 線圖下面積（總感生電荷 Q）保持不變',
+        q_en: 'A magnet is pushed completely into a closed coil of resistance R <span class="kw">slowly</span> in Experiment 1, and <span class="kw">quickly</span> in Experiment 2. Compare the <span class="kw">total induced charge Q</span> that flows through the coil!',
+        a_en: '<span class="kw">Total induced charge Q is IDENTICAL in both experiments!</span> Since I = &epsilon;/R = (N/R)(&Delta;&Phi;/&Delta;t), total charge <span class="kw">Q = I &Delta;t = N &Delta;&Phi; / R</span>. Pushing faster doubles peak current I but halves time &Delta;t, leaving the <span class="kw">area under the I–t graph (Q) unchanged</span>!',
+        sim_en: 'Peak ε and peak I depend on speed; total charge Q = NΔΦ/R does NOT!',
+        q_zh: '實驗 1 將磁鐵<span class="kw">緩慢</span>完全推入電阻為 R 的閉合線圈，實驗 2 則<span class="kw">快速</span>推入。比較兩次流過線圈的<span class="kw">總感生電荷量 Q</span>！',
+        a_zh: '<span class="kw">兩次實驗的總感生電荷量 Q 完全相同！</span>因 I = &epsilon;/R = (N/R)(&Delta;&Phi;/&Delta;t)，故總電荷 <span class="kw">Q = I &Delta;t = N &Delta;&Phi; / R</span>。加快速度令峰值電流加倍但時間 &Delta;t 減半，因此 <span class="kw">I–t 線圖下面積 (Q) 保持不變</span>！',
+        sim_zh: '峰值電動勢與峰值電流取決於速度，但總感生電荷 Q = NΔΦ/R 與速度無關！'
+      },
+      {
+        cat: 'induction',
+        ref: 'HKCEE 2007 &bull; DSE 2020, 2025',
+        trap_en: 'TRAP #13: Moving-Coil Galvanometer Electromagnetic Damping',
+        trap_zh: '陷阱 #13：動圈式電流計鋁框電磁阻尼作用',
+        svg: svgs.galvanometerDamping,
+        cap_en: 'Trap 13: Aluminium Former Stops Pointer Overshoot',
+        cap_zh: '陷阱 13：鋁製線圈架藉渦電流實現臨界阻尼',
+        q_en: 'Why is the coil of a <span class="kw">moving-coil galvanometer</span> wound on a <span class="kw">lightweight closed aluminium frame</span> rather than a plastic frame?',
+        a_en: 'When the coil rotates in the radial magnetic field, <span class="kw">eddy currents are induced in the closed aluminium frame</span>. By <span class="kw">Lenz&#39;s Law</span>, the resulting magnetic torque <span class="kw">opposes the swing (electromagnetic damping)</span>, bringing the pointer quickly to rest without oscillating!',
+        sim_en: 'Short-circuiting a galvanometer coil also increases damping during transport.',
+        q_zh: '為何<span class="kw">動圈式電流計</span>的線圈必須繞在<span class="kw">輕質閉合鋁框</span>上，而非塑膠框架上？',
+        a_zh: '當線圈在徑向磁場中轉動時，<span class="kw">閉合鋁框內會感生出渦電流</span>；根據<span class="kw">楞次定律</span>，渦電流產生的磁力矩<span class="kw">阻礙指針擺動（電磁阻尼）</span>，使指針迅速穩定在讀數位置而不來回晃動！',
+        sim_zh: '運輸電流計時將接線柱短接亦可利用電磁阻尼保護指針。'
+      },
+      {
+        cat: 'transformers',
+        ref: 'HKCEE 2000, 2006 &bull; DSE 2022',
+        trap_en: 'TRAP #14: Halving Both Primary & Secondary Turns (½Np, ½Ns)',
+        trap_zh: '陷阱 #14：原、副線圈匝數同時減半陷阱',
+        svg: svgs.halvedTransformerTurns,
+        cap_en: 'Trap 14: V_s Unchanged, But Primary Inductance Drops!',
+        cap_zh: '陷阱 14：副線圈電壓 V_s 不變，但原線圈空載電流大增！',
+        q_en: 'What if an ideal transformer originally has <span class="kw">N<sub>p</sub> = 400</span> and <span class="kw">N<sub>s</sub> = 800</span>, and both coils are rewound with <span class="kw">half the turns (N<sub>p</sub>&#39; = 200, N<sub>s</sub>&#39; = 400)</span> at the same input voltage V<sub>p</sub>? How does secondary voltage V<sub>s</sub> change?',
+        a_en: '<span class="kw">Secondary voltage V<sub>s</sub> remains UNCHANGED (2V<sub>p</sub>)!</span> Because the <span class="kw">turns ratio N<sub>s</sub>&#39; / N<sub>p</sub>&#39; = 400 / 200 = 2 : 1</span> is unchanged, V<sub>s</sub> = (N<sub>s</sub>/N<sub>p</sub>)V<sub>p</sub> stays the same. (Advanced note: fewer primary turns reduces back-e.m.f. inductance, increasing magnetizing current and core flux!).',
+        sim_en: 'V_s / V_p depends on the RATIO N_s / N_p.',
+        q_zh: '假設一台理想變壓器原本 <span class="kw">N<sub>p</sub> = 400</span>、<span class="kw">N<sub>s</sub> = 800</span>，現將兩組線圈匝數<span class="kw">同時減半 (N<sub>p</sub>&#39; = 200, N<sub>s</sub>&#39; = 400)</span> 並接相同輸入電壓 V<sub>p</sub>，副線圈電壓 V<sub>s</sub> 會如何變化？',
+        a_zh: '<span class="kw">副線圈電壓 V<sub>s</sub> 保持不變 (2V<sub>p</sub>)！</span>因為<span class="kw">匝數比 N<sub>s</sub>&#39; / N<sub>p</sub>&#39; = 400 / 200 = 2 : 1</span> 維持不變，故 V<sub>s</sub> = (N<sub>s</sub>/N<sub>p</sub>)V<sub>p</sub> 不變。（進階提示：減少原線圈匝數會降低感抗，令空載磁化電流及鐵芯磁通量增大！）',
+        sim_zh: '變壓比 V_s / V_p 取決於匝數「比值」N_s / N_p。'
+      },
+      {
+        cat: 'transformers',
+        ref: 'HKCEE 2003, 2009 &bull; DSE 2024',
+        trap_en: 'TRAP #15: Secondary Load Resistance Halved → Primary Current Doubles',
+        trap_zh: '陷阱 #15：副線圈負載電阻減半 ⇒ 原線圈電流加倍',
+        svg: svgs.gridStepUp,
+        cap_en: 'Trap 15: P_in = P_out ⇒ I_p Doubles When R_load Halves',
+        cap_zh: '陷阱 15：輸入功率 = 輸出功率 ⇒ 負載電阻減半令 I_p 加倍',
+        q_en: 'An ideal transformer feeds a variable resistor R<sub>load</sub> at constant primary voltage V<sub>p</sub>. If <span class="kw">R<sub>load</sub> is halved (&frac12;R<sub>load</sub>)</span>, what happens to <span class="kw">secondary voltage V<sub>s</sub></span>, <span class="kw">secondary current I<sub>s</sub></span>, and <span class="kw">primary current I<sub>p</sub></span>?',
+        a_en: '1. <span class="kw">V<sub>s</sub> stays CONSTANT</span> (determined solely by V<sub>p</sub> and N<sub>s</sub>/N<sub>p</sub>).<br>2. <span class="kw">I<sub>s</sub> = V<sub>s</sub> / R<sub>load</sub> DOUBLES (2I<sub>s</sub>)</span>.<br>3. By power conservation <span class="kw">V<sub>p</sub>I<sub>p</sub> = V<sub>s</sub>I<sub>s</sub></span>, <span class="kw">primary current I<sub>p</sub> also DOUBLES (2I<sub>p</sub>)</span>!',
+        sim_en: 'A transformer draws more primary current automatically when secondary load increases.',
+        q_zh: '理想變壓器在原線圈電壓 V<sub>p</sub> 恆定下為可變電阻 R<sub>負載</sub> 供電。若將 <span class="kw">R<sub>負載</sub> 減半 (&frac12;R<sub>負載</sub>)</span>，<span class="kw">副線圈電壓 V<sub>s</sub></span>、<span class="kw">副線圈電流 I<sub>s</sub></span> 及<span class="kw">原線圈電流 I<sub>p</sub></span> 會如何變化？',
+        a_zh: '1. <span class="kw">V<sub>s</sub> 保持不變</span>（僅由 V<sub>p</sub> 與匝數比 N<sub>s</sub>/N<sub>p</sub> 決定）。<br>2. <span class="kw">I<sub>s</sub> = V<sub>s</sub> / R<sub>負載</sub> 加倍 (2I<sub>s</sub>)</span>。<br>3. 由功率守恆 <span class="kw">V<sub>p</sub>I<sub>p</sub> = V<sub>s</sub>I<sub>s</sub></span>，故<span class="kw">原線圈電流 I<sub>p</sub> 亦隨之加倍 (2I<sub>p</sub>)</span>！',
+        sim_zh: '副線圈負載增大時，變壓器會自動從電源汲取更大的原線圈電流。'
+      },
+      {
+        cat: 'transformers',
+        ref: 'HKCEE 2005, 2011 &bull; DSE 2023',
+        trap_en: 'TRAP #16: Why Step-Down Transformers Are Needed Near Homes',
+        trap_zh: '陷阱 #16：為何用戶端必須使用降壓變壓器',
+        svg: svgs.stepDownConsumerTrap,
+        cap_en: 'Trap 16: Step-Up at Plant; Step-Down at Substation',
+        cap_zh: '陷阱 16：發電廠升壓減損；變電站降壓保安全',
+        q_en: 'If <span class="kw">400 kV</span> high-voltage transmission minimizes cable power loss, why not supply <span class="kw">400 kV directly</span> to household wall sockets instead of using <span class="kw">step-down transformers</span>?',
+        a_en: '1. <span class="kw">Electrical safety &amp; insulation:</span> 400 kV would cause severe <span class="kw">electric shock hazards, air breakdown (arcing/sparks), and insulation failure</span> in home appliances.<br>2. Household appliances are rated to operate safely at <span class="kw">220 V r.m.s.</span>',
+        sim_en: 'Grid sequence: Power Plant → Step-Up → HV Grid → Step-Down → 220 V Homes.',
+        q_zh: '既然 <span class="kw">400 kV</span> 高壓輸電能大幅減少電纜功率損耗，為何不直接將 <span class="kw">400 kV</span> 接入家居插座，而必須經過<span class="kw">降壓變壓器</span>？',
+        a_zh: '1. <span class="kw">用電安全與絕緣考慮：</span>400 kV 高壓會引起嚴重<span class="kw">觸電危險、空氣擊穿（電弧火花）及家電絕緣層損毀</span>。<br>2. 家用電器的額定工作電壓為安全的 <span class="kw">220 V 方均根值</span>。',
+        sim_zh: '輸電網流程：發電廠 → 升壓變壓器 → 高壓電網 → 降壓變壓器 → 220 V 家居。'
+      },
+      {
+        cat: 'transformers',
+        ref: 'HKCEE 2008 &bull; DSE 2021, 2026',
+        trap_en: 'TRAP #17: Power Loss Formula Trap: P_loss = I²R vs V_line² / R',
+        trap_zh: '陷阱 #17：電纜損耗公式誤用 V_輸電² / R 致命陷阱',
+        svg: svgs.gridStepUp,
+        cap_en: 'Trap 17: Use I²R or ΔV_cable² / R (Never V_line² / R!)',
+        cap_zh: '陷阱 17：必須用 I²R 或 ΔV_纜² / R（切勿用 V_輸電² / R！）',
+        q_en: 'Student Trap: To calculate cable heating loss in a <span class="kw">100 kV</span> transmission line of resistance <span class="kw">5 &Omega;</span> carrying <span class="kw">50 A</span>, a student writes <span class="kw">P<sub>loss</sub> = V<sup>2</sup> / R = (100,000)<sup>2</sup> / 5 = 2 &times; 10<sup>9</sup> W</span>! What is the fatal error?',
+        a_en: '<span class="kw">100 kV is the supply voltage across the ENTIRE line + load, NOT the voltage drop &Delta;V across the cable!</span> You MUST use <span class="kw">P<sub>loss</sub> = I<sup>2</sup>R<sub>cable</sub> = 50<sup>2</sup> &times; 5 = 12,500 W</span> (or &Delta;V<sub>cable</sub> = IR = 250 V, then &Delta;V<sub>cable</sub><sup>2</sup> / R = 12,500 W).',
+        sim_en: 'Top-1 HKDSE calculation trap: Never plug line supply voltage V into V²/R_cable!',
+        q_zh: '考生致命錯誤：計算一條總電壓 <span class="kw">100 kV</span>、電阻 <span class="kw">5 &Omega;</span>、電流 <span class="kw">50 A</span> 的輸電電纜熱損耗時，學生寫出 <span class="kw">P<sub>損</sub> = V<sup>2</sup> / R = (100,000)<sup>2</sup> / 5 = 2 &times; 10<sup>9</sup> W</span>！錯在哪裏？',
+        a_zh: '<span class="kw">100 kV 是整個「輸電線＋負載」的總供電電壓，並非電纜兩端的電壓降 &Delta;V！</span>計算電纜損耗必須使用 <span class="kw">P<sub>損</sub> = I<sup>2</sup>R<sub>纜</sub> = 50<sup>2</sup> &times; 5 = 12,500 W</span>（或先求電纜壓降 &Delta;V<sub>纜</sub> = IR = 250 V，再用 &Delta;V<sub>纜</sub><sup>2</sup> / R = 12,500 W）。',
+        sim_zh: 'HKDSE 頭號計算陷阱：切勿將供電總電壓 V 直接代入 V² / R_電纜！'
+      },
+      {
+        cat: 'transformers',
+        ref: 'HKCEE 2010 &bull; DSE 2025',
+        trap_en: 'TRAP #18: Non-Sinusoidal Square-Wave A.C. R.M.S. Value',
+        trap_zh: '陷阱 #18：方波交流電的方均根值並非 V₀ / √2',
+        svg: svgs.rmsVsPeak,
+        cap_en: 'Trap 18: V_rms = V₀ / √2 Applies ONLY to Sinusoidal A.C.',
+        cap_zh: '陷阱 18：V_rms = V₀ / √2 僅適用於正弦交流電',
+        q_en: 'What if an a.c. power supply outputs a <span class="kw">symmetric square wave</span> alternating between <span class="kw">+10 V and &minus;10 V</span>? Is its r.m.s. voltage <span class="kw">10 / &radic;2 = 7.07 V</span>?',
+        a_en: '<span class="kw">NO! Its r.m.s. voltage is 10 V!</span> Because <span class="kw">V<sup>2</sup> = (+10)<sup>2</sup> = (&minus;10)<sup>2</sup> = 100 V<sup>2</sup> at every instant</span>, the mean square voltage is 100 V<sup>2</sup> and <span class="kw">V<sub>rms</sub> = &radic;100 = 10 V</span>. Remember: <span class="kw">V<sub>rms</sub> = V<sub>0</sub> / &radic;2 holds ONLY for sinusoidal waves</span>!',
+        sim_en: 'For a symmetric square wave ±V₀, V_rms = V₀ (full heating power at all instants).',
+        q_zh: '假設某交流電源輸出在 <span class="kw">+10 V 與 &minus;10 V 之間切換的對稱方波</span>，其方均根電壓是 <span class="kw">10 / &radic;2 = 7.07 V</span> 嗎？',
+        a_zh: '<span class="kw">不是！其方均根電壓為 10 V！</span>因為任何時刻 <span class="kw">V<sup>2</sup> = (+10)<sup>2</sup> = (&minus;10)<sup>2</sup> = 100 V<sup>2</sup></span>，平方平均值為 100 V<sup>2</sup>，故 <span class="kw">V<sub>rms</sub> = &radic;100 = 10 V</span>。切記：<span class="kw">V<sub>rms</sub> = V<sub>0</sub> / &radic;2 僅適用於正弦波</span>！',
+        sim_zh: '對稱方波 ±V₀ 任何時刻均有滿額發熱功率，故 V_rms = V₀。'
+      }
+    ]
+  };
+
+  const i18n = {
+    en: {
+      hdr_title: 'HKDSE &amp; HKCEE Physics: Electromagnetism What-If Bank &amp; Interactive Lab',
+      hdr_sub: '48 Exam Trap Questions (2000–2026) with Side-by-Side SVG Diagrams &bull; Marking Focus Keywords in <span style="color:#fca5a5;font-weight:800;">Red &amp; Bold</span>',
+      lang_btn: 'Chi / Eng (切換至繁體中文)',
+      hdr_badge: '48 What-If Questions + 48 SVG Diagrams + 5 Interactive Simulators (2000–2026)',
+      tabs: [
+        '1. Magnetic Fields &amp; Solenoids (6 Qs)',
+        '2. Magnetic Force F = BIl &amp; Motors (6 Qs)',
+        '3. Moving Charges F = BQv &amp; Hall (6 Qs)',
+        '4. EM Induction, Faraday &amp; Lenz (6 Qs)',
+        '5. A.C. Generators &amp; Transformers (6 Qs)',
+        '&#9889; What-If Concept Check Drill (2000–2026 Exam Traps &bull; 18 Qs)'
+      ],
+      qbank_titles: {
+        t1: 'Classified What-If Questions: Magnetic Fields, Solenoids &amp; Parallel Wires (6 Questions)',
+        t2: 'Classified What-If Questions: Magnetic Force F = BIl, D.C. Motors &amp; Loudspeakers (6 Questions)',
+        t3: 'Classified What-If Questions: Moving Charges F = BQv, Velocity Selector &amp; Hall Effect (6 Questions)',
+        t4: 'Classified What-If Questions: Electromagnetic Induction, Faraday&#39;s Law &amp; Lenz&#39;s Law (6 Questions)',
+        t5: 'Classified What-If Questions: A.C. Generators, Transformers &amp; High-Voltage Grid (6 Questions)',
+        t6: 'What-If Concept Check Drill: 2000–2026 HKCEE &amp; HKDSE Exam Traps (18 Questions)'
+      },
+      drill_banner_title: '&#9889; What-If Concept Check Drill (2000–2026 Exam Traps)',
+      drill_banner_desc: 'Master the 18 most notorious HKCEE (2000–2011) &amp; HKDSE (2012–2026) Electromagnetism conceptual traps. Every question has an instant labeled SVG diagram and its own Chi / Eng button!',
+      filters: [
+        { key: 'all', label: 'All 18 Exam Traps' },
+        { key: 'fields', label: 'Magnetic Fields (3)' },
+        { key: 'forces', label: 'BIl & Motors (3)' },
+        { key: 'charges', label: 'BQv & Hall (3)' },
+        { key: 'induction', label: 'EM Induction & Lenz (4)' },
+        { key: 'transformers', label: 'Generators & Transformers (5)' }
+      ],
+      expand_all: 'Expand All Answers',
+      collapse_all: 'Collapse All',
+      show_ans: 'Show Exam Answer',
+      hide_ans: 'Hide Answer',
+      t1_concept: '<h2>1. Core Concept Check: Magnetic Fields &amp; Solenoids</h2>' +
+        '<div class="formula-box">Wire: B = &mu;<sub>0</sub>I / (2&pi;r) &nbsp;|&nbsp; Coil: B = &mu;<sub>0</sub>NI / (2R) &nbsp;|&nbsp; Solenoid: B = &mu;<sub>0</sub>nI</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">Parallel wires:</span> <span class="kw">Same current direction &rArr; attract</span>; <span class="kw">opposite &rArr; repel</span> (equal force magnitude by Newton&#39;s 3rd Law).</li>' +
+        '<li><span class="kw">Solenoid B-field:</span> Depends on <span class="kw">turns per unit length n = N / L</span> and <span class="kw">soft iron core</span> (&mu;<sub>r</sub>).</li>' +
+        '<li><span class="kw">Right-hand grip rule:</span> Thumb = current (wire) or N-pole (solenoid).</li>' +
+        '</ul>',
+      t2_concept: '<h2>2. Core Concept Check: Magnetic Force &amp; D.C. Motors</h2>' +
+        '<div class="formula-box">F = BIl sin&theta; &nbsp;|&nbsp; Motor Torque: &tau; = NBIA cos&theta;</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">Fleming&#39;s Left-Hand Rule:</span> <span class="kw">F</span>irst finger = <span class="kw">B</span>-field; se<span class="kw">C</span>ond = <span class="kw">I</span>; thu<span class="kw">M</span>b = <span class="kw">F</span>orce.</li>' +
+        '<li><span class="kw">D.C. motor torque:</span> Maximum when coil is <span class="kw">horizontal (&theta; = 0&deg;)</span>; zero when <span class="kw">vertical (&theta; = 90&deg;)</span>.</li>' +
+        '<li><span class="kw">Split-ring commutator:</span> Reverses current every half-turn to sustain unidirectional rotation.</li>' +
+        '</ul>',
+      t3_concept: '<h2>3. Core Concept Check: Moving Charges &amp; Hall Effect</h2>' +
+        '<div class="formula-box">F = BQv sin&theta; &nbsp;|&nbsp; r = mv / (BQ) &nbsp;|&nbsp; T = 2&pi;m / (BQ) &nbsp;|&nbsp; V<sub>H</sub> = BI / (nQt)</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">Zero work done by B:</span> F &perp; v always &rArr; <span class="kw">speed and kinetic energy stay constant</span>.</li>' +
+        '<li><span class="kw">Velocity selector:</span> <span class="kw">QE = BQv &rArr; v = E / B</span> (independent of Q and m).</li>' +
+        '<li><span class="kw">Hall probe:</span> Thin semiconductor slice (small n, small t) gives measurable Hall voltage V<sub>H</sub>.</li>' +
+        '</ul>',
+      t4_concept: '<h2>4. Core Concept Check: EM Induction, Faraday &amp; Lenz</h2>' +
+        '<div class="formula-box">&epsilon; = &minus;N(&Delta;&Phi; / &Delta;t) &nbsp;|&nbsp; &Phi; = BA cos&theta; &nbsp;|&nbsp; Moving Rod: &epsilon; = Blv</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">Lenz&#39;s Law:</span> Induced current always <span class="kw">opposes the flux change</span> producing it (conservation of energy).</li>' +
+        '<li><span class="kw">Slit ring / open circuit:</span> <span class="kw">Induced e.m.f. &epsilon; still exists</span> when d&Phi;/dt &ne; 0, <span class="kw">but current I = 0</span> (no braking force).</li>' +
+        '<li><span class="kw">Eddy currents:</span> Slotted metal plates break closed loops and reduce magnetic damping.</li>' +
+        '</ul>',
+      t5_concept: '<h2>5. Core Concept Check: A.C. Generators &amp; Transformers</h2>' +
+        '<div class="formula-box">&epsilon;<sub>0</sub> = NBA&omega; = 2&pi;fNBA &nbsp;|&nbsp; V<sub>s</sub> / V<sub>p</sub> = N<sub>s</sub> / N<sub>p</sub> &nbsp;|&nbsp; P<sub>loss</sub> = I<sup>2</sup>R &prop; 1/V<sup>2</sup></div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">Doubling generator f:</span> <span class="kw">Doubles peak &epsilon;<sub>0</sub></span> AND <span class="kw">halves period T</span>.</li>' +
+        '<li><span class="kw">Transformer requirements:</span> Requires <span class="kw">a.c.</span> (steady d.c. gives 0 V secondary output) + <span class="kw">laminated soft iron core</span>.</li>' +
+        '<li><span class="kw">R.M.S. value:</span> <span class="kw">V<sub>rms</sub> = V<sub>0</sub> / &radic;2</span> (220 V mains &rArr; 311 V peak).</li>' +
+        '</ul>',
+      footer_txt: 'HKCEE &amp; HKDSE Physics (Electromagnetism) Complete Revision &amp; What-If Exam Trap Drill (2000–2026) &bull; Public exam marking focus keywords are highlighted in <span class="kw">red and bold</span>.'
+    },
+    zh: {
+      hdr_title: 'HKDSE &amp; HKCEE 物理：電磁學假設概念特訓及互動實驗室 (2000–2026)',
+      hdr_sub: '全面收錄 48 題歷屆高頻假設陷阱題（每題附專屬 SVG 圖解及獨立中英切換鈕）&bull; 得分關鍵詞以<span style="color:#fca5a5;font-weight:800;">紅色粗體</span>標示',
+      lang_btn: 'Chi / Eng (Switch to English)',
+      hdr_badge: '48 題假設陷阱題 + 48 幅專屬 SVG 圖解 + 5 大互動模擬器 (2000–2026)',
+      tabs: [
+        '1. 磁場與螺線管 (6題)',
+        '2. 磁力 F = BIl 與電動機 (6題)',
+        '3. 運動電荷與霍爾效應 (6題)',
+        '4. 電磁感應與楞次定律 (6題)',
+        '5. 交流發電機與變壓器 (6題)',
+        '&#9889; 假設概念特訓：2000–2026 公開試陷阱題 (18題)'
+      ],
+      qbank_titles: {
+        t1: '分類假設題庫：電流磁場、螺線管與平行導線（共 6 題）',
+        t2: '分類假設題庫：磁力 F = BIl、直流電動機與動圈揚聲器（共 6 題）',
+        t3: '分類假設題庫：運動電荷 F = BQv、速度選擇器與霍爾效應（共 6 題）',
+        t4: '分類假設題庫：電磁感應、法拉第定律與楞次定律（共 6 題）',
+        t5: '分類假設題庫：交流發電機、變壓器與高壓輸電（共 6 題）',
+        t6: '假設概念核對特訓：2000–2026 HKCEE &amp; HKDSE 公開試高頻陷阱（共 18 題）'
+      },
+      drill_banner_title: '&#9889; 假設概念核對特訓 (2000–2026 公開試陷阱題庫)',
+      drill_banner_desc: '精選 18 題橫跨 2000–2011 會考 (HKCEE) 及 2012–2026 文憑試 (HKDSE) 最易失分的電磁學假設陷阱題，每題旁均附清晰標註 SVG 圖解及獨立 Chi / Eng 切換按鈕！',
+      filters: [
+        { key: 'all', label: '全部 18 題公開試陷阱' },
+        { key: 'fields', label: '磁場與地磁疊加 (3)' },
+        { key: 'forces', label: '磁力與電動機死點 (3)' },
+        { key: 'charges', label: '運動電荷與霍爾探頭 (3)' },
+        { key: 'induction', label: '電磁感應與渦電流 (4)' },
+        { key: 'transformers', label: '發電機與變壓器陷阱 (5)' }
+      ],
+      expand_all: '展開全部答案',
+      collapse_all: '收起全部答案',
+      show_ans: '顯示公開試解析',
+      hide_ans: '隱藏解析',
+      t1_concept: '<h2>1. 核心概念核對：磁場與螺線管</h2>' +
+        '<div class="formula-box">直導線：B = &mu;<sub>0</sub>I / (2&pi;r) &nbsp;|&nbsp; 圓線圈：B = &mu;<sub>0</sub>NI / (2R) &nbsp;|&nbsp; 螺線管：B = &mu;<sub>0</sub>nI</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">平行導線：</span><span class="kw">同向電流 &rArr; 相吸</span>；<span class="kw">反向電流 &rArr; 相斥</span>（牛頓第三定律下兩導線受力大小相等）。</li>' +
+        '<li><span class="kw">螺線管磁場：</span>取決於<span class="kw">每單位長度匝數 n = N / L</span> 及<span class="kw">軟鐵芯</span> (&mu;<sub>r</sub>)。</li>' +
+        '<li><span class="kw">右手握拳定則：</span>拇指指向電流方向（直導線）或 N 極方向（螺線管）。</li>' +
+        '</ul>',
+      t2_concept: '<h2>2. 核心概念核對：磁力與直流電動機</h2>' +
+        '<div class="formula-box">F = BIl sin&theta; &nbsp;|&nbsp; 電動機力矩：&tau; = NBIA cos&theta;</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">弗萊明左手定則：</span>食指 = <span class="kw">磁場 B</span>；中指 = <span class="kw">電流 I</span>；拇指 = <span class="kw">磁力 F</span>。</li>' +
+        '<li><span class="kw">直流電動機力矩：</span>線圈<span class="kw">水平 (&theta; = 0&deg;)</span> 時最大；<span class="kw">豎直 (&theta; = 90&deg;)</span> 時為零。</li>' +
+        '<li><span class="kw">分半環換向器：</span>每半圈將電流反向一次，維持線圈單向連續轉動。</li>' +
+        '</ul>',
+      t3_concept: '<h2>3. 核心概念核對：運動電荷與霍爾效應</h2>' +
+        '<div class="formula-box">F = BQv sin&theta; &nbsp;|&nbsp; r = mv / (BQ) &nbsp;|&nbsp; T = 2&pi;m / (BQ) &nbsp;|&nbsp; V<sub>H</sub> = BI / (nQt)</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">磁力不作功：</span>F 永遠垂直於 v &rArr; <span class="kw">粒子速率與動能保持不變</span>。</li>' +
+        '<li><span class="kw">速度選擇器：</span><span class="kw">QE = BQv &rArr; v = E / B</span>（與電荷 Q 及質量 m 無關）。</li>' +
+        '<li><span class="kw">霍爾探頭：</span>薄半導體晶片（低載流子密度 n、極薄厚度 t）可產生明顯霍爾電壓 V<sub>H</sub>。</li>' +
+        '</ul>',
+      t4_concept: '<h2>4. 核心概念核對：電磁感應與楞次定律</h2>' +
+        '<div class="formula-box">&epsilon; = &minus;N(&Delta;&Phi; / &Delta;t) &nbsp;|&nbsp; &Phi; = BA cos&theta; &nbsp;|&nbsp; 滑動金屬棒：&epsilon; = Blv</div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">楞次定律：</span>感生電流永遠<span class="kw">抗拒引起它的磁通量變化</span>（符合能量守恆）。</li>' +
+        '<li><span class="kw">狹縫環／斷路：</span>只要 d&Phi;/dt &ne; 0，<span class="kw">感生電動勢 &epsilon; 仍然存在</span>，<span class="kw">但感生電流 I = 0</span>（無磁制動力）。</li>' +
+        '<li><span class="kw">渦電流：</span>開有狹縫的金屬板切斷閉合導電迴路，大幅減少電磁阻尼。</li>' +
+        '</ul>',
+      t5_concept: '<h2>5. 核心概念核對：交流發電機與變壓器</h2>' +
+        '<div class="formula-box">&epsilon;<sub>0</sub> = NBA&omega; = 2&pi;fNBA &nbsp;|&nbsp; V<sub>s</sub> / V<sub>p</sub> = N<sub>s</sub> / N<sub>p</sub> &nbsp;|&nbsp; P<sub>損</sub> = I<sup>2</sup>R &prop; 1/V<sup>2</sup></div>' +
+        '<ul class="concept-list">' +
+        '<li><span class="kw">發電機頻率加倍：</span><span class="kw">峰值 &epsilon;<sub>0</sub> 加倍</span>，同時<span class="kw">週期 T 減半</span>。</li>' +
+        '<li><span class="kw">變壓器運作條件：</span>必須使用<span class="kw">交流電</span>（穩態直流電輸出為 0 V）及<span class="kw">疊片式軟鐵芯</span>。</li>' +
+        '<li><span class="kw">方均根值：</span><span class="kw">V<sub>rms</sub> = V<sub>0</sub> / &radic;2</span>（220 V 市電峰值約為 311 V）。</li>' +
+        '</ul>',
+      footer_txt: 'HKCEE &amp; HKDSE 物理（電磁學）完整分類題庫及 2000–2026 假設陷阱特訓 &bull; 公開試得分關鍵詞以<span class="kw">紅色粗體</span>標示。'
+    }
+  };
+
+  function renderSingleQ(topicKey, idx) {
+    const key = topicKey + '_' + idx;
+    const qL = itemLang[key] || lang;
+    const item = qBank[topicKey][idx];
+    const qTxt = qL === 'en' ? item.q_en : item.q_zh;
+    const aTxt = qL === 'en' ? item.a_en : item.a_zh;
+    const sTxt = qL === 'en' ? item.sim_en : item.sim_zh;
+    const capTxt = qL === 'en' ? item.cap_en : item.cap_zh;
+    const trapTxt = item.trap_en ? (qL === 'en' ? item.trap_en : item.trap_zh) : '';
+    const ansId = topicKey + '_ans_' + idx;
+    const ansEl = document.getElementById(ansId);
+    const isOpen = ansEl ? ansEl.classList.contains('open') : false;
+    const btnLabel = isOpen ? i18n[qL].hide_ans : i18n[qL].show_ans;
+    const switchBadge = qL === 'en' ? 'Chi / Eng (中)' : 'Chi / Eng (En)';
+    const numClass = topicKey === 't6' ? 'q-num trap-num' : 'q-num';
+
+    return '<div class="q-card-split">' +
+      '<div class="q-main-col">' +
+        '<div class="q-top">' +
+          '<p class="q-text">' +
+            '<span class="' + numClass + '">Q' + (idx + 1) + '</span>' +
+            (trapTxt ? '<span class="trap-badge">' + trapTxt + '</span> ' : '') +
+            qTxt +
+            ' <span class="past-ref">' + item.ref + '</span>' +
+          '</p>' +
+          '<div class="q-btn-group">' +
+            '<button type="button" class="mini-lang-btn" data-qkey="' + key + '" data-topic="' + topicKey + '" data-idx="' + idx + '">' + switchBadge + '</button>' +
+            '<button type="button" class="toggle-ans-btn" data-target="' + ansId + '" data-qkey="' + key + '">' + btnLabel + '</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="a-box' + (isOpen ? ' open' : '') + '" id="' + ansId + '">' +
+          '<div>' + aTxt + '</div>' +
+          '<div class="sim-hint">&#128269; ' + sTxt + '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="q-svg-col">' +
+        item.svg +
+        '<div class="q-svg-cap">' + capTxt + '</div>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function bindQItemEvents(qItemEl) {
+    const toggleBtn = qItemEl.querySelector('.toggle-ans-btn');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', function() {
+        const box = document.getElementById(toggleBtn.getAttribute('data-target'));
+        const qKey = toggleBtn.getAttribute('data-qkey');
+        const qL = itemLang[qKey] || lang;
+        const isOpen = box.classList.toggle('open');
+        toggleBtn.textContent = isOpen ? i18n[qL].hide_ans : i18n[qL].show_ans;
+      });
+    }
+    const langBtn = qItemEl.querySelector('.mini-lang-btn');
+    if (langBtn) {
+      langBtn.addEventListener('click', function() {
+        const qKey = langBtn.getAttribute('data-qkey');
+        const topicKey = langBtn.getAttribute('data-topic');
+        const idx = parseInt(langBtn.getAttribute('data-idx'), 10);
+        const cur = itemLang[qKey] || lang;
+        itemLang[qKey] = (cur === 'en') ? 'zh' : 'en';
+        qItemEl.innerHTML = renderSingleQ(topicKey, idx);
+        bindQItemEvents(qItemEl);
+      });
+    }
+  }
+
+  function renderQBank(topicKey) {
+    const container = document.getElementById(topicKey + '_qbank');
+    if (!container) return;
+    const items = qBank[topicKey];
+    const t = i18n[lang];
+    let html = '';
+
+    if (topicKey === 't6') {
+      html += '<div class="drill-banner">' +
+        '<div><h3>' + t.drill_banner_title + '</h3><p>' + t.drill_banner_desc + '</p></div>' +
+        '</div>';
+      html += '<div class="filter-pills">';
+      t.filters.forEach(function(f) {
+        const activeCls = drillCategory === f.key ? ' active' : '';
+        html += '<button type="button" class="filter-pill' + activeCls + '" data-cat="' + f.key + '">' + f.label + '</button>';
+      });
+      html += '</div>';
+    }
+
+    html += '<div class="qbank-header">' +
+      '<h2>' + t.qbank_titles[topicKey] + '</h2>' +
+      '<div class="qbank-actions">' +
+      '<button type="button" class="btn-sm" data-expand="' + topicKey + '">' + t.expand_all + '</button>' +
+      '<button type="button" class="btn-sm sec" data-collapse="' + topicKey + '">' + t.collapse_all + '</button>' +
+      '</div></div>';
+
+    items.forEach(function(item, idx) {
+      if (topicKey === 't6' && drillCategory !== 'all' && item.cat !== drillCategory) {
+        return;
+      }
+      html += '<div class="q-item" id="' + topicKey + '_item_' + idx + '">' + renderSingleQ(topicKey, idx) + '</div>';
+    });
+    container.innerHTML = html;
+
+    items.forEach(function(item, idx) {
+      const el = document.getElementById(topicKey + '_item_' + idx);
+      if (el) bindQItemEvents(el);
+    });
+
+    if (topicKey === 't6') {
+      container.querySelectorAll('.filter-pill').forEach(function(pill) {
+        pill.addEventListener('click', function() {
+          drillCategory = pill.getAttribute('data-cat');
+          renderQBank('t6');
+        });
+      });
+    }
+
+    const expBtn = container.querySelector('[data-expand]');
+    if (expBtn) {
+      expBtn.addEventListener('click', function() {
+        container.querySelectorAll('.a-box').forEach(function(b) { b.classList.add('open'); });
+        container.querySelectorAll('.toggle-ans-btn').forEach(function(b) {
+          const qL = itemLang[b.getAttribute('data-qkey')] || lang;
+          b.textContent = i18n[qL].hide_ans;
+        });
+      });
+    }
+    const colBtn = container.querySelector('[data-collapse]');
+    if (colBtn) {
+      colBtn.addEventListener('click', function() {
+        container.querySelectorAll('.a-box').forEach(function(b) { b.classList.remove('open'); });
+        container.querySelectorAll('.toggle-ans-btn').forEach(function(b) {
+          const qL = itemLang[b.getAttribute('data-qkey')] || lang;
+          b.textContent = i18n[qL].show_ans;
+        });
+      });
+    }
+  }
+
+  function renderSimWhatIf(topicKey, titleEn, bodyEn, titleZh, bodyZh) {
+    const box = document.getElementById(topicKey + '_whatif');
+    if (!box) return;
+    const sL = simBoxLang[topicKey] || lang;
+    const title = sL === 'en' ? titleEn : titleZh;
+    const body = sL === 'en' ? bodyEn : bodyZh;
+    const btnTxt = sL === 'en' ? 'Chi / Eng (中)' : 'Chi / Eng (En)';
+    box.innerHTML = '<div class="whatif-hdr">' +
+      '<span class="whatif-title">' + title + '</span>' +
+      '<button type="button" class="mini-lang-btn" id="' + topicKey + '_sim_lang_btn">' + btnTxt + '</button>' +
+      '</div><div>' + body + '</div>';
+    const btn = document.getElementById(topicKey + '_sim_lang_btn');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        simBoxLang[topicKey] = (simBoxLang[topicKey] === 'en') ? 'zh' : 'en';
+        if (topicKey === 't1') updateT1();
+        else if (topicKey === 't2') updateT2();
+        else if (topicKey === 't3') updateT3();
+        else if (topicKey === 't4') updateT4();
+        else if (topicKey === 't5') updateT5();
+      });
+    }
+  }
+
+  function applyStaticLang() {
+    const t = i18n[lang];
+    document.getElementById('hdr_title').innerHTML = t.hdr_title;
+    document.getElementById('hdr_sub').innerHTML = t.hdr_sub;
+    document.getElementById('lang_toggle_btn').innerHTML = t.lang_btn;
+    document.getElementById('hdr_badge').innerHTML = t.hdr_badge;
+    for (let i = 1; i <= 6; i++) {
+      document.getElementById('tab_btn_' + i).innerHTML = t.tabs[i - 1];
+      if (i <= 5) {
+        document.getElementById('t' + i + '_concept_card').innerHTML = t['t' + i + '_concept'];
+      }
+      renderQBank('t' + i);
+    }
+    document.getElementById('footer_txt').innerHTML = t.footer_txt;
+  }
+
+  // ==================== SIMULATOR 1: MAGNETIC FIELDS & SOLENOIDS ====================
+  function updateT1() {
+    const geo = document.getElementById('t1_geo').value;
+    const I = parseFloat(document.getElementById('t1_i').value);
+    const rVal = parseFloat(document.getElementById('t1_r').value);
+    const core = document.getElementById('t1_core').value;
+    const svg = document.getElementById('t1_svg');
+
+    document.getElementById('t1_r_val').innerHTML = geo === 'solenoid' ? (rVal * 100) + ' m<sup>&minus;1</sup>' : rVal + ' cm';
+    document.getElementById('t1_i_val').textContent = I.toFixed(1) + ' A';
+
+    const mu0 = 4 * Math.PI * 1e-7;
+    const mur = (geo === 'solenoid' && core === 'iron') ? 500 : 1;
+    let B_uT = 0, force_uN = 0;
+
+    if (geo === 'wire') {
+      B_uT = ((mu0 * I) / (2 * Math.PI * (rVal / 100))) * 1e6;
+    } else if (geo === 'solenoid') {
+      B_uT = (mur * mu0 * (rVal * 100) * I) * 1e6;
+    } else {
+      B_uT = ((mu0 * I) / (2 * Math.PI * (rVal / 100))) * 1e6;
+      force_uN = ((mu0 * I * I) / (2 * Math.PI * (rVal / 100))) * 1e6;
+    }
+
+    const bDisplay = B_uT >= 1000 ? (B_uT / 1000).toFixed(2) + ' mT' : B_uT.toFixed(1) + ' &mu;T';
+
+    document.getElementById('t1_out').innerHTML = lang === 'en'
+      ? '<div class="metric">Magnetic Flux Density B = ' + bDisplay + (geo.startsWith('parallel') ? ' &nbsp;|&nbsp; Force/m = ' + force_uN.toFixed(1) + ' &mu;N/m' : '') + '</div>' +
+        '<div>' + (geo === 'parallel_same' ? '<span class="kw">Same Current &rArr; WIRES ATTRACT!</span>' : (geo === 'parallel_opp' ? '<span class="kw">Opposite Current &rArr; WIRES REPEL!</span>' : 'Proportional to Current I = ' + I.toFixed(1) + ' A')) + '</div>'
+      : '<div class="metric">磁通量密度 B = ' + bDisplay + (geo.startsWith('parallel') ? ' &nbsp;|&nbsp; 每米磁力 = ' + force_uN.toFixed(1) + ' &mu;N/m' : '') + '</div>' +
+        '<div>' + (geo === 'parallel_same' ? '<span class="kw">同向電流 &rArr; 兩導線互相吸引！</span>' : (geo === 'parallel_opp' ? '<span class="kw">反向電流 &rArr; 兩導線互相排斥！</span>' : '與電流 I = ' + I.toFixed(1) + ' A 成正比')) + '</div>';
+
+    renderSimWhatIf(
+      't1',
+      'What-If Insight (B-Field &amp; Parallel Wires):',
+      geo === 'wire'
+        ? 'For a long straight wire, <span class="kw">B = &mu;<sub>0</sub>I / (2&pi;r)</span>. Doubling BOTH I and r keeps <span class="kw">B completely unchanged</span>!'
+        : (geo === 'solenoid'
+          ? 'Inside a solenoid, <span class="kw">B = &mu;<sub>r</sub>&mu;<sub>0</sub>nI</span>. Inserting a <span class="kw">soft iron core</span> multiplies B by &mu;<sub>r</sub>, while stretching to 2L halves n = N/L!'
+          : 'Parallel wires with <span class="kw">same current attract</span> and <span class="kw">opposite currents repel</span>, always experiencing <span class="kw">equal force magnitudes</span> by Newton&#39;s 3rd Law!'),
+      '假設情境解析（電流磁場與平行導線）：',
+      geo === 'wire'
+        ? '長直導線磁場為 <span class="kw">B = &mu;<sub>0</sub>I / (2&pi;r)</span>。若同時將 I 與 r 加倍，<span class="kw">B 保持完全不變</span>！'
+        : (geo === 'solenoid'
+          ? '螺線管內部磁場為 <span class="kw">B = &mu;<sub>r</sub>&mu;<sub>0</sub>nI</span>。插入<span class="kw">軟鐵芯</span>令 B 倍增 &mu;<sub>r</sub> 倍，而拉長至 2L 則令 n = N/L 減半！'
+          : '平行導線<span class="kw">同向電流相吸、反向電流相斥</span>，且根據牛頓第三定律，兩導線所受磁力<span class="kw">大小永遠相等</span>！')
+    );
+
+    if (svg) {
+      if (geo === 'wire') {
+        svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+          '<circle cx="140" cy="117" r="35" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4,3"/>' +
+          '<circle cx="140" cy="117" r="65" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3"/>' +
+          '<circle cx="140" cy="117" r="95" fill="none" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,3"/>' +
+          '<circle cx="140" cy="117" r="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>' +
+          '<circle cx="140" cy="117" r="4" fill="#dc2626"/>' +
+          '<text x="122" y="96" font-size="9.5" fill="#dc2626" font-weight="bold">I Out (&odot;)</text>' +
+          '<text x="72" y="34" font-size="10" fill="#0369a1" font-weight="bold">Anticlockwise B-Field Loops</text>';
+      } else if (geo === 'solenoid') {
+        svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+          '<rect x="55" y="85" width="170" height="65" rx="6" fill="' + (core === 'iron' ? '#94a3b8' : '#e0f2fe') + '" stroke="#334155" stroke-width="2"/>' +
+          '<line x1="25" y1="117" x2="255" y2="117" stroke="#dc2626" stroke-width="2.5"/>' +
+          '<polygon points="255,117 245,111 245,123" fill="#dc2626"/>' +
+          '<text x="35" y="75" font-size="10" fill="#0f172a" font-weight="bold">S-Pole</text>' +
+          '<text x="210" y="75" font-size="10" fill="#dc2626" font-weight="bold">N-Pole</text>' +
+          '<text x="82" y="121" font-size="10" fill="#ffffff" font-weight="bold">' + (core === 'iron' ? 'SOFT IRON CORE' : 'AIR CORE') + '</text>';
+      } else {
+        const attract = geo === 'parallel_same';
+        svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+          '<line x1="90" y1="35" x2="90" y2="200" stroke="#0284c7" stroke-width="4"/>' +
+          '<line x1="190" y1="35" x2="190" y2="200" stroke="#0284c7" stroke-width="4"/>' +
+          '<text x="78" y="26" font-size="10" fill="#0369a1" font-weight="bold">I1 &uarr;</text>' +
+          '<text x="178" y="26" font-size="10" fill="#0369a1" font-weight="bold">' + (attract ? 'I2 &uarr;' : 'I2 &darr;') + '</text>' +
+          (attract
+            ? '<line x1="95" y1="117" x2="132" y2="117" stroke="#dc2626" stroke-width="3"/><polygon points="132,117 123,112 123,122" fill="#dc2626"/>' +
+              '<line x1="185" y1="117" x2="148" y2="117" stroke="#dc2626" stroke-width="3"/><polygon points="148,117 157,112 157,122" fill="#dc2626"/>' +
+              '<text x="108" y="104" font-size="10" fill="#dc2626" font-weight="bold">ATTRACT</text>'
+            : '<line x1="85" y1="117" x2="45" y2="117" stroke="#dc2626" stroke-width="3"/><polygon points="45,117 54,112 54,122" fill="#dc2626"/>' +
+              '<line x1="195" y1="117" x2="235" y2="117" stroke="#dc2626" stroke-width="3"/><polygon points="235,117 226,112 226,122" fill="#dc2626"/>' +
+              '<text x="118" y="104" font-size="10" fill="#dc2626" font-weight="bold">REPEL</text>');
+      }
+    }
+  }
+
+  // ==================== SIMULATOR 2: MAGNETIC FORCE F = BIl & D.C. MOTORS ====================
+  function updateT2() {
+    const B = parseFloat(document.getElementById('t2_b').value);
+    const I = parseFloat(document.getElementById('t2_i').value);
+    const ang = parseFloat(document.getElementById('t2_ang').value);
+    const comm = document.getElementById('t2_comm').value;
+    const svg = document.getElementById('t2_svg');
+
+    document.getElementById('t2_b_val').textContent = B.toFixed(2) + ' T';
+    document.getElementById('t2_i_val').textContent = I.toFixed(1) + ' A';
+    document.getElementById('t2_ang_val').innerHTML = ang + '&deg; ' + (ang === 0 ? '(Horizontal)' : (ang === 90 ? '(Vertical)' : ''));
+
+    const N = 50, A = 0.004;
+    const rad = (ang * Math.PI) / 180;
+    const torque = N * B * I * A * Math.cos(rad);
+    const F_side = N * B * I * 0.08;
+
+    document.getElementById('t2_out').innerHTML = lang === 'en'
+      ? '<div class="metric">Turning Moment &tau; = NBIA cos&theta; = ' + (torque * 1000).toFixed(1) + ' mN&middot;m &nbsp;|&nbsp; Side Force F = ' + F_side.toFixed(2) + ' N</div>' +
+        '<div>' + (comm === 'split' ? '<span class="kw">Split-Ring Commutator:</span> Continuous unidirectional rotation.' : '<span class="kw">Slip Rings:</span> Torque reverses after 90&deg; &rArr; Oscillates only!') + '</div>'
+      : '<div class="metric">轉動力矩 &tau; = NBIA cos&theta; = ' + (torque * 1000).toFixed(1) + ' mN&middot;m &nbsp;|&nbsp; 單邊磁力 F = ' + F_side.toFixed(2) + ' N</div>' +
+        '<div>' + (comm === 'split' ? '<span class="kw">分半環換向器：</span>每半圈電流反向，維持單向連續旋轉。' : '<span class="kw">集電環：</span>越過 90&deg; 後力矩反向 &rArr; 僅來回擺動！') + '</div>';
+
+    renderSimWhatIf(
+      't2',
+      'What-If Insight (D.C. Motor Torque &amp; Commutator):',
+      'Torque <span class="kw">&tau; = NBIA cos&theta;</span> is MAXIMUM when the coil is <span class="kw">horizontal (&theta; = 0&deg;)</span> and ZERO when <span class="kw">vertical (&theta; = 90&deg;)</span>. Rotational inertia carries the coil past 90&deg; while the <span class="kw">split-ring commutator</span> reverses current.',
+      '假設情境解析（直流電動機力矩與換向器）：',
+      '力矩 <span class="kw">&tau; = NBIA cos&theta;</span> 在線圈<span class="kw">水平 (&theta; = 0&deg;)</span> 時最大，在<span class="kw">豎直 (&theta; = 90&deg;)</span> 時為零。線圈憑轉動慣性衝過 90&deg;，同時<span class="kw">分半環換向器</span>將電流反向。'
+    );
+
+    if (svg) {
+      const cx = 140, cy = 117, len = 62;
+      const dx = len * Math.cos(rad);
+      const dy = -len * Math.sin(rad);
+      svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+        '<rect x="12" y="75" width="32" height="84" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>' +
+        '<text x="22" y="121" font-size="12" fill="#dc2626" font-weight="bold">N</text>' +
+        '<rect x="236" y="75" width="32" height="84" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>' +
+        '<text x="247" y="121" font-size="12" fill="#2563eb" font-weight="bold">S</text>' +
+        '<line x1="48" y1="117" x2="232" y2="117" stroke="#94a3b8" stroke-dasharray="4,3" stroke-width="1.5"/>' +
+        '<line x1="' + (cx - dx).toFixed(1) + '" y1="' + (cy - dy).toFixed(1) + '" x2="' + (cx + dx).toFixed(1) + '" y2="' + (cy + dy).toFixed(1) + '" stroke="#0f172a" stroke-width="5"/>' +
+        '<circle cx="' + cx + '" cy="' + cy + '" r="5" fill="#f59e0b"/>' +
+        '<line x1="' + (cx - dx).toFixed(1) + '" y1="' + (cy - dy).toFixed(1) + '" x2="' + (cx - dx).toFixed(1) + '" y2="' + (cy - dy - 34).toFixed(1) + '" stroke="#dc2626" stroke-width="2.5"/>' +
+        '<line x1="' + (cx + dx).toFixed(1) + '" y1="' + (cy + dy).toFixed(1) + '" x2="' + (cx + dx).toFixed(1) + '" y2="' + (cy + dy + 34).toFixed(1) + '" stroke="#dc2626" stroke-width="2.5"/>' +
+        '<text x="82" y="34" font-size="10" fill="#0369a1" font-weight="bold">&tau; = ' + (torque * 1000).toFixed(1) + ' mN&middot;m (&theta;=' + ang + '&deg;)</text>';
+    }
+  }
+
+  // ==================== SIMULATOR 3: MOVING CHARGES & HALL EFFECT ====================
+  function updateT3() {
+    const part = document.getElementById('t3_part').value;
+    const v = parseFloat(document.getElementById('t3_v').value) * 1e6;
+    const B = parseFloat(document.getElementById('t3_b').value);
+    const eMode = document.getElementById('t3_e').value;
+    const svg = document.getElementById('t3_svg');
+
+    document.getElementById('t3_v_val').innerHTML = (v / 1e6).toFixed(1) + ' &times;10<sup>6</sup> m/s';
+    document.getElementById('t3_b_val').textContent = B.toFixed(2) + ' T';
+
+    let m = 1.67e-27, q = 1.6e-19, sign = 1;
+    if (part === 'alpha') { m = 4 * 1.67e-27; q = 2 * 1.6e-19; sign = 1; }
+    else if (part === 'electron') { m = 9.11e-31; q = 1.6e-19; sign = -1; }
+
+    const r_m = (m * v) / (B * q);
+    const rDisplay = r_m < 0.01 ? (r_m * 1000).toFixed(2) + ' mm' : (r_m * 100).toFixed(2) + ' cm';
+    const E_sel = B * v;
+
+    document.getElementById('t3_out').innerHTML = lang === 'en'
+      ? '<div class="metric">Orbit Radius r = mv/(BQ) = ' + rDisplay + ' &nbsp;|&nbsp; Speed v = Constant!</div>' +
+        '<div>' + (eMode === 'bal' ? '<span class="kw">Velocity Selector Active:</span> E = Bv = ' + (E_sel / 1e6).toFixed(2) + ' MV/m &rArr; Straight Line!' : 'Magnetic force F &perp; v does <span class="kw">ZERO work</span> (KE constant).') + '</div>'
+      : '<div class="metric">圓周半徑 r = mv/(BQ) = ' + rDisplay + ' &nbsp;|&nbsp; 速率 v = 恆定不變！</div>' +
+        '<div>' + (eMode === 'bal' ? '<span class="kw">速度選擇器啟動：</span>E = Bv = ' + (E_sel / 1e6).toFixed(2) + ' MV/m &rArr; 直線穿過！' : '磁力 F &perp; v <span class="kw">不作功</span>（粒子動能不變）。') + '</div>';
+
+    renderSimWhatIf(
+      't3',
+      'What-If Insight (r = mv/BQ &amp; Velocity Selector):',
+      'An <span class="kw">alpha particle (4m, +2e)</span> has <span class="kw">twice the m/Q ratio</span> of a proton (m, +e), so its orbit radius is <span class="kw">2&times; larger</span> at equal speed! With crossed <span class="kw">E = Bv</span>, all particles of speed E/B pass undeflected.',
+      '假設情境解析（軌道半徑 r = mv/BQ 與速度選擇器）：',
+      '<span class="kw">&alpha; 粒子 (4m, +2e)</span> 的荷質比倒數 <span class="kw">m/Q 為質子的 2 倍</span>，故相同速度下軌道半徑為質子的 <span class="kw">2 倍</span>！加入正交電場 <span class="kw">E = Bv</span> 後，所有速率為 E/B 的帶電粒子均直線通過。'
+    );
+
+    if (svg) {
+      let pathD = '';
+      if (eMode === 'bal') {
+        pathD = 'M 30,117 L 250,117';
+      } else {
+        const visualR = part === 'electron' ? 35 : (part === 'alpha' ? 85 : 52);
+        const dir = sign > 0 ? -1 : 1;
+        pathD = 'M 30,117 L 85,117 A ' + visualR + ',' + visualR + ' 0 0,' + (sign > 0 ? '0' : '1') + ' ' + (85 + visualR) + ',' + (117 + dir * visualR);
+      }
+      svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+        '<text x="85" y="26" font-size="10" fill="#475569" font-weight="bold">&otimes; Uniform B Into Page</text>' +
+        '<path d="' + pathD + '" fill="none" stroke="#dc2626" stroke-width="3"/>' +
+        '<circle cx="30" cy="117" r="5" fill="#0284c7"/>' +
+        '<text x="20" y="104" font-size="9.5" fill="#0369a1" font-weight="bold">v &rarr;</text>' +
+        '<text x="95" y="212" font-size="10" fill="#dc2626" font-weight="bold">' + (eMode === 'bal' ? 'QE = BQv (Undeflected)' : (sign > 0 ? 'Deflects UP (+)' : 'Deflects DOWN (−)')) + '</text>';
+    }
+  }
+
+  // ==================== SIMULATOR 4: EM INDUCTION, FARADAY & LENZ ====================
+  function updateT4() {
+    const mode = document.getElementById('t4_case').value;
+    const spd = parseFloat(document.getElementById('t4_spd').value);
+    const N = parseFloat(document.getElementById('t4_n').value);
+    const loop = document.getElementById('t4_loop').value;
+    const svg = document.getElementById('t4_svg');
+
+    document.getElementById('t4_spd_val').textContent = spd.toFixed(1) + ' m/s';
+    document.getElementById('t4_n_val').textContent = N + ' turns';
+
+    let emf = 0;
+    if (mode === 'stationary') {
+      emf = 0;
+    } else if (mode === 'rod') {
+      emf = 0.5 * 0.4 * spd;
+    } else {
+      emf = (N / 100) * 0.4 * spd;
+    }
+    const I_ind = (loop === 'closed') ? (emf / 2.0) : 0;
+
+    document.getElementById('t4_out').innerHTML = lang === 'en'
+      ? '<div class="metric">Induced E.M.F. |&epsilon;| = ' + emf.toFixed(2) + ' V &nbsp;|&nbsp; Induced Current I = ' + I_ind.toFixed(2) + ' A</div>' +
+        '<div>' + (loop === 'open' && emf > 0 ? '<span class="kw">Open / Slit Ring:</span> &epsilon; = ' + emf.toFixed(2) + ' V exists, <span class="kw">I = 0 (No magnetic braking!)</span>' : (mode === 'stationary' ? 'No flux change (d&Phi;/dt = 0) &rArr; &epsilon; = 0.' : 'Lenz&#39;s Law: Induced current opposes the motion.')) + '</div>'
+      : '<div class="metric">感生電動勢 |&epsilon;| = ' + emf.toFixed(2) + ' V &nbsp;|&nbsp; 感生電流 I = ' + I_ind.toFixed(2) + ' A</div>' +
+        '<div>' + (loop === 'open' && emf > 0 ? '<span class="kw">斷路／狹縫環：</span>感生電動勢 &epsilon; = ' + emf.toFixed(2) + ' V 仍存在，<span class="kw">但電流 I = 0（無磁阻力！）</span>' : (mode === 'stationary' ? '磁通量無變化 (d&Phi;/dt = 0) &rArr; &epsilon; = 0。' : '楞次定律：感生電流抗拒磁鐵運動。')) + '</div>';
+
+    renderSimWhatIf(
+      't4',
+      'What-If Insight (Faraday&#39;s Law &amp; Slit Ring Trap):',
+      'By <span class="kw">&epsilon; = &minus;N(d&Phi;/dt)</span>, doubling speed doubles &epsilon;. If the ring has a <span class="kw">narrow slit (open circuit)</span>, <span class="kw">induced e.m.f. &epsilon; still exists</span> across the gap, <span class="kw">but I = 0</span> so the magnet falls freely with a = g!',
+      '假設情境解析（法拉第定律與狹縫環陷阱）：',
+      '根據 <span class="kw">&epsilon; = &minus;N(d&Phi;/dt)</span>，速度加倍令 &epsilon; 加倍。若銅環有<span class="kw">狹縫（斷路）</span>，狹縫兩端<span class="kw">仍存在感生電動勢 &epsilon;</span>，<span class="kw">但感生電流 I = 0</span>，故磁鐵以 a = g 自由下落！'
+    );
+
+    if (svg) {
+      const topPole = mode === 'n_in' ? 'Induced N (Repels!)' : (mode === 'n_out' ? 'Induced S (Attracts!)' : (mode === 'rod' ? 'Rod Cutting B: ε = Blv' : 'Stationary: dΦ/dt = 0'));
+      svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+        '<rect x="115" y="25" width="50" height="65" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>' +
+        '<text x="134" y="80" font-size="12" fill="#dc2626" font-weight="bold">N</text>' +
+        '<rect x="85" y="115" width="110" height="75" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
+        '<text x="92" y="135" font-size="10" fill="#dc2626" font-weight="bold">' + topPole + '</text>' +
+        '<text x="108" y="165" font-size="10" fill="#0369a1" font-weight="bold">' + N + ' Turns Coil</text>' +
+        (loop === 'open' ? '<line x1="135" y1="190" x2="145" y2="190" stroke="#f8fafc" stroke-width="5"/><text x="106" y="210" font-size="9.5" fill="#dc2626" font-weight="bold">SLIT GAP (I = 0)</text>' : '');
+    }
+  }
+
+  // ==================== SIMULATOR 5: A.C. GENERATORS & TRANSFORMERS ====================
+  function updateT5() {
+    const f = parseFloat(document.getElementById('t5_f').value);
+    const ratio = parseFloat(document.getElementById('t5_ratio').value);
+    const P_MW = parseFloat(document.getElementById('t5_p').value);
+    const core = document.getElementById('t5_core').value;
+    const svg = document.getElementById('t5_svg');
+
+    document.getElementById('t5_f_val').textContent = f + ' Hz';
+    document.getElementById('t5_ratio_val').innerHTML = ratio + '&times;';
+    document.getElementById('t5_p_val').textContent = P_MW + ' MW';
+
+    const V_gen_kV = 10;
+    const V_line_kV = V_gen_kV * ratio;
+    const I_line = (P_MW * 1e6) / (V_line_kV * 1e3);
+    const R_cable = 5.0;
+    const P_loss_MW = (I_line * I_line * R_cable) / 1e6;
+    const eps0 = 200 * (f / 50);
+
+    document.getElementById('t5_out').innerHTML = lang === 'en'
+      ? '<div class="metric">Line Voltage V<sub>line</sub> = ' + V_line_kV + ' kV &nbsp;|&nbsp; Cable Power Loss P<sub>loss</sub> = ' + P_loss_MW.toFixed(2) + ' MW</div>' +
+        '<div>Generator Peak &epsilon;<sub>0</sub> = ' + eps0.toFixed(0) + ' V (at ' + f + ' Hz) &nbsp;|&nbsp; ' + (core === 'solid' ? '<span class="kw">Solid Core: Heavy Eddy Current Loss!</span>' : 'Laminated Core: High Efficiency') + '</div>'
+      : '<div class="metric">輸電線電壓 V<sub>線</sub> = ' + V_line_kV + ' kV &nbsp;|&nbsp; 電纜熱損耗 P<sub>損</sub> = ' + P_loss_MW.toFixed(2) + ' MW</div>' +
+        '<div>發電機峰值 &epsilon;<sub>0</sub> = ' + eps0.toFixed(0) + ' V（' + f + ' Hz）&nbsp;|&nbsp; ' + (core === 'solid' ? '<span class="kw">實心鐵芯：嚴重渦電流發熱！</span>' : '疊片式軟鐵芯：高效率') + '</div>';
+
+    renderSimWhatIf(
+      't5',
+      'What-If Insight (Generator Frequency &amp; High-Voltage Grid):',
+      'Doubling generator frequency <span class="kw">f</span> doubles <span class="kw">peak e.m.f. &epsilon;<sub>0</sub> = 2&pi;fNBA</span> AND halves period T. Stepping up line voltage by <span class="kw">' + ratio + '&times;</span> slashes cable heating loss <span class="kw">P<sub>loss</sub> = I<sup>2</sup>R &prop; 1/V<sup>2</sup></span> by <span class="kw">' + (ratio * ratio) + '&times;</span>!',
+      '假設情境解析（發電機頻率與高壓輸電）：',
+      '發電機頻率 <span class="kw">f</span> 加倍令<span class="kw">峰值 &epsilon;<sub>0</sub> = 2&pi;fNBA 加倍</span>且週期減半。輸電電壓升高 <span class="kw">' + ratio + ' 倍</span>可令電纜熱損耗 <span class="kw">P<sub>損</sub> = I<sup>2</sup>R &prop; 1/V<sup>2</sup></span> 劇減 <span class="kw">' + (ratio * ratio) + ' 倍</span>！'
+    );
+
+    if (svg) {
+      let wave = '';
+      const cycles = f / 25;
+      const amp = 35 * (f / 50);
+      for (let x = 0; x <= 200; x += 2) {
+        const y = 117 - amp * Math.sin((x / 200) * cycles * 2 * Math.PI);
+        wave += (x === 0 ? 'M' : 'L') + (40 + x) + ',' + y.toFixed(1) + ' ';
+      }
+      svg.innerHTML = '<rect x="0" y="0" width="280" height="235" fill="#f8fafc"/>' +
+        '<line x1="40" y1="30" x2="40" y2="205" stroke="#334155" stroke-width="2"/>' +
+        '<line x1="40" y1="117" x2="250" y2="117" stroke="#334155" stroke-width="1.5"/>' +
+        '<path d="' + wave + '" fill="none" stroke="#0284c7" stroke-width="2.5"/>' +
+        '<text x="52" y="26" font-size="10" fill="#dc2626" font-weight="bold">Peak &epsilon;0 = ' + eps0.toFixed(0) + ' V &nbsp;|&nbsp; f = ' + f + ' Hz</text>';
+    }
+  }
+
+  function init() {
+    document.getElementById('lang_toggle_btn').addEventListener('click', function() {
+      lang = (lang === 'en') ? 'zh' : 'en';
+      Object.keys(itemLang).forEach(function(k) { itemLang[k] = lang; });
+      simBoxLang.t1 = lang; simBoxLang.t2 = lang; simBoxLang.t3 = lang; simBoxLang.t4 = lang; simBoxLang.t5 = lang;
+      applyStaticLang();
+      updateT1(); updateT2(); updateT3(); updateT4(); updateT5();
+    });
+
+    document.querySelectorAll('.tab-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        const target = btn.getAttribute('data-tab');
+        document.querySelectorAll('.topic-panel').forEach(function(p) { p.classList.remove('active'); });
+        document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+        document.getElementById(target).classList.add('active');
+        btn.classList.add('active');
+      });
+    });
+
+    ['t1_geo', 't1_i', 't1_r', 't1_core'].forEach(function(id) {
+      const el = document.getElementById(id);
+      if (el) { el.addEventListener('input', updateT1); el.addEventListener('change', updateT1); }
+    });
+    ['t2_b', 't2_i', 't2_ang', 't2_comm'].forEach(function(id) {
+      const el = document.getElementById(id);
+      if (el) { el.addEventListener('input', updateT2); el.addEventListener('change', updateT2); }
+    });
+    ['t3_part', 't3_v', 't3_b', 't3_e'].forEach(function(id) {
+      const el = document.getElementById(id);
+      if (el) { el.addEventListener('input', updateT3); el.addEventListener('change', updateT3); }
+    });
+    ['t4_case', 't4_spd', 't4_n', 't4_loop'].forEach(function(id) {
+      const el = document.getElementById(id);
+      if (el) { el.addEventListener('input', updateT4); el.addEventListener('change', updateT4); }
+    });
+    ['t5_f', 't5_ratio', 't5_p', 't5_core'].forEach(function(id) {
+      const el = document.getElementById(id);
+      if (el) { el.addEventListener('input', updateT5); el.addEventListener('change', updateT5); }
+    });
+
+    applyStaticLang();
+    updateT1(); updateT2(); updateT3(); updateT4(); updateT5();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
